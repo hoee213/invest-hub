@@ -62,6 +62,10 @@ h2 a{font-size:12px;color:var(--muted);font-weight:600;text-decoration:none;marg
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 11px;cursor:pointer}
 .chip.on{background:var(--navy);border-color:var(--navy);color:var(--side);font-weight:700}
+.idx{display:flex;flex-wrap:wrap;gap:3px;margin:-4px 0 12px}.idx b{font-size:11px;color:var(--muted);align-self:center;margin:0 6px 0 2px;min-width:30px}
+.idx button{font:inherit;font-size:12px;min-width:26px;height:26px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:6px;cursor:pointer;padding:0 6px}
+.idx button.on{background:var(--navy);border-color:var(--navy);color:var(--side);font-weight:700}.idx button:disabled{opacity:.3;cursor:default}
+.lh{padding:7px 18px;font-size:12px;font-weight:800;color:var(--muted);background:var(--hover);border-top:1px solid var(--line)}.lh:first-child{border-top:0}
 .row{display:grid;grid-template-columns:96px 72px 150px minmax(0,1fr);gap:14px;align-items:center;padding:11px 18px;border-top:1px solid var(--line);text-decoration:none}
 .row:first-child{border-top:0}
 .row:hover{background:var(--hover)}
@@ -136,19 +140,35 @@ function frame(src,local){
 function rowHtml(x,showMk){
   return `<a class="row" href="#/doc/${encodeURIComponent(x.path)}"><span class="d">${x.date||"–"}</span><span class="k"><span class="badge b-${x.kind}">${x.kind}</span></span><span class="c">${esc(x.company)}${x.code?`<small>${x.code}</small>`:""}</span><span class="t">${esc(x.title)}${showMk?`<span class="mk">${MK[x.market]}</span>`:""}</span></a>`;
 }
+const CHO="ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ",KO="ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ".split(""),EN="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+const BASE={"ㄲ":"ㄱ","ㄸ":"ㄷ","ㅃ":"ㅂ","ㅆ":"ㅅ","ㅉ":"ㅈ"};
+function initial(name){const c=String(name||"").trim().charAt(0),n=c.charCodeAt(0);
+  if(n>=0xAC00&&n<=0xD7A3){const k=CHO[Math.floor((n-0xAC00)/588)];return BASE[k]||k;}
+  const u=c.toUpperCase();return EN.includes(u)?u:"#";}
+const coll=new Intl.Collator("ko",{sensitivity:"base",numeric:true});
 function list(sec,mk){
-  const all=sec=="all";
+  const all=sec=="all", byName=sec=="meetings";
   const base=all?R.items:R.items.filter(x=>x.section==sec&&x.market==mk);
   const kinds=[...new Set(base.map(x=>x.kind))];
   setTop(all?"전체 자료":`${SEC[sec]} · ${MK[mk]}`,`${base.length}건`);
   view.className="view";
-  view.innerHTML=`<div class="pad"><div class="tools"><input id="q" placeholder="회사명·제목 검색" autocomplete="off"><div class="chips" id="chips">${kinds.length>1?["전체",...kinds].map((k,i)=>`<button class="chip${i?"":" on"}" data-k="${k}">${k}</button>`).join(""):""}</div></div><div class="panel" id="rows"></div></div>`;
-  let kf="전체";
+  const has=new Set(base.map(x=>initial(x.company)));
+  const bar=(lab,ls)=>`<div class="idx"><b>${lab}</b>${ls.map(l=>`<button data-l="${l}"${has.has(l)?"":" disabled"}>${l}</button>`).join("")}</div>`;
+  const idx=byName?`<div id="idx"><div class="idx"><b>정렬</b><button class="on" data-o="name">가나다·ABC순</button><button data-o="date">최신순</button><button data-l="">전체</button></div>${bar("ㄱ~ㅎ",KO)}${bar("A~Z",EN)}${has.has("#")?bar("기타",["#"]):""}</div>`:"";
+  view.innerHTML=`<div class="pad"><div class="tools"><input id="q" placeholder="회사명·제목 검색" autocomplete="off"><div class="chips" id="chips">${kinds.length>1?["전체",...kinds].map((k,i)=>`<button class="chip${i?"":" on"}" data-k="${k}">${k}</button>`).join(""):""}</div></div>${idx}<div class="panel" id="rows"></div></div>`;
+  let kf="전체",lf="",ord=byName?"name":"date";
   const draw=()=>{const q=$("q").value.trim().toLowerCase();
-    const xs=base.filter(x=>(kf=="전체"||x.kind==kf)&&(!q||(x.company+" "+x.title+" "+x.code).toLowerCase().includes(q)));
-    $("rows").innerHTML=xs.length?xs.map(x=>rowHtml(x,all)).join(""):`<div class="empty">${base.length?"검색 결과 없음":"아직 자료가 없습니다. MYBOX 폴더에 HTML을 넣고 build_research.py --push"}</div>`;};
+    let xs=base.filter(x=>(kf=="전체"||x.kind==kf)&&(!lf||initial(x.company)==lf)&&(!q||(x.company+" "+x.title+" "+x.code).toLowerCase().includes(q)));
+    let h="";
+    if(ord=="name"){const rank=l=>KO.includes(l)?KO.indexOf(l):EN.includes(l)?100+EN.indexOf(l):999;
+      xs=[...xs].sort((a,b)=>rank(initial(a.company))-rank(initial(b.company))||coll.compare(a.company,b.company)||String(b.date).localeCompare(String(a.date)));
+      let cur=null;for(const x of xs){const l=initial(x.company);if(l!=cur){h+=`<div class="lh">${l}</div>`;cur=l;}h+=rowHtml(x,all);}}
+    else h=xs.map(x=>rowHtml(x,all)).join("");
+    $("rows").innerHTML=xs.length?h:`<div class="empty">${base.length?"해당 자료 없음":"아직 자료가 없습니다. MYBOX 폴더에 HTML을 넣고 build_research.py --push"}</div>`;
+    if(byName)$("idx").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.o?b.dataset.o==ord:b.dataset.l==lf));};
   $("q").oninput=draw;
   $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;kf=b.dataset.k;[...$("chips").children].forEach(c=>c.classList.toggle("on",c==b));draw();};
+  if(byName)$("idx").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(b.dataset.o)ord=b.dataset.o;else lf=lf==b.dataset.l?"":b.dataset.l;draw();};
   draw();
 }
 function doc(path){
