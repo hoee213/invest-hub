@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okta(OKTA) 3Q FY27 컨콜 정리 | KT</title>
+<style>
+:root{--navy:#0f1b2a;--navy2:#1C3D5A;--orange:#E5601F;--bg:#eef1f5;--ink:#1f2933;--muted:#5b6b7b;--line:#dde3ea;--pos:#1a7f4b;--neg:#c0392b;--soft:#f6f8fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:15px;line-height:1.7;word-break:keep-all}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 16px 40px}
+.cover{background:linear-gradient(135deg,#0f1b2a 0%,#1C3D5A 72%,#2a5378 100%);color:#fff;border-radius:16px;padding:34px 34px 28px;border-bottom:5px solid var(--orange);box-shadow:0 6px 24px rgba(15,27,42,.25)}
+.cover .tk{font-size:12.5px;letter-spacing:.12em;color:#ffb38a;font-weight:700;text-transform:uppercase}
+.cover h1{margin:8px 0 6px;font-size:30px;line-height:1.3}
+.cover .sub{color:#c9d6e3;font-size:15px;margin:0 0 22px}
+.metagrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.metagrid .m{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 14px 12px}
+.metagrid .l{font-size:12px;color:#aebfd0}
+.metagrid .v{font-size:22px;font-weight:800;margin:2px 0 2px;color:#fff}
+.metagrid .n{font-size:12px;color:#ffcfb5}
+.cover .by{margin-top:18px;font-size:12px;color:#93a7bb;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+section{background:#fff;border-radius:14px;padding:26px 28px;margin:18px 0;box-shadow:0 2px 10px rgba(15,27,42,.06)}
+h2{margin:0 0 16px;font-size:21px;color:var(--navy);display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--line);padding-bottom:10px}
+h2 .num{background:var(--orange);color:#fff;border-radius:8px;min-width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+h3{font-size:16.5px;color:var(--navy2);margin:22px 0 10px;padding-left:10px;border-left:4px solid var(--orange)}
+p{margin:8px 0}
+ul{margin:6px 0 10px;padding-left:20px}
+li{margin:4px 0}
+li>ul{margin:4px 0}
+.tldr{list-style:none;padding:0;margin:0}
+.tldr>li{position:relative;padding:12px 14px 12px 46px;margin:10px 0;background:var(--soft);border-radius:10px;border:1px solid var(--line)}
+.tldr>li .no{position:absolute;left:12px;top:12px;background:var(--navy2);color:#fff;border-radius:50%;width:24px;height:24px;font-size:13px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card h4{margin:0 0 6px;font-size:15px;color:var(--navy)}
+.card .big{font-size:20px;font-weight:800;color:var(--navy2)}
+.box{border-radius:10px;padding:14px 16px;margin:12px 0;border-left:5px solid}
+.box.blue{background:#eef5fc;border-color:#2f6ea5}
+.box.warn{background:#fff6ec;border-color:var(--orange)}
+.box.bull{background:#edf8f1;border-color:var(--pos)}
+.box.bear{background:#fdf0ef;border-color:var(--neg)}
+.box b.t{display:block;margin-bottom:4px;color:var(--navy)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:560px}
+th{background:var(--navy2);color:#fff;font-weight:700;padding:8px 9px;text-align:center;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:center;vertical-align:top}
+td:first-child{text-align:left;font-weight:600;color:var(--navy)}
+tr.self td{background:#fff4ec}
+tr.sub td{background:var(--soft);font-size:12.5px;color:var(--muted)}
+td.l,th.l{text-align:left}
+.pos{color:var(--pos);font-weight:700}.neg{color:var(--neg);font-weight:700}.mut{color:var(--muted)}
+.note{font-size:12.5px;color:var(--muted);margin:4px 0 0}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;vertical-align:1px;margin-right:4px;white-space:nowrap}
+.b-beat{background:#e3f4ea;color:var(--pos)}.b-miss{background:#fbe5e3;color:var(--neg)}.b-in{background:#e8eef5;color:var(--navy2)}
+.b-org{background:var(--orange);color:#fff}.b-navy{background:var(--navy2);color:#fff}.b-na{background:#fbe5e3;color:var(--neg)}.b-part{background:#fff1e0;color:#b4570f}
+.qa{border:1px solid var(--line);border-radius:12px;margin:14px 0;overflow:hidden}
+.qa .qh{background:var(--soft);padding:10px 14px;border-bottom:1px solid var(--line)}
+.qa .qh .who{font-size:12.5px;color:var(--muted);font-weight:700}
+.qa .qh .qt{font-weight:700;color:var(--navy);margin-top:2px}
+.qa .ab{padding:8px 14px 10px}
+.qa .ab .sp{font-size:12.5px;font-weight:800;color:var(--navy2);margin-top:6px}
+blockquote.q{margin:10px 0;padding:10px 14px;border-left:4px solid var(--navy2);background:var(--soft);border-radius:0 8px 8px 0}
+blockquote.q .en{font-style:italic;color:#34495e}
+blockquote.q .ko{margin-top:3px}
+blockquote.q .by{font-size:12px;color:var(--muted);margin-top:3px}
+details.script{border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+details.script>summary{cursor:pointer;padding:12px 16px;font-weight:800;color:var(--navy2);list-style:none}
+details.script>summary::-webkit-details-marker{display:none}
+details.script>summary:before{content:"▶ ";color:var(--orange)}
+details.script[open]>summary:before{content:"▼ "}
+.scr{background:#fff;padding:6px 18px 14px;border-top:1px solid var(--line);max-height:none}
+.scr p{margin:9px 0}
+.scr .spk{font-weight:800;color:var(--navy2)}
+.scr .sec{margin:16px 0 6px;font-weight:800;color:var(--orange);border-bottom:1px dashed var(--line);padding-bottom:4px}
+footer{font-size:12.5px;color:var(--muted);background:#fff;border-radius:14px;padding:18px 24px;margin-top:18px}
+footer h4{margin:0 0 6px;color:var(--navy)}
+footer ul{padding-left:18px}
+@media (max-width:720px){
+ .wrap{padding:12px 10px 30px}
+ .cover{padding:24px 18px 20px}
+ .cover h1{font-size:23px}
+ .metagrid{grid-template-columns:1fr 1fr;gap:8px}
+ .metagrid .v{font-size:18px}
+ section{padding:18px 15px}
+ h2{font-size:18.5px}
+ .grid2,.grid3{grid-template-columns:1fr}
+ body{font-size:14.5px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="cover">
+ <div class="tk">NASDAQ: OKTA · Identity Security · 3Q FY27 (2026.8~10월) Earnings Call</div>
+ <h1>Okta 3Q FY27 컨콜 정리</h1>
+ <p class="sub">전 지표가 가이던스를 넘고 cRPO 성장률 15%로 가속, 역대 1·2위 딜 수주. 4Q 이익 가이던스는 영업 인력·R&amp;D 투자 재개로 낮춤</p>
+ <div class="metagrid">
+  <div class="m"><div class="l">매출</div><div class="v">$834M</div><div class="n">+12% YoY · 컨센 $816M 상회</div></div>
+  <div class="m"><div class="l">cRPO (12개월 수주잔고)</div><div class="v">$2.671B</div><div class="n">+15% YoY · 2Q +14%에서 가속</div></div>
+  <div class="m"><div class="l">Non-GAAP EPS</div><div class="v">$1.04</div><div class="n">컨센 $0.93 · 가이던스 $0.92~0.94</div></div>
+  <div class="m"><div class="l">4Q 가이던스 (매출 / EPS)</div><div class="v">$837~841M</div><div class="n">EPS $0.97~0.99 vs 컨센 $1.03 → 시간외 약 -8%</div></div>
+ </div>
+ <div class="by"><span>컨콜: 2026-12-01 14:00 PT (한국 12/2 07:00) · 실적 발표 12/1 장 마감 후</span><span>작성: KT · 2026-12-02</span></div>
+</div>
+
+<section id="s1">
+<h2><span class="num">1</span>핵심 요약</h2>
+<ul class="tldr">
+<li><span class="no">1</span><b>모든 지표가 가이던스·컨센서스를 넘었고 성장이 다시 빨라짐</b>
+ <ul>
+ <li>매출 $834M(+12%), 구독매출 +13%, cRPO $2.671B(+15%), RPO $5.0B 돌파</li>
+ <li>cRPO 성장률 1Q 12% → 2Q 14% → 3Q 15%로 2개 분기 연속 가속, NRR 109%(+2%p)로 6개 분기 106~107% 정체에서 반등</li>
+ <li>Tighe CFO: "장부의 거의 모든 숫자가 3Q가 2Q보다도 강했다"</li>
+ </ul></li>
+<li><span class="no">2</span><b>회사 역사상 1·2위 딜을 한 분기에 수주</b>
+ <ul>
+ <li>1위: 포춘 100 리테일 기업이 신규 Workforce 고객으로 가입. 온프렘 레거시 아이덴티티 교체가 목적이고, 플랫폼 모듈 몇 개만 도입해 업셀 여지가 큼</li>
+ <li>2위: 이미 ACV 8자리(수천만 달러)인 포춘 100 고객이 나머지 플랫폼을 추가해 ACV +60%. Okta for AI Agents 단일 제품만 수백만 달러</li>
+ <li>ACV $100만+ 고객 +20% 이상, 상위 10개 딜 중 3건이 미 연방, 파트너 소싱 ARR +130%</li>
+ </ul></li>
+<li><span class="no">3</span><b>4Q 이익 가이던스가 약한 건 투자 재개 때문</b>
+ <ul>
+ <li>4Q 영업이익 가이던스는 8월 연간 가이던스에 깔려 있던 약 $220M에서 $208M으로 낮아졌고, EPS도 $0.97~0.99로 컨센 $1.03에 못 미침</li>
+ <li>이유: FY26에 늘린 영업 인력 소화를 마치고 4Q부터 <b>영업 인력 증원을 재개</b>하고 <b>R&amp;D 투자를 확대</b>. "성장이 1순위"이며 FY28도 같은 두 영역에 투자</li>
+ <li>cRPO 4Q 가이던스(+12~13%)는 "같은 보수적 원칙"을 적용한 것이며, 계절성 이상이나 딜 앞당김은 없다고 설명</li>
+ </ul></li>
+<li><span class="no">4</span><b>AI 에이전트 고객은 2배, 매출 기여는 아직</b>
+ <ul>
+ <li>AI 고객 수가 분기 중 2배 이상이 됐고, 옥타를 IdP로 쓰지 않는 기업에서도 첫 수주. 에이전트 SSO를 Workforce SSO 고객에게 무상 제공해 업그레이드 경로 확보</li>
+ <li>현재 성장 동력은 AI가 아니라 대기업·신제품(부킹의 30% 이상, OIG 1위)·연방</li>
+ <li>McKinnon CEO의 기본 시나리오: "내년 중 금액을 공개할 만큼 의미 있는 규모가 된다". 업사이드는 AI가 플랫폼 전체 판매를 끌어오는 것</li>
+ </ul></li>
+<li><span class="no">5</span><b>FY28 가늠자는 커버리지 비율 약 79%</b>
+ <ul>
+ <li>Tighe가 "연말 cRPO ÷ 이듬해 매출" 비율을 적용해 FY28을 추정하라고 안내했고, 본인 계산은 79%에 가깝다고 밝힘</li>
+ <li>KT 계산: 4Q cRPO 가이던스 그대로면 FY28 매출 +10~12%, 3Q처럼 약 $76M 초과하면 +13~15%. 일부 투자자가 기대하는 '20% 성장'과는 거리가 있음 (Q&amp;A 17번)</li>
+ </ul></li>
+</ul>
+<div class="grid3" style="margin-top:14px">
+ <div class="card"><h4><span class="badge b-beat">좋았던 점</span></h4><ul>
+  <li>cRPO 2개 분기 연속 가속, NRR 반등</li>
+  <li>역대 최대 딜 2건 (신규 1, 업셀 1)</li>
+  <li>파트너 소싱 ARR +130%, AWS 마켓플레이스 누적 거래 $2B</li>
+  <li>연간 FCF 가이던스 $45M 상향 (마진 30%)</li></ul></div>
+ <div class="card"><h4><span class="badge b-miss">아쉬운 점</span></h4><ul>
+  <li>4Q EPS 가이던스 컨센 미달, 4Q 영업이익률 24~25%로 전년(26%)보다 낮음</li>
+  <li>4Q cRPO 가이던스 12~13%로 감속 가정</li>
+  <li>자사주 매입 $125M(2Q) → $60M(3Q)로 축소</li>
+  <li>AI 에이전트 매출 규모는 여전히 미공개</li></ul></div>
+ <div class="card"><h4><span class="badge b-navy">다음 체크포인트</span></h4><ul>
+  <li>4Q 실적(3월 초): cRPO 실제치 vs 12~13%</li>
+  <li>FY28 가이던스: 영업 인력 증원이 이익률에 주는 영향</li>
+  <li>AI 에이전트 매출 공개 시점</li>
+  <li>플렉스형 계약 도입 여부</li></ul></div>
+</div>
+</section>
+
+
+<section id="s2">
+<h2><span class="num">2</span>실적·가이던스</h2>
+
+<h3>2-1. 3Q FY27 실적: 전분기·전년·가이던스·컨센 비교</h3>
+<div class="tw"><table>
+<tr><th class="l">항목 ($M)</th><th>3Q FY27</th><th>YoY</th><th>2Q FY27<br>(QoQ)</th><th>3Q FY26</th><th>회사 가이던스<br>(8월 제시)</th><th>컨센서스</th><th>판정</th></tr>
+<tr class="self"><td>총매출</td><td><b>834</b></td><td class="pos">+12.4%</td><td>805 (+3.6%)</td><td>742</td><td>813~817 (+10%)</td><td>816</td><td><span class="badge b-beat">Beat</span></td></tr>
+<tr><td>└ 구독매출</td><td>819</td><td class="pos">+13.1%</td><td>793 (+3.3%)</td><td>724</td><td>–</td><td>–</td><td><span class="badge b-in">가속</span></td></tr>
+<tr><td>└ 전문서비스·기타</td><td>15</td><td class="neg">-16.7%</td><td>12</td><td>18</td><td>–</td><td>–</td><td><span class="badge b-in">파트너 이관</span></td></tr>
+<tr class="self"><td>cRPO</td><td><b>2,671</b></td><td class="pos">+14.7%</td><td>2,585 (+3.3%)</td><td>2,328</td><td>2,590~2,600 (+11~12%)</td><td>–</td><td><span class="badge b-beat">Beat +$76M</span></td></tr>
+<tr><td>RPO (총 수주잔고)</td><td>5,019</td><td class="pos">+16.9%</td><td>4,858 (+3.3%)</td><td>4,292</td><td>–</td><td>4,870</td><td><span class="badge b-beat">Beat</span></td></tr>
+<tr><td>Non-GAAP 매출총이익률</td><td>82%</td><td>+1%p</td><td>82%</td><td>81%</td><td>–</td><td>–</td><td><span class="badge b-in">유지</span></td></tr>
+<tr class="self"><td>Non-GAAP 영업이익 (이익률)</td><td><b>223 (27%)</b></td><td class="pos">+25.3%</td><td>226 (28%)</td><td>178 (24%)</td><td>196~200 (24~25%)</td><td>–</td><td><span class="badge b-beat">Beat +$25M</span></td></tr>
+<tr><td>GAAP 영업이익 (이익률)</td><td>103 (12%)</td><td class="pos">+$80M</td><td>107 (13%)</td><td>23 (3%)</td><td>–</td><td>–</td><td><span class="badge b-in">개선</span></td></tr>
+<tr class="self"><td>Non-GAAP 희석 EPS ($)</td><td><b>1.04</b></td><td class="pos">+26.8%</td><td>1.05</td><td>0.82</td><td>0.92~0.94</td><td>0.93</td><td><span class="badge b-beat">Beat +$0.11</span></td></tr>
+<tr><td>GAAP 순이익 / 희석 EPS</td><td>121 / $0.67</td><td class="pos">+181%</td><td>116 / $0.65</td><td>43 / $0.24</td><td>–</td><td>–</td><td><span class="badge b-in">개선</span></td></tr>
+<tr><td>영업현금흐름</td><td>230</td><td class="pos">+5.5%</td><td>234</td><td>218</td><td>–</td><td>–</td><td></td></tr>
+<tr class="self"><td>FCF (마진)</td><td><b>225 (27%)</b></td><td class="pos">+6.6%</td><td>227 (28%)</td><td>211 (28%)</td><td>175~185 (21~23%)</td><td>–</td><td><span class="badge b-beat">Beat +$45M</span></td></tr>
+<tr><td>현금·단기투자</td><td>2,251</td><td>–</td><td>2,299</td><td>–</td><td>–</td><td>–</td><td></td></tr>
+</table></div>
+<p class="note">컨센서스: 매출·EPS는 LSEG(CNBC 보도), RPO는 StockAnalysis 인용치. 가이던스 대비 차이는 가이던스 중간값 기준(KT 계산). 3Q 자사주 매입은 약 31.8만 주, $60M(컨콜), 9개월 누적 $432M.</p>
+
+<h3>2-2. 사업 구성·고객 지표</h3>
+<div class="tw"><table>
+<tr><th class="l">지표</th><th>3Q FY27</th><th>2Q FY27</th><th>3Q FY26</th><th>변화</th><th class="l">코멘트</th></tr>
+<tr><td>미국 매출 ($M)</td><td>665</td><td>638</td><td>590</td><td class="pos">+12.7% YoY</td><td class="l">2Q +10.2% → 3Q +12.7%로 가속 (컨콜: 미 연방·대기업 강세)</td></tr>
+<tr><td>해외 매출 ($M)</td><td>169</td><td>167</td><td>152</td><td class="pos">+11.2% YoY</td><td class="l">2Q +12.1%에서 소폭 둔화</td></tr>
+<tr class="self"><td>순매출유지율 NRR (TTM)</td><td><b>109%</b></td><td>107%</td><td>106%</td><td class="pos">+2%p QoQ</td><td class="l">6개 분기 연속 106~107%에 머물다 반등</td></tr>
+<tr><td>ACV $10만+ 고객</td><td>5,370</td><td>5,255</td><td>5,030</td><td class="pos">+115 QoQ / +6.8% YoY</td><td class="l">분기 순증 115개 (2Q +75, 1Q +80)</td></tr>
+<tr class="self"><td>ACV $100만+ 고객</td><td><b>630</b></td><td>600+</td><td>–</td><td class="pos">+21% YoY</td><td class="l">대기업이 성장 1순위 동인 (2Q 컨콜과 동일)</td></tr>
+<tr><td>전체 고객 수</td><td>약 20,000</td><td>약 20,000</td><td>약 20,000</td><td>–</td><td class="l">신규 로고보다 기존 고객 업셀 위주</td></tr>
+<tr><td>순증 cRPO ($M, QoQ)</td><td>86</td><td>86</td><td>63</td><td class="pos">+36% YoY</td><td class="l">3Q 순증 cRPO가 전년 동기 대비 1.4배 (KT 계산)</td></tr>
+</table></div>
+<p class="note">Okta는 Workforce Identity / Customer Identity(Auth0) 매출을 따로 공시하지 않음. 지역 매출·NRR·$10만+ 고객은 Fiscal.ai 집계(10-Q 기반).</p>
+
+<h3>2-3. 5개 분기 추이</h3>
+<div class="tw"><table>
+<tr><th class="l">항목</th><th>3Q FY26</th><th>4Q FY26</th><th>1Q FY27</th><th>2Q FY27</th><th>3Q FY27</th></tr>
+<tr><td>매출 ($M)</td><td>742</td><td>761</td><td>765</td><td>805</td><td><b>834</b></td></tr>
+<tr><td>매출 YoY</td><td>12%</td><td>11%</td><td>11%</td><td>11%</td><td><b>12%</b></td></tr>
+<tr><td>구독매출 YoY</td><td>11%</td><td>11%</td><td>11%</td><td>12%</td><td><b>13%</b></td></tr>
+<tr class="self"><td>cRPO YoY</td><td>13%</td><td>12%</td><td>12%</td><td>14%</td><td><b>15%</b></td></tr>
+<tr><td>NRR (TTM)</td><td>106%</td><td>106%</td><td>107%</td><td>107%</td><td><b>109%</b></td></tr>
+<tr><td>Non-GAAP 영업이익률</td><td>24%</td><td>26%</td><td>25%</td><td>28%</td><td><b>27%</b></td></tr>
+<tr><td>FCF 마진</td><td>28%</td><td>33%</td><td>35%</td><td>28%</td><td><b>27%</b></td></tr>
+<tr><td>cRPO 가이던스 대비 초과 ($M, 중간값)</td><td>–</td><td>–</td><td>+54</td><td>+75</td><td><b>+76</b></td></tr>
+</table></div>
+<p class="note">cRPO 성장률은 1Q 12% → 2Q 14% → 3Q 15%로 2개 분기 연속 가속. 회사는 매 분기 cRPO 가이던스를 약 3%p씩 넘어섰음.</p>
+
+<h3>2-4. 가이던스</h3>
+<div class="tw"><table>
+<tr><th class="l">4Q FY27 가이던스</th><th>가이던스</th><th>YoY (4Q FY26 대비)</th><th>컨센서스</th><th>판정</th></tr>
+<tr class="self"><td>매출 ($M)</td><td>837~841</td><td>+10~11% (761)</td><td>838</td><td><span class="badge b-in">부합</span>하단은 컨센 미달</td></tr>
+<tr><td>cRPO ($M)</td><td>2,818~2,828</td><td>+12~13% (2,513)</td><td>–</td><td><span class="badge b-part">3Q +15% 대비 감속 가정</span></td></tr>
+<tr><td>Non-GAAP 영업이익 ($M)</td><td>206~210 (24~25%)</td><td>+2~4% (202, 26%)</td><td>–</td><td><span class="badge b-miss">이익률 YoY 하락</span></td></tr>
+<tr class="self"><td>Non-GAAP 희석 EPS ($)</td><td>0.97~0.99</td><td>+8~10% (0.90)</td><td>1.03</td><td><span class="badge b-miss">Miss</span></td></tr>
+<tr><td>FCF ($M)</td><td>238~248 (28~30%)</td><td>-2~-6% (252, 33%)</td><td>–</td><td><span class="badge b-in">–</span></td></tr>
+</table></div>
+<p class="note">가정: 희석주식 약 1.84억 주, Non-GAAP 세율 21%.</p>
+
+<div class="tw"><table>
+<tr><th class="l">FY27 연간 가이던스 변천</th><th>3월 (4Q26)</th><th>5월 (1Q27)</th><th>8월 (2Q27)</th><th>12월 (3Q27)</th><th>8월 대비</th></tr>
+<tr class="self"><td>매출 ($M)</td><td>3,170~3,190 (+9%)</td><td>3,185~3,205 (+9~10%)</td><td>3,216~3,226 (+10~11%)</td><td><b>3,241~3,245 (+11%)</b></td><td class="pos">중간값 +$22M</td></tr>
+<tr><td>Non-GAAP 영업이익 ($M)</td><td>–</td><td>806~826 (25~26%)</td><td>830~840 (26%)</td><td><b>846~850 (26%)</b></td><td class="pos">+$13M</td></tr>
+<tr><td>Non-GAAP EPS ($)</td><td>–</td><td>3.79~3.87</td><td>3.90~3.94</td><td><b>3.98~4.00</b></td><td class="pos">+$0.07</td></tr>
+<tr class="self"><td>FCF ($M)</td><td>850~880 (27~28%)</td><td>855~885 (27~28%)</td><td>910~930 (28~29%)</td><td><b>960~970 (30%)</b></td><td class="pos">+$45M</td></tr>
+</table></div>
+<p class="note">매출 가이던스에는 전문서비스를 GSI 파트너로 넘기는 결정에 따른 약 1%p 역풍이, FCF 가이던스에는 자사주 매입·2026년 만기 전환사채 현금 상환에 따른 이자수익 감소 약 1%p가 반영돼 있음(연초부터 동일).</p>
+
+<div class="box warn"><b class="t">4Q 이익 가이던스가 약해 보인 이유 (KT 계산)</b>
+<ul>
+<li>8월 연간 가이던스에서 1Q·2Q 실적과 3Q 가이던스를 빼면 4Q에 깔려 있던 값은 <b>매출 약 $836M · 영업이익 약 $220M · EPS 약 $1.03 · FCF 약 $242M</b>. 컨센서스 4Q EPS $1.03은 이 값을 그대로 따른 것.</li>
+<li>새 가이던스는 매출 $839M(중간값, +$3M) · FCF $243M(동일)로 사실상 유지했지만, <b>영업이익은 $208M으로 약 $12M, EPS는 $0.98로 약 $0.05 낮춤</b>.</li>
+<li>즉 3Q 영업이익 초과분 $25M 중 연간 상향에는 $13M만 반영 → 4Q 비용 증가를 가정. → 컨콜에서 Tighe CFO가 밝힌 이유: <b>FY26 증원분 소화를 마치고 4Q부터 영업 인력 증원 재개 + R&amp;D 투자 확대</b>, "성장이 1순위" (Q&amp;A 3번)</li>
+</ul></div>
+
+<h3>2-5. 2Q 컨콜에서 제시한 3Q 가이던스 vs 실제</h3>
+<div class="tw"><table>
+<tr><th class="l">항목</th><th>2Q 컨콜 가이던스 (8/26)</th><th>3Q 실제</th><th>차이</th></tr>
+<tr><td>매출 성장률</td><td>+10%</td><td><b>+12%</b></td><td class="pos">+2%p</td></tr>
+<tr class="self"><td>cRPO 성장률</td><td>+11~12%</td><td><b>+15%</b></td><td class="pos">+3~4%p</td></tr>
+<tr><td>Non-GAAP 영업이익률</td><td>24~25%</td><td><b>27%</b></td><td class="pos">+2~3%p</td></tr>
+<tr><td>FCF 마진</td><td>21~23%</td><td><b>27%</b></td><td class="pos">+4~6%p</td></tr>
+</table></div>
+<p class="note">2Q 컨콜에서 Tighe CFO는 "1·2Q가 강했지만 3Q 가이던스에는 같은 보수적 가이던스 원칙을 적용했다"고 밝혔음 → 3Q에도 같은 패턴으로 전 항목 상회.</p>
+
+<h3>2-6. 주가 반응</h3>
+<div class="grid3">
+ <div class="card"><h4>12/1 정규장</h4><div class="big">$206.28</div><p class="note">실적 발표 전 -4.6% (전일 $216.20)</p></div>
+ <div class="card"><h4>시간외</h4><div class="big neg">약 -8%</div><p class="note">약 $190 · 4Q EPS 가이던스 미달 영향</p></div>
+ <div class="card"><h4>연초 대비</h4><div class="big pos">+139%</div><p class="note">2025년 말 $86.47 · 52주 저점 $62.93(4/10), 고점 $232.13(10/9) · 2Q 발표 다음날 +28.6%</p></div>
+</div>
+</section>
+
+<section id="s3">
+<h2><span class="num">3</span>경영진 준비발언</h2>
+
+<h3>3-1. Todd McKinnon (CEO)</h3>
+<ul>
+<li><b>총평</b>: 옥타·Auth0 두 핵심 플랫폼 전반에서 강세. 특히 대기업, 파트너 기여, 신제품이 두드러짐</li>
+<li><b>신제품</b>
+ <ul><li>부킹의 30% 이상 차지, 모든 제품이 빠르게 성장하고 OIG(아이덴티티 거버넌스)가 최대 기여</li>
+ <li>신제품이 하나라도 들어간 딜은 평균 ACV 약 40% 높음 (2Q와 같음)</li>
+ <li>올해 최우선 과제 중 하나는 대형 조직에서 더 크게 들어가고 더 빨리 확장하는 것</li></ul></li>
+<li><b>역대 최대 딜 2건</b>
+ <ul><li>1위: 포춘 100 기업이 신규 Workforce Identity 고객으로 가입. 코어 액세스·적응형 MFA·ITP·액세스 게이트웨이·라이프사이클 관리·워크플로까지 "아이덴티티 보안 패브릭"을 구축할 수 있다는 점이 결정적이었고, 앞으로 확장 여지가 큼</li>
+ <li>2위(몇 주 뒤): Workforce와 Auth0를 합쳐 ACV가 이미 8자리인 포춘 100 고객. 좌석·MAU 증설에 Okta for AI Agents·ISPM을 더해 ACV 약 60% 증가</li>
+ <li>두 딜의 공통 요인은 제품의 폭과 깊이</li></ul></li>
+<li><b>AI 보안 (Okta for AI Agents)</b>
+ <ul><li>"남들이 말할 때 우리는 이미 출하 중"이라는 2Q 발언을 이어, 3Q에 AI 고객 기반이 2배 이상으로 늘었고 기술·헬스케어 대형 딜 포함</li>
+ <li>옥타를 IdP로 쓰지 않는 기업에서 첫 수주. 선택 이유는 동급 최고의 에이전트 보안과, 벤더 종속 없이 모든 에이전트·환경에서 작동하는 중립성</li></ul></li>
+<li><b>에이전트 SSO 출시</b>
+ <ul><li>에이전트가 기업 IdP를 통해 앱에 연결하게 해 주는 개방형 프로토콜 Cross App Access 기반</li>
+ <li>기존 Workforce SSO 고객에게 추가 비용 없이 포함. 초기 채택이 강하고 Okta for AI Agents로 업그레이드할 기회가 됨</li></ul></li>
+<li><b>에이전트 보안의 4가지 질문</b>: 에이전트는 어디 있나 / 무엇을 할 수 있나 / 무엇을 하고 있나 / 어떻게 대응하나 (2Q에는 '어디 있나·무엇에 연결되나·무엇을 할 수 있나' 3가지였고, '무엇을 하고 있나'와 '어떻게 대응하나'가 새로 들어감). 아이덴티티가 모든 에이전트의 단일 기준 정보가 돼 다른 보안 투자의 효과도 키운다고 설명</li>
+<li><b>AI가 만든 두 가지 변화의 힘</b>
+ <ul><li>① 새 취약점과 AI 기반 공격이 급증하면서, 노후 온프렘 인프라가 감당하지 못하는 '패치되지 않은 보안 부채'가 드러남</li>
+ <li>② 에이전트를 대규모로 배포하려면 현대적 아이덴티티 기반이 필요하다는 인식 → AI 보안에서 시작한 대화가 아이덴티티 현대화 프로젝트로 커짐</li></ul></li>
+<li><b>Oktane·표준·생태계</b>
+ <ul><li>Oktane 발표: 에이전트 행동 모니터링, 런타임 연결 보호, 지속적 에이전트 거버넌스</li>
+ <li>에이전틱 커머스: Auth0 Auth for UCP 얼리 액세스, 개인 에이전트용 표준 Personal Agent Protocol(Poppy) 디자인 파트너 참여, Auth for Personal Agents 베타</li>
+ <li>Blueprint Alliance 출범: 아이덴티티·AI·데이터·앱·인프라·보안 기업들과 에이전틱 스택을 하나의 거버넌스 체계로 운영하는 개방형 아키텍처를 공동 작성</li></ul></li>
+<li><b>기타</b>: 최근 S&amp;P 500 편입</li>
+</ul>
+
+<h3>3-2. Brett Tighe (CFO)</h3>
+<ul>
+<li><b>실적 동인</b>
+ <ul><li>운영 효율화, 매출 성장 가속, 제품 혁신 속도, 파트너 생태계 투자의 성과. 3Q 부킹 호조로 RPO $50억 돌파</li>
+ <li>가장 중요한 성장 레버는 대형 고객: ACV $100만+ 고객 20% 이상 증가. 신규 로고와 함께 좌석·MAU 증가, 신제품 추가로 업셀·크로스셀 강세</li>
+ <li>영업 조직이 안정적이고 이직률이 낮은 가운데 생산성이 계속 오름</li></ul></li>
+<li><b>미 연방</b>: 성과 양호. 공공은 최근 2년간 가장 빨리 성장한 버티컬 중 하나이고 "이제 막 표면을 긁기 시작한 단계"</li>
+<li><b>파트너</b>
+ <ul><li>파트너 소싱 ARR +130%, 파트너가 참여한 딜의 평균 규모는 직접 판매의 약 4배, 상위 20개 딜 전부 채널 참여</li>
+ <li>AWS와 다년 협력 계약 확대(11월). AWS 마켓플레이스 누적 거래가 2025년 초 $10억(입점 약 4년) → 2년도 안 돼 $20억 돌파</li></ul></li>
+<li><b>자본배분</b>: 현금·단기투자 약 $22.5억. 3Q에 약 31.8만 주를 $6천만에 매입·소각, $10억 프로그램 중 $4.95억 잔여</li>
+<li><b>가이던스</b>: 4Q 매출 +10~11%, cRPO +12~13%, 영업이익률 24~25%, FCF 마진 28~30% / FY27 매출 +11%, 영업이익률 26%, FCF 마진 30%. "신중한 가이던스 방식 유지", "비용 규율을 지키면서 성장 투자가 최우선"</li>
+</ul>
+</section>
+
+<section id="s4">
+<h2><span class="num">4</span>Q&amp;A 상세 (애널리스트 21명, 질문 전부)</h2>
+<div class="tw"><table>
+<tr><th>#</th><th class="l">애널리스트</th><th class="l">주제</th><th>답변자</th><th>답변</th></tr>
+<tr><td>1</td><td class="l">Saket Kalia (Barclays)</td><td class="l">고객 아이덴티티(CIAM) 현황·경쟁</td><td>McKinnon</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>2</td><td class="l">Junaid Siddiqui (Truist)</td><td class="l">$100만+ 고객 강세의 원천, 미드마켓 재현</td><td>McKinnon, Tighe</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr class="self"><td>3</td><td class="l">Brad Zelnick (Deutsche Bank)</td><td class="l">4Q 이익률 가이던스 하향 이유</td><td>Tighe</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>4</td><td class="l">Josh Tilton (Wolfe)</td><td class="l">AI 제품의 플랫폼 효과, 도입 고객의 차이</td><td>McKinnon, Kelleher</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>5</td><td class="l">Eric Heath (KeyBanc)</td><td class="l">에이전트 아이덴티티 시장 성숙도·장애물</td><td>McKinnon</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>6</td><td class="l">Meta Marshall (Morgan Stanley)</td><td class="l">전문 서비스 병목</td><td>Kelleher, McKinnon</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>7</td><td class="l">Joe Gallo (Jefferies)</td><td class="l">경쟁 상대, 하이퍼스케일러(아마존 발표)</td><td>McKinnon</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>8</td><td class="l">Todd Weller (Stephens)</td><td class="l">NRR 개선 요인·전망</td><td>Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>9</td><td class="l">John DiFucci (Guggenheim)</td><td class="l">성장 가속 분해, OIG·OPA 여지</td><td>McKinnon, Tighe, Kelleher</td><td><span class="badge b-part">부분</span></td></tr>
+<tr class="self"><td>10</td><td class="l">Itay Kidron (Oppenheimer)</td><td class="l">4Q 갱신 비중, cRPO 가이던스 감속</td><td>Kelleher, Tighe</td><td><span class="badge b-na">미답변 포함</span></td></tr>
+<tr><td>11</td><td class="l">Peter Levine (Evercore)</td><td class="l">암호 체계가 깨질 경우의 아키텍처 견고성</td><td>McKinnon</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>12</td><td class="l">Rudy Kessinger (D.A. Davidson)</td><td class="l">cRPO → 구독매출 시차</td><td>Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>13</td><td class="l">Richard Poland (Wells Fargo)</td><td class="l">AI 에이전트 포함 시 딜 규모 상승폭</td><td>McKinnon, Kelleher</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>14</td><td class="l">Shrenik Kothari (Baird)</td><td class="l">위협 환경 변화와 대기업 현대화 예산</td><td>McKinnon</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>15</td><td class="l">Shaul Eyal (TD Cowen)</td><td class="l">수요·가격·지역 변화, 플렉스 계약</td><td>Kelleher, Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+<tr class="self"><td>16</td><td class="l">Keith Bachman (BMO)</td><td class="l">FY28 성장 공식, AI 기여 시점</td><td>McKinnon, Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+<tr class="self"><td>17</td><td class="l">Adam Tindle (Raymond James)</td><td class="l">'20% 성장' 기대 vs 커버리지 비율</td><td>Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>18</td><td class="l">Adam Borg (Stifel)</td><td class="l">PAM(OPA) 현황</td><td>McKinnon</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>19</td><td class="l">Yun Kim (Loop Capital)</td><td class="l">AI 에이전트 제품 배포 주기</td><td>McKinnon</td><td><span class="badge b-part">부분</span></td></tr>
+<tr><td>20</td><td class="l">Luke Morison (Canaccord)</td><td class="l">아이덴티티 카테고리 경계·경쟁 구도</td><td>McKinnon</td><td><span class="badge b-beat">답변</span></td></tr>
+<tr><td>21</td><td class="l">Mike Cikos (Needham)</td><td class="l">4Q 갱신 물량, 딜 앞당김 여부</td><td>Tighe</td><td><span class="badge b-part">부분</span></td></tr>
+</table></div>
+<p class="note">부분: 질문의 일부(수치·특정 항목)에 답하지 않음. 미답변: 질문한 수치를 공개하지 않음. 강조 행은 주가·가이던스 해석에 직접 영향을 주는 질문.</p>
+
+<div class="qa"><div class="qh"><div class="who">#1 · Saket Kalia (Barclays) → McKinnon <span class="badge b-part">부분: 경쟁 구도 언급 없음</span></div>
+<div class="qt">전담 영업팀 운영 1년이 더 지났고 코로나 이후 이탈도 상당 부분 지나갔을 텐데, 아이덴티티에서 여전히 가장 빠르게 크는 영역일 고객 아이덴티티(CIAM) 시장의 성장과 경쟁 환경을 어떻게 보나?</div></div>
+<div class="ab"><ul>
+<li>CIAM도 강했고 Workforce·Auth0 모두 특히 대기업에서 강했음</li>
+<li>올해 3대 우선순위는 ① AI(Okta for AI Agents) ② 대기업 ③ 공공·연방이었고 모두 강했지만 대기업이 특히 강함 ($100만+ 고객 +20% 이상)</li>
+<li>CIAM은 <b>아직 AI발 가속을 겪지 않았고 앞으로 겪을 것</b>. 개인 에이전트가 기업들로 하여금 고객용 웹사이트·앱을 재구상하게 만들 것</li>
+<li>전자상거래의 Universal Commerce Protocol(UCP), 웹사이트에서 사람과 에이전트를 구분하는 개방형 프로토콜 Poppy를 예로 들며, 에이전틱 커머스로 <b>내년에 더 가속될 수 있다</b>고 언급. 리더 지위를 지키도록 투자 중</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#2 · Junaid Siddiqui (Truist) → McKinnon, Tighe</div>
+<div class="qt">$100만+ ACV 코호트의 대기업 모멘텀 중 얼마가 광범위한 플랫폼 통합에서, 얼마가 더 큰 초기 도입에서 오나? 커머셜·미드마켓에서도 재현할 수 있나?</div></div>
+<div class="ab"><div class="sp">McKinnon</div><ul>
+<li>답은 "둘 다". 추세는 아이덴티티 투자 확대, 레거시 업그레이드, 플랫폼 집중이며 아직 초기</li>
+<li>거버넌스·에이전트 아이덴티티·PAM·CIAM·Workforce·ISPM·ITDR까지 "전부 가진 곳은 우리뿐"</li>
+<li>역대 1위 딜(포춘 100 리테일, 신규): 레거시 온프렘 아이덴티티로는 강력한 인증과 AI 시대에 필요한 유연성을 갖출 수 없어 교체. <b>플랫폼 모듈 몇 개만 산 것이라 업셀 여지가 큼</b></li>
+<li>역대 2위 딜(기존 최대 고객 중 하나): 나머지 플랫폼을 업셀했고 <b>Okta for AI Agents에만 수백만 달러</b>. 사실상 전사적으로 옥타로 표준화</li>
+<li>늘 강점이던 커머셜 부문도 잘 실행 중</li></ul>
+<div class="sp">Tighe</div><ul><li>2Q·3Q 모두 최상단만이 아니라 SMB까지 전방위로 강했음. SMB는 수년간 '머신' 역할</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#3 · Brad Zelnick (Deutsche Bank) → Tighe</div>
+<div class="qt">4Q 이익률 가이던스가 이전 가이던스에 내재된 수준보다 낮다. 룰 오브 40을 엄격히 지켜 온 걸 보면 앞으로를 매우 강하게 본다는 뜻으로 해석할 수 있는데, 플러스·마이너스 요인은?</div></div>
+<div class="ab"><ul>
+<li>사업을 매우 낙관하고 있어 <b>성장이 1순위</b>. 룰 오브 40은 수년간 경영 기준이었지만 지금 보이는 기회를 감안하면 성장이 우선</li>
+<li>① <b>고투마켓</b>: 지난 2개 분기는 FY26 내내 늘린 영업 인력을 소화하는 기간이었고, <b>4Q부터 다시 인력을 늘림</b>. 더 빨리 성장할 기회가 보이기 때문</li>
+<li>② <b>R&amp;D</b>: 신제품이 계속 나오고 있어 혁신에 "불을 더 지피기" 위해 투자 확대</li>
+<li>이 두 영역이 <b>FY28에도 주된 투자처</b>. FY28 계획은 앞으로 두어 달 동안 마무리</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#4 · Josh Tilton (Wolfe) → McKinnon, Kelleher</div>
+<div class="qt">① SSO·MFA·PAM 같은 핵심 구성요소는 이미 있었고 진짜 게임체인저는 AI 제품 출시인데, 이제 옥타 중심으로 플랫폼을 통합하려는 의지가 커졌나? ② AI 보안 제품을 이미 도입한 고객과 아직 안 한 고객을 가르는 건 무엇인가?</div></div>
+<div class="ab"><div class="sp">McKinnon</div><ul>
+<li><b>지금 모멘텀은 AI 제품에서 오는 게 아님</b>. AI 고객이 분기 중 2배가 됐지만 전체 사업 대비 매우 초기</li>
+<li>에이전트 아이덴티티의 기준 시스템(system of record)이 되는 건 언젠가 <b>전체 사업보다 커질 수 있는 기회</b></li>
+<li>AI 제품 덕에 플랫폼 전체에 대한 관심이 커지는 효과는 있지만 아직 초기이고, 오늘 성장의 큰 동인은 아님</li>
+<li>지금 성장 동인은 넓은 아이덴티티 보안 제품군과 그것을 명확하게 파는 영업 실행. 기대하는 업사이드는 ① 에이전틱 아이덴티티 사업 자체 ② 유일한 정식 출시(GA) 제품을 가진 리더로서 플랫폼 나머지를 끌어오는 효과(풀스루)</li></ul>
+<div class="sp">Kelleher</div><ul>
+<li>2만 곳 넘는 고객이 있고, 만나는 모든 CIO·CISO가 에이전트 보안 투자가 필요하다는 건 이해함. 지난 3개 분기 파이프라인 구축·전환 성과도 좋음</li>
+<li>다만 <b>어떻게 시작할지 이해하기엔 시장이 초기</b> → 한 달 전 출범한 Blueprint Alliance로 업계 전체가 구매자에게 시작 방법을 제시</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#5 · Eric Heath (KeyBanc) → McKinnon</div>
+<div class="qt">CISO들이 에이전트 보안에서 아이덴티티가 최우선이라는 데는 동의하지만 시장은 여전히 미성숙해 보인다. 에이전트 아이덴티티 시장의 성숙도, 도입의 가장 큰 장애물, 고객이 요구하는 핵심은?</div></div>
+<div class="ab"><ul>
+<li>Okta for AI Agents는 4월 30일부터 정식 출시 상태. 경쟁 제품 상당수는 아직 출시 전이라 이미 앞서 있음</li>
+<li>도입 문턱: ChatGPT 하나, Agentforce 에이전트 하나 같은 <b>'한 회사의 에이전트 하나' 단계를 넘어</b> 여러 공급사 에이전트와 자체 개발 에이전트를 쓰게 된다는 걸 이해해야 함 → 그때 독립·중립 플랫폼이 필요하다는 게 분명해짐</li>
+<li>모두가 에이전트를 들고 오고 기업도 직접 만들 것이므로 모든 회사가 이 단계를 거치게 됨</li>
+<li>15~18년 전 아이덴티티와 같은 패턴: "윈도우 서버·Exchange·SaaS 몇 개면 중앙 아이덴티티는 필요 없다"던 시기를 지나 클라우드 전환 후 3~5년 만에 필수가 됨. 리더 지위를 활용해 이 영역의 기준 시스템을 차지하겠다</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#6 · Meta Marshall (Morgan Stanley) → Kelleher, McKinnon</div>
+<div class="qt">이번 실적 시즌 내내 전문 서비스 인력 부족 이야기가 나온다. 업무를 파트너에게 넘겨 왔지만, 서비스가 병목이 되는 현상을 어떻게 보고 서비스 조직 전략은 어떻게 바뀌나?</div></div>
+<div class="ab"><div class="sp">Kelleher</div><ul>
+<li>내부 역량과 SI·채널 파트너 간 균형에 만족. 상위 20개 딜 모두 파트너 참여, 파트너 참여 딜은 직접 판매의 4배 규모</li>
+<li>채널을 받쳐 줄 자체 전문 서비스 역량을 충분히 유지하고 파트너 역량 확보도 지원</li></ul>
+<div class="sp">McKinnon</div><ul>
+<li>"AI 시대의 아이러니": 모두 AI가 일자리를 없앨까 걱정하는데 <b>가장 수요가 많은 직무는 현장 배치 엔지니어(FDE)와 전문 서비스 인력</b></li>
+<li>그래서 Blueprint Alliance로 AWS·구글·Wiz·Databricks·CrowdStrike·Zscaler와 함께 설계 패턴을 제시해 고객의 혼란을 줄이려 함</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#7 · Joe Gallo (Jefferies) → McKinnon <span class="badge b-part">부분: 아마존 발표에 대한 직접 코멘트 없음</span></div>
+<div class="qt">선점 우위는 이해하지만 많은 벤더가 쫓아오고 있고 오늘 아마존 발표도 있었다. 수십 건 딜에서 누구와 경쟁했나? 하이퍼스케일러와는 경쟁인가 파트너십인가?</div></div>
+<div class="ab"><ul>
+<li>문턱은 벤더 간 맞대결(bake-off)이 아니라 <b>고객이 여러 에이전트에 걸친 플랫폼 서비스가 필요하다고 인식하는 시점</b>. 그 단계에서 옥타는 매우 잘함</li>
+<li>고객이 떠올리는 대안은 마이크로소프트·아마존·구글 각 플랫폼의 자체 아이덴티티. 그걸 택하면 해당 플랫폼에 묶인다는 걸 깨닫게 됨 (일부는 실제로 한 플랫폼을 택함)</li>
+<li>AI는 여러 플랫폼·개발 하네스·모델이 공존할 것이 확실하므로, 중립 아이덴티티 계층에 거는 베팅은 탄탄하다</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#8 · Todd Weller (Stephens) → Tighe <span class="badge b-part">부분: 기여도 수치 분해 없음</span></div>
+<div class="qt">NRR이 2%p 개선됐는데 좌석·MAU 확대와 크로스셀이 각각 얼마나 기여했나? 앞으로 NRR은?</div></div>
+<div class="ab"><ul>
+<li>신제품 크로스셀과 좌석·MAU 증가가 건강하게 섞인 결과</li>
+<li>바탕에는 옥타의 특징인 <b>매우 건전한 총유지율(GRR)</b>이 있고, 이번 회계연도 남은 기간 그 범위를 유지할 것</li>
+<li>NRR은 신규 대 업셀 판매 비중에 따라 <b>현 수준에서 소폭 오르내릴 것</b>. FY27 남은 기간은 이 범위. FY28 전망은 연간 계획 확정 후 제시</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#9 · John DiFucci (Guggenheim) → McKinnon, Tighe, Kelleher <span class="badge b-part">부분: 제품별 정량 분해 없음</span></div>
+<div class="qt">구독매출이 다시 가속하고 있고, 자체 계산으로는 올해 매 분기 신규 ACV 성장률이 구독매출 성장률보다 높다. 이 가속을 핵심 아이덴티티·OIG·OPA·Okta for Agents로 나눠 줄 수 있나? 특히 OIG·OPA 시장에 남은 여지는?</div></div>
+<div class="ab"><div class="sp">McKinnon</div><ul>
+<li>올해 계획의 세 기둥 중 ① AI 에이전트 제품은 <b>아직 실적에 의미 있는 규모가 아님</b> ② 대기업이 가장 큰 기여 (역대 1·2위 딜) ③ <b>연방: 상위 10개 딜 중 3건</b>. 연방은 낡은 시스템을 패치하기보다 현대화해야 하고, 양자내성암호(PQC) 전환을 이끄는 규제 환경이라 업그레이드 수요가 클 것</li>
+<li>OIG: 큰 시장이고 <b>향후 2년 안에 거버넌스 분야 최대 벤더가 될 것</b>. 제품이 더 낫고 미드마켓까지 넓혀 시장 자체를 키웠으며 플랫폼과 통합되는 장점이 있음</li></ul>
+<div class="sp">Tighe</div><ul><li>신제품 비중 30% 안에서 거버넌스가 계속 1위. 이미 상당한 규모의 사업이고 수년간 성장 레버</li></ul>
+<div class="sp">Kelleher</div><ul><li>OIG는 탄탄한 첫 진입(land) 제품으로 진화했고 레거시 온프렘 교체 건에서 랜딩 중</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#10 · Itay Kidron (Oppenheimer) → Kelleher, Tighe <span class="badge b-na">미답변: 4Q 갱신 비중(%) 공개 안 함</span></div>
+<div class="qt">① 연간 갱신 물량 중 몇 %가 4Q에 있나? ② 포트폴리오가 넓어져 갱신 협상이 길어지나? ③ cRPO 가이던스가 다소 실망스럽다. 지난 2년간 cRPO가 11%~14.5% 사이에 갇혀 돌파하지 못하고 있고, 작년엔 4Q에 오히려 올랐는데 이번 4Q엔 왜 크게 한 단계 내려가나?</div></div>
+<div class="ab"><div class="sp">Kelleher</div><ul>
+<li>갱신 대화 기간이 의미 있게 길어지는 현상은 없음. 오히려 쓸 수 있는 제품이 늘어 <b>갱신 때 업셀할 거리가 많아짐</b></li></ul>
+<div class="sp">Tighe</div><ul>
+<li>갱신을 잘 실행해 총유지율이 건전하게 유지되고 있고 NRR에도 반영됨</li>
+<li>4Q cRPO 가이던스: <b>이례적인 두 분기를 막 지났다</b>는 점을 기억해야 함. "장부의 거의 모든 숫자가 3Q가 2Q보다 강했다"</li>
+<li>그래도 <b>같은 가이던스 원칙</b>을 따랐고 가이던스에 자신 있음. 4Q와 FY28 이후도 기대</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#11 · Peter Levine (Evercore) → McKinnon <span class="badge b-part">부분: 구체적 추가 보호 계층 언급 없음</span></div>
+<div class="qt">Anthropic 관련 암호 기술 헤드라인을 감안하면, 디지털 서명이 옥타 인증 아키텍처의 상당 부분을 떠받치는데, 암호가 깨지거나 표준이 무력화되면 아키텍처와 MFA 같은 인가 통제는 얼마나 견고한가? 다른 보호 계층은?</div></div>
+<div class="ab"><ul>
+<li>업계 전체처럼 암호화·디지털 서명(대칭·비대칭)에 의존. 최대 강점은 <b>모든 게 중앙에서 관리돼 매우 빠르게 적응할 수 있다는 점</b></li>
+<li>어떤 변화가 올지, 어떻게 대응할지는 추측이 돼 구체적으로 말하기 어려움. 다만 중앙 패치처럼 알고리즘 변경이든 예기치 못한 수학적 진전이든 누구보다 빨리 대응 가능</li>
+<li>고객은 불확실성 속에서 강력한 인증·패치·모니터링 역량·민첩성 같은 기본에 집중. 이번 분기 대형 딜도 "낡은 레거시에 묶이지 않고 빨리 대응하고 싶다"는 게 핵심 동기였음</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#12 · Rudy Kessinger (D.A. Davidson) → Tighe <span class="badge b-part">부분: 시차 수치 없음</span></div>
+<div class="qt">cRPO 성장률이 최근 두어 분기 14~15%로 가속했는데, cRPO 성장률과 구독매출 성장률 사이에 시차는 얼마나 되나?</div></div>
+<div class="ab"><ul>
+<li>분기 중 딜을 어떻게 부킹하느냐에 따라 다르지만 <b>즉각적이지 않고 시간이 걸림</b></li>
+<li>FY28을 내다볼 땐 과거에 알려 준 <b>커버리지 비율(연말 cRPO ÷ 이듬해 매출)</b>의 과거 평균을 가이던스에 적용해 보라. 올해를 예시로 쓰면 됨</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#13 · Richard Poland (Wells Fargo) → McKinnon, Kelleher <span class="badge b-part">부분: 상승폭 수치 업데이트 없음</span></div>
+<div class="qt">지난 분기 AI 딜이 평균보다 크다고 했고, Oktane에선 "옥타가 4라면 AI는 1~1.5"라고 했다. Okta for AI Agents가 포함될 때 딜 규모 상승폭에 업데이트가 있나?</div></div>
+<div class="ab"><div class="sp">McKinnon</div><ul>
+<li>AI 고객이 2배가 되며 표본이 커졌고 기존 추세가 <b>매우 일관되게</b> 이어짐</li>
+<li>더 고무적인 건 <b>AI 대화가 플랫폼의 여러 제품을 함께 끌어오는 구체적 사례가 늘고 있다는 것</b>. 아직 초기지만 새로운 '히트 제품'이 될 수 있다는 신호</li></ul>
+<div class="sp">Kelleher</div><ul><li>거버넌스가 딜에 붙을 때도 비슷한 딜 규모 상승이 보임</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#14 · Shrenik Kothari (Baird) → McKinnon</div>
+<div class="qt">AI 기반 공격이 노후 인프라의 보안 부채를 드러내 연방 업그레이드와 PQC 의무화를 이끈다고 했는데, 연방 외 대기업에서도 현대화의 긴급성과 예산 우선순위가 의미 있게 바뀌고 있나? OIG·PAM·라이프사이클 등 더 넓은 현대화로 이어지나?</div></div>
+<div class="ab"><ul>
+<li>수년째 그래 왔듯 <b>옥타의 최대 기회는 레거시 업그레이드</b>. 남아 있는 레거시 아이덴티티가 많고, 사이버 취약점 패치 부담이 업그레이드를 가속</li>
+<li>실제로 <b>역대 최대 딜의 한 요인</b>: 그 회사는 온프렘 레거시가 잘 작동하지 않았고, 이를 교체하지 않으면 유연하고 민첩하게 대응할 수 없다고 판단해 우선순위를 올림</li>
+<li>기업들이 관리할 기술이 많아지면서 가능한 곳은 서비스형으로 쓰는 게 합리적</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#15 · Shaul Eyal (TD Cowen) → Kelleher, Tighe <span class="badge b-part">부분: 수요·가격·지역 변화에 직접 답변 없음</span></div>
+<div class="qt">높은 보수성은 다 알고 있다. 수요·가격·지역별로 바뀐 게 있나? 플렉스(flex) 프로그램을 요청하는 고객이 있나?</div></div>
+<div class="ab"><div class="sp">Kelleher</div><ul>
+<li>플렉스형 계약에 관심 있는 고객이 소수 있고 <b>검토 중</b>. 대기업은 선투자를 크게 하고 시간을 두고 유연하게 배포하길 원함</li>
+<li>아직 발표한 건 없지만 <b>향후 분기에 어느 정도 성과를 기대</b></li></ul>
+<div class="sp">Tighe</div><ul>
+<li>제품군이 넓고 깊어져 이제 이런 계약 구조가 가능해짐 (몇 년 전엔 불가능)</li>
+<li>가이던스 원칙은 변함없음. "두 분기 연속 훌륭했고 숫자를 반박하긴 어렵지만, 그것 때문에 원칙을 바꾸진 않는다"</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#16 · Keith Bachman (BMO) → McKinnon, Tighe <span class="badge b-part">부분: 레거시·MFA 둔화 위험엔 직접 답변 없음</span></div>
+<div class="qt">다음 회계연도 성장 공식은? 더 많은 고객이 캐즘을 넘으면 에이전트 아이덴티티가 내년 성장에 의미 있게 더해질 수 있나? 레거시 교체는 지속되나, 아니면 MFA·레거시 쪽이 둔화할 위험은 없나?</div></div>
+<div class="ab"><div class="sp">McKinnon</div><ul>
+<li>에이전트 아이덴티티의 기준 시스템은 <b>현재 어떤 사업보다 커질 수 있음</b>. 관건은 속도</li>
+<li>지금은 얼리어답터 단계(테크 기업 상당수 도달, 다른 산업 일부 곧 도달). 15년 전 클라우드 전환 때도 "AD와 SaaS 하나면 충분하다"던 몇 년이 있었는데, 잠재력 면에서 매우 비슷해 보임</li>
+<li>선두 지위에 연 $6억 이상 R&amp;D를 쏟아부을 수 있다는 점이 다름</li>
+<li><b>기본 시나리오: 지금 궤적을 이어 가다 내년 중 어느 시점에 금액을 공개할 만큼 의미 있는 규모가 됨</b>. 업사이드 시나리오는 그와 함께 플랫폼 나머지를 끌어오는 것</li>
+<li>"매 분기 나와서 흥미롭다고만 하고 의미 있는 규모라고 말하지 않을 수는 없다"</li></ul>
+<div class="sp">Tighe</div><ul>
+<li>AI·거버넌스·핵심 사업 전반에 대한 낙관이 <b>4Q 영업 인력 증원 결정의 이유</b>. 영업 생산성이 개선돼 왔기 때문</li>
+<li>연간 이익률 전망도 다시 올렸음. 성장 가속과 건전한 마진을 동시에 추구</li></ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#17 · Adam Tindle (Raymond James) → Tighe <span class="badge b-part">부분: '20%' 가능성에 직접 답변 회피</span></div>
+<div class="qt">옥타는 올해 사이버 최고 성과 종목 중 하나이고 내년 20% 성장이라는 '위스퍼'가 있다. 78% cRPO 커버리지 지표에 4Q 가이던스와 약간의 업사이드를 적용하면 내년은 20%가 아니라 10%대 중반이다. 이 지표의 플러스·마이너스 요인은? AI 신제품으로 기간 내 부킹이 늘면 지표가 달라지나?</div></div>
+<div class="ab"><ul>
+<li>자체 계산으로는 커버리지 비율이 <b>79%에 가까움</b>. 대략적인 범위를 잡는 용도</li>
+<li>아직 4Q가 남았고 FY28 계획도 확정해야 함. 성장은 <b>매출보다 cRPO에서 먼저 보인다</b>는 점도 감안해야 함</li>
+<li>사업을 매우 낙관. 4Q를 지나 계획을 확정한 뒤 FY28 기대치를 더 이야기하겠다</li>
+</ul>
+<div class="box blue"><b class="t">KT 계산: 커버리지 비율로 본 FY28 매출</b>
+FY26·FY27 실제 비율은 77.0%·77.5%(FY27은 가이던스 중간값 기준), 회사 계산은 약 79%.<br>
+4Q cRPO 가이던스 $2.818~2.828B를 그대로 쓰면 FY28 매출은 약 $3.57~3.65B(+10~12%).<br>
+3Q처럼 가이던스 중간값보다 $76M 많은 약 $2.90B(+15%)가 나오면 약 $3.67~3.74B(+13~15%).</div></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#18 · Adam Borg (Stifel) → McKinnon</div>
+<div class="qt">PAM(OPA) 현황은? 기존 PAM과 함께 배포되나, 교체하나? 주류 채택에 무엇이 필요한가?</div></div>
+<div class="ab"><ul>
+<li>진전에 만족. 주요 PAM 벤더를 대체한 사례는 있으나 <b>OIG 같은 단독 교체는 아직 없고 스위트 일부로 판매</b>. 제품이 성숙하고 레퍼런스가 늘면 단독 교체도 나올 것</li>
+<li>에이전트가 공유 볼트 비밀정보(vaulted secrets)로 리소스에 접근하는 경우 PAM이 그 부분을 맡아 <b>Okta for AI Agents의 중요한 구성요소</b>가 됨</li>
+<li>신제품 부킹 30% 이상에 기여. 신제품이 정말 강해지는 데 5년이 걸리는데 지금 4~4.5년차</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#19 · Yun Kim (Loop Capital) → McKinnon <span class="badge b-part">부분: 초기 배포 기간 수치 없음</span></div>
+<div class="qt">Okta for AI Agents의 일반적인 배포 주기는? 처음부터 전면 배포인가 점진 확장인가? 초기 배포에 걸리는 기간은?</div></div>
+<div class="ab"><ul>
+<li>팔기만 하는 게 아니라 배포되고 고객이 성공해야 장기 사업이 됨. SaaS로 시작한 회사의 DNA라 이 제품에도 고객 성공 자원을 투입</li>
+<li>전형적 경로: 플랫폼이 필요하다는 걸 깨달음 → <b>에이전트 하나(주로 직접 만든 것)로 가동</b> → 다른 에이전트로 확장 → 가장 앞선 고객은 모든 에이전트에 적용하고 보안 스택과 통합</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#20 · Luke Morison (Canaccord) → McKinnon</div>
+<div class="qt">엔드포인트·네트워크 보안 플랫폼, 워크플로·HR 플랫폼까지 아이덴티티로 들어오고 있다. 아이덴티티 카테고리의 경계는 어디에 그어지고, 독립 플랫폼에 남아야 하는 건 무엇인가?</div></div>
+<div class="ab"><ul>
+<li>모든 플랫폼은 자체 아이덴티티를 가질 수밖에 없음. 아이덴티티가 <b>전략적이 되는 건 플랫폼을 넘나들며 다른 플랫폼의 인증·인가·정책을 중재할 때</b>이고, 옥타는 그 한가운데의 기준 시스템이 되는 데 집중</li>
+<li>중립성은 15년간 마이크로소프트와 경쟁하며 단련됨. "마이크로소프트가 15년간 우리를 죽이려 했지만 통하지 않았다"</li>
+<li>장기적으로 Okta for AI Agents가 거대한 사업이 될 뿐 아니라 <b>아이덴티티가 사이버 최대 카테고리, 사이버가 테크 최대 카테고리</b>가 될 수 있다고 봄. 이번 분기 대형 딜은 고객이 리더에 베팅하고 있다는 증거</li>
+</ul></div></div>
+
+<div class="qa"><div class="qh"><div class="who">#21 · Mike Cikos (Needham) → Tighe <span class="badge b-part">부분: 갱신 물량 규모 미공개</span></div>
+<div class="qt">작년 4Q는 실행·파이프 전환·갱신 모두 이례적이었다. 4Q cRPO 가이던스를 볼 때 갱신 물량 규모에 대한 코멘트가 있나? 2·3Q의 조기 갱신이나 딜 앞당김이 4Q 가이던스에 영향을 줬나?</div></div>
+<div class="ab"><ul>
+<li><b>계절적 정상 범위를 벗어나는 요인은 없음</b>. 4Q는 여전히 연중 최대 분기</li>
+<li>2·3Q가 정말 훌륭했다는 점을 포함해 전체를 고려했고, 같은 가이던스 원칙을 고수했을 뿐</li>
+</ul></div></div>
+</section>
+
+<section id="s5">
+<h2><span class="num">5</span>2Q 컨콜 대비 톤 변화</h2>
+<div class="box warn"><b class="t">가장 큰 변화: '효율화'에서 '성장 투자'로</b>
+2Q에는 "운영 효율화에 집중하면서 성장 투자"였고, 지난해 늘린 영업 인력을 소화하는 단계였음. 3Q에는 "성장이 1순위"라고 밝히며 4Q부터 영업 인력 증원을 재개하고 R&amp;D를 늘림. 4Q 이익 가이던스가 약해진 직접적 원인이고, FY28 이익률 가이던스를 볼 때도 핵심 변수.</div>
+
+<div class="tw"><table class="tone">
+<tr><th class="l">주제</th><th class="l">2Q 컨콜 (2026-08-26)</th><th class="l">3Q 컨콜 (2026-12-01)</th><th>변화</th></tr>
+<tr class="self"><td>투자 기조</td><td class="l">운영 효율화에 집중하며 성장 투자. FY26에 늘린 영업 인력 소화 중</td><td class="l">"성장이 1순위". 4Q부터 영업 인력 증원 재개 + R&amp;D 확대, FY28도 같은 두 영역</td><td><span class="badge b-org">전환</span></td></tr>
+<tr><td>실적 자평</td><td class="l">2Q가 4Q 제외 사상 최대 부킹. 최대 딜은 공공 부문</td><td class="l">역대 1·2위 딜 동시 수주. "거의 모든 숫자가 3Q가 2Q보다 강했다"</td><td><span class="badge b-beat">강화</span></td></tr>
+<tr class="self"><td>AI 에이전트 사업</td><td class="l">수십 건 딜, $100만+ 딜 여러 건. "숫자에 보이기엔 너무 작다". FY27은 비중요, FY28 이후 가능성</td><td class="l">AI 고객 2배 이상, 비옥타 IdP 고객 첫 수주, 2위 딜에 수백만 달러 포함. 기본 시나리오 "내년 중 금액을 공개할 만큼 의미 있는 규모"</td><td><span class="badge b-beat">구체화</span></td></tr>
+<tr><td>가이던스 철학</td><td class="l">같은 원칙 유지, "핀에 더 가깝게"</td><td class="l">"2분기 연속 호조여도 원칙은 바꾸지 않는다"</td><td><span class="badge b-in">유지</span></td></tr>
+<tr><td>경쟁</td><td class="l">"가장 큰 경쟁자는 혼란". 마이크로소프트가 우리를 베끼고 있다</td><td class="l">도입 문턱은 벤더 간 맞대결이 아님. 하이퍼스케일러 아이덴티티는 종속을 뜻함. "마이크로소프트가 15년간 우리를 죽이려 했지만 실패"</td><td><span class="badge b-in">유지</span></td></tr>
+<tr><td>표준·생태계</td><td class="l">Cross-App Access 표준 추진, Anthropic이 엔터프라이즈 관리형 인증으로 지원, SaaS 26곳 참여</td><td class="l">에이전트 SSO(Cross-App Access 기반)를 무상으로 배포, Blueprint Alliance 출범, Poppy·UCP 등 에이전틱 커머스 표준 참여</td><td><span class="badge b-beat">실행 단계</span></td></tr>
+<tr><td>가격 모델</td><td class="l">AI 에이전트는 사용자당 과금(기존 단가에 추가). 에이전트 SSO에 사용량 상한 틀만 마련</td><td class="l">대기업 대상 플렉스형 계약 검토 중, 향후 분기 성과 기대</td><td><span class="badge b-navy">신규</span></td></tr>
+<tr><td>연방</td><td class="l">상반기 DOGE 혼란 후 정상화 중, 2Q 최대 딜이 연방</td><td class="l">상위 10개 딜 중 3건. 양자내성암호 규제가 업그레이드를 이끌 것</td><td><span class="badge b-beat">강화</span></td></tr>
+<tr><td>파트너</td><td class="l">상위 20개 딜 전부 파트너 참여, 최대 딜은 파트너 소싱</td><td class="l">파트너 소싱 ARR +130%, 파트너 딜 규모 직접 대비 약 4배, AWS 마켓플레이스 누적 $20억</td><td><span class="badge b-beat">정량화</span></td></tr>
+<tr><td>고객 아이덴티티(CIAM)</td><td class="l">개발자가 LLM·에이전트를 통해 도구를 고르는 시대, 추천 상위 노출이 중요</td><td class="l">아직 AI발 가속 전, 에이전틱 커머스로 내년 가속 가능</td><td><span class="badge b-beat">기대 상향</span></td></tr>
+<tr><td>PAM</td><td class="l">"PAM과 에이전트의 연관성은 과대평가됐다"</td><td class="l">스위트의 일부이자 Okta for AI Agents에서 볼트 비밀정보를 맡는 중요한 구성요소</td><td><span class="badge b-in">미세 조정</span></td></tr>
+<tr><td>위협 환경</td><td class="l">AI 보안 대화가 아이덴티티 현대화로 확장</td><td class="l">AI 기반 공격·취약점 급증이 노후 온프렘의 '보안 부채'를 드러낸다는 논리 추가</td><td><span class="badge b-beat">강화</span></td></tr>
+<tr><td>NRR</td><td class="l">별도 언급 없음</td><td class="l">+2%p 개선, FY27 남은 기간 현 범위 유지</td><td><span class="badge b-navy">신규</span></td></tr>
+<tr><td>자사주 매입</td><td class="l">약 150만 주, $1.25억 매입. 잔여 $5.55억</td><td class="l">약 31.8만 주, $6천만 매입. 잔여 $4.95억</td><td><span class="badge b-miss">둔화</span></td></tr>
+</table></div>
+
+<h3>발언 비교</h3>
+<div class="grid2">
+<div>
+<blockquote class="q"><div class="en">"Still immaterial, still very small, very early innings."</div><div class="ko">"아직 중요하지 않고, 아직 매우 작고, 아주 초반이다."</div><div class="by">2Q · Brett Tighe, AI 기여도 질문에</div></blockquote>
+<blockquote class="q"><div class="en">"…sometime next year it becomes … material enough we talk about the amount."</div><div class="ko">"내년 중 어느 시점에 금액을 이야기할 만큼 의미 있는 규모가 된다."</div><div class="by">3Q · Todd McKinnon, 기본 시나리오</div></blockquote>
+</div>
+<div>
+<blockquote class="q"><div class="en">"We continue to focus on operational efficiencies…"</div><div class="ko">"조직 전반의 운영 효율화에 계속 집중한다."</div><div class="by">2Q · Brett Tighe, 준비발언</div></blockquote>
+<blockquote class="q"><div class="en">"…that growth is the number one priority."</div><div class="ko">"성장이 1순위다."</div><div class="by">3Q · Brett Tighe, 4Q 이익률 질문에</div></blockquote>
+</div>
+</div>
+</section>
+
+<section id="s6">
+<h2><span class="num">6</span>경영진 약속 트래커</h2>
+<h3>6-1. 2Q 이전 약속의 3Q 점검</h3>
+<div class="tw"><table>
+<tr><th class="l">약속 (시점·발언자)</th><th class="l">3Q 결과</th><th>상태</th></tr>
+<tr><td>3Q 가이던스에도 같은 보수적 원칙 적용 (2Q · Tighe)</td><td class="l">매출·cRPO·영업이익률·FCF 모두 가이던스 상회 (cRPO +$76M)</td><td><span class="badge b-beat">이행</span></td></tr>
+<tr><td>AI 에이전트: FY27엔 비중요, FY28 이후 중요해질 수 있음 (2Q · Tighe)</td><td class="l">여전히 비중요. AI 고객 2배 이상, 2위 딜에 수백만 달러. "내년 중 금액 공개" 기본 시나리오 제시</td><td><span class="badge b-in">진행</span></td></tr>
+<tr><td>Permiso 인수: ITP·ISPM과 통합 보안 제품으로 (2Q · McKinnon)</td><td class="l">이번 컨콜에서 직접 언급 없음 (Oktane에서 에이전트 행동 모니터링·런타임 보안 발표)</td><td><span class="badge b-na">미언급</span></td></tr>
+<tr><td>에이전트 SSO를 기본 에디션에 포함, 사용량 과금 틀 마련 (2Q · McKinnon)</td><td class="l">출시, Workforce SSO 고객 무상, 초기 채택 강함. 사용량 과금 전환 언급 없음</td><td><span class="badge b-beat">이행</span></td></tr>
+<tr><td>Cross-App Access를 모든 에이전트 회사로 확산 (2Q · McKinnon)</td><td class="l">에이전트 SSO가 이 프로토콜 기반, Blueprint Alliance로 업계 연합 구성</td><td><span class="badge b-in">진행</span></td></tr>
+<tr><td>Oktane에서 업계 청사진·개방형 표준 제시 (2Q · McKinnon)</td><td class="l">Blueprint Alliance 출범, Poppy 디자인 파트너, Auth for UCP 얼리 액세스</td><td><span class="badge b-beat">이행</span></td></tr>
+<tr><td>연방: 향후 두어 분기 큰 기회 다수 (2Q · McKinnon)</td><td class="l">3Q 상위 10개 딜 중 3건이 연방</td><td><span class="badge b-beat">이행</span></td></tr>
+<tr><td>가격·패키징을 고객에 맞춰 빠르게 개선 (2Q · McKinnon)</td><td class="l">플렉스형 계약 검토 중, 아직 발표 없음</td><td><span class="badge b-in">진행</span></td></tr>
+<tr><td>개발자 CIAM: LLM·에이전트 추천에서 상위 노출 (2Q · McKinnon)</td><td class="l">이번 컨콜에서 업데이트 없음</td><td><span class="badge b-na">미언급</span></td></tr>
+<tr><td>전문 서비스를 GSI 파트너로 이관, FY27 매출 약 1%p 역풍 (연초 · Tighe)</td><td class="l">전문서비스 매출 $15M(-17% YoY). 파트너 딜 규모 약 4배</td><td><span class="badge b-in">진행</span></td></tr>
+<tr><td>자본배분 정기 점검, 자사주 매입 지속 (2Q · Tighe)</td><td class="l">3Q $6천만 매입(2Q $1.25억). 잔여 $4.95억</td><td><span class="badge b-part">속도 둔화</span></td></tr>
+</table></div>
+
+<h3>6-2. 3Q 컨콜의 새 약속 (4Q 이후 확인할 것)</h3>
+<div class="tw"><table>
+<tr><th class="l">약속</th><th>발언자</th><th class="l">확인 시점·방법</th></tr>
+<tr class="self"><td>4Q부터 영업 인력 증원 재개, R&amp;D 투자 확대. FY28 투자도 이 두 영역</td><td>Tighe</td><td class="l">4Q 영업비용·인원, FY28 영업이익률 가이던스</td></tr>
+<tr><td>FY28 계획을 두어 달 안에 확정해 FY28 기대치와 NRR 시각을 제시</td><td>Tighe</td><td class="l">4Q 컨콜 (2027년 3월 초)</td></tr>
+<tr><td>NRR은 FY27 남은 기간 현 범위(109% 안팎)에서 소폭 등락</td><td>Tighe</td><td class="l">4Q NRR</td></tr>
+<tr><td>4Q는 연중 최대 분기, 계절성 정상, 딜 앞당김 없음</td><td>Tighe</td><td class="l">4Q cRPO vs 가이던스 +12~13%</td></tr>
+<tr class="self"><td>AI 에이전트: 기본 시나리오로 내년 중 금액을 공개할 만큼 의미 있는 규모</td><td>McKinnon</td><td class="l">FY28 중 AI 매출·ARR 공개 여부</td></tr>
+<tr><td>향후 2년 안에 거버넌스(OIG) 시장 최대 벤더</td><td>McKinnon</td><td class="l">신제품 부킹 비중, OIG 단독 교체 사례</td></tr>
+<tr><td>플렉스형 계약: 향후 분기에 어느 정도 성과 기대</td><td>Kelleher</td><td class="l">플렉스 프로그램 발표 여부</td></tr>
+<tr><td>CIAM: 에이전틱 커머스로 내년 가속 가능, 투자 중</td><td>McKinnon</td><td class="l">Auth for UCP·Personal Agents 정식 출시, CIAM 코멘트</td></tr>
+</table></div>
+</section>
+
+<section id="s7">
+<h2><span class="num">7</span>스크립트 전문 (한글 번역)</h2>
+<details class="script"><summary>펼쳐서 보기 · 3Q FY27 컨콜 전문 (약 64분)</summary><div class="scr">
+<div class="sec">준비발언</div>
+<p><span class="spk">홍보 영상</span> : (홍보 영상) AI 에이전트를 빠르게 도입하고 있는데, 보안이 따라가야 합니다. &quot;옥타, 우리 에이전트를 찾아서 보호해 줘.&quot; 옥타와 함께라면 에이전트를 그림자 밖으로 끌어내 통제할 수 있습니다. AI 에이전트가 사방에 있는데, 이것들이 무슨 일을 하는지 알고 있나요? 확인해 봅시다. &quot;옥타, 에이전트 활동을 보여 줘.&quot; 옥타는 에이전트가 정확히 무엇을 하는지 보여 줍니다. &quot;AI 에이전트 하나가 정책을 위반하고 있어. 옥타, 찾아서 차단해.&quot; 에이전트가 통제를 벗어나면 확산되기 전에 멈춥니다. 옥타로 AI를 보호하세요.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 안녕하세요, 옥타 2027 회계연도 3분기 실적 웹캐스트에 오신 것을 환영합니다. 저는 옥타 IR 담당 수석부사장 데이브 제나렐리입니다. 오늘은 CEO이자 공동창업자인 토드 매키넌과 CFO 브렛 타이가 발표하고, 사장 겸 COO 에릭 켈러허가 Q&amp;A에 함께합니다. 실적 보도자료 배포와 거의 동시에 IR 웹사이트에 보충 설명 자료를 게시했습니다. 오늘 미팅에는 1995년 민간증권소송개혁법(PSLRA)의 면책 조항에 따른 미래예측 진술이 포함되며, 재무 전망과 시장 포지셔닝에 관한 진술 등이 이에 해당합니다. 미래예측 진술에는 알려진·알려지지 않은 위험과 불확실성이 따르며, 이로 인해 실제 결과·성과·성취가 미래예측 진술에서 명시하거나 암시한 것과 크게 다를 수 있습니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 미래예측 진술은 작성 시점 기준 경영진의 믿음과 가정만을 나타냅니다. 재무 실적에 영향을 줄 수 있는 요인은 이전에 제출한 10-K의 &#x27;위험 요인&#x27; 항목 등 SEC 제출 서류에 담겨 있습니다. 또한 오늘은 Non-GAAP 재무지표를 다룹니다. 명시적으로 말하지 않더라도 수익성에 관한 언급은 모두 Non-GAAP 기준입니다. Non-GAAP 지표는 GAAP 기준 재무 성과 지표를 보완하는 것이며 이를 대체하거나 우월한 것이 아닙니다. GAAP·Non-GAAP 간 조정표와, 가장 가까운 GAAP 지표 대비 Non-GAAP 지표의 한계에 관한 설명은 실적 보도자료에 있습니다. 추세 재무제표와 핵심 지표를 담은 보충 재무자료는 IR 웹사이트에서 보실 수 있습니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 오늘 재무 성과를 설명하면서 여러 수치와 증감률을 언급할 텐데, 별도 언급이 없으면 모두 전년 동기 대비입니다. 이제 토드 매키넌에게 넘기겠습니다. 토드?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 고마워요, 데이브. 오늘 함께해 주신 모든 분께 감사드립니다. 3분기도 핵심 플랫폼인 옥타와 Auth0 전반에서 폭넓은 강세를 보인 분기였습니다. 특히 대기업, 파트너 기여, 신제품 성과가 두드러졌습니다. 오늘은 이런 사업 동인을 좀 더 자세히 설명하고, 훌륭한 고객 수주 사례를 공유하고, 옥타가 고객의 AI 보안을 어떻게 돕고 있는지 업데이트하겠습니다. 옥타의 핵심 성장 동인 중 하나는 신제품 기여입니다. 3분기 신제품은 부킹의 30% 이상을 차지했습니다. 이 포트폴리오의 모든 제품이 빠르게 성장하고 있고, 이번에도 옥타 아이덴티티 거버넌스(OIG)가 가장 크게 기여했습니다. 지난 분기와 마찬가지로 신제품이 하나라도 포함된 딜은 평균 ACV가 약 40% 높습니다. 올해 옥타의 최우선 과제 중 하나는 대형 조직에서 더 크게 진입(land)하고 더 빠르게 확장하는 것입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 이런 노력이 대형 신규 계약은 물론 기존 대기업 고객 대상 업셀·크로스셀에서 가시적 성과를 내고 있습니다. 실제로 3분기에 옥타 역사상 가장 큰 딜 2건을 수주했습니다. 첫 번째는 신규 Workforce Identity 고객이 된 포춘 100대 기업과의 기록적인 계약입니다. 결정적 요인은 옥타의 뛰어난 기술력, 그리고 코어 액세스·적응형 MFA부터 아이덴티티 위협 방어(ITP), 액세스 게이트웨이, 라이프사이클 관리, 워크플로까지 아우르는 아이덴티티 보안 패브릭을 구축할 수 있는 역량이었습니다. 초기 계약 규모가 크지만, 앞으로 이 파트너십을 더 확장하고 이 고객에게 더 많은 가치를 제공할 여지가 충분합니다. 불과 몇 주 뒤 옥타 역사상 두 번째로 큰 딜을 수주했습니다. 이 포춘 100대 고객은 이미 Okta Workforce와 Auth0 솔루션을 합쳐 연간 계약가치(ACV)가 8자리(수천만 달러)에 이르는 주요 고객이었습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 이 딜로 기존 제품의 좌석 수와 MAU(월간 활성 사용자)가 늘었고, Okta for AI Agents와 ISPM 같은 신제품도 추가됐습니다. 이를 합쳐 연간 계약가치가 약 60% 증가했습니다. 이 딜들을 성사시킨 공통 요인은 제품의 폭과 깊이였습니다. 이제 옥타가 AI를 어떻게 보호하는지 이야기하겠습니다. 고객들은 오랫동안 사람과 머신 아이덴티티 보호를 옥타에 맡겨 왔고, 이제 옥타 플랫폼을 에이전트까지 넓히고 있습니다. 지난 분기에 다른 회사들이 AI 아이덴티티 보안을 이야기만 할 때 옥타는 이미 출하하고 있다고 말씀드렸습니다. 그 초기 모멘텀을 이어 3분기 AI 고객 기반이 두 배 이상으로 늘었고, 여기에는 세계 선도 기술·헬스케어 기업들과의 대형 딜이 포함됩니다. 또 옥타를 아이덴티티 제공자(IdP)로 쓰지 않는 기업에서도 첫 수주를 따냈습니다. 그들이 Okta for AI Agents를 선택한 두 가지 주된 이유는 동급 최고의 AI 에이전트 보안, 그리고 벤더 종속 없이 모든 에이전트와 모든 환경에서 작동하는 중립적 플랫폼이었습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 최근 에이전트 SSO를 출시했습니다. 고객이 AI 에이전트를 점점 더 많은 기업용 앱에 간단하고 안전하게 연결할 수 있게 해 주는 제품입니다. 에이전트 SSO는 에이전트가 기업 IdP를 통해 애플리케이션에 연결하게 해 주는 개방형 프로토콜인 Cross App Access 위에 만들어졌습니다. 기존 Workforce SSO 고객에게는 추가 비용 없이 포함됩니다. 초기 채택이 강하며, 해당 계정에서 확장하고 Okta for AI Agents로 업그레이드할 의미 있는 기회가 됩니다. 에이전트가 실제 운영 환경에 더 많이 투입되면서 고객은 네 가지 질문에 답해야 합니다. 내 에이전트는 어디에 있나? 무엇을 할 수 있나? 무엇을 하고 있나? 어떻게 대응하나? 이 모든 질문에 답하는 데 아이덴티티가 핵심이며, 안전한 에이전틱 엔터프라이즈를 가능하게 하는 기반입니다. 아이덴티티는 모든 에이전트에 대해 신뢰할 수 있는 단일 기준 정보를 제공해 고객의 다른 보안 투자 효과도 키워 줍니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 고객에게서 일관된 패턴이 보입니다. 가시성과 통제력을 잃지 않으면서 AI를 빠르게 도입하고 싶어 합니다. 옥타는 하나의 중립 플랫폼에서 모든 에이전트를 모든 사람·비인간 아이덴티티와 함께 발견하고, 등록하고, 보호하고, 거버넌스할 수 있게 해 줍니다. 아직 초기 단계지만, 옥타가 안전한 에이전틱 엔터프라이즈의 핵심 계층이 되고 있다는 점은 분명합니다. 한발 물러서 보면, 옥타는 거대한 변화의 힘이 조직에 적응을 강요할 때 번성해 왔습니다. 지금 AI 활용은 두 가지 큰 변화의 힘을 만들어 냈습니다. 첫째, 새로 발견되는 취약점과 AI 기반 사이버 공격이 급증하면서, 노후한 온프렘 인프라가 감당하지 못하고 있는 패치되지 않은 보안 부채가 드러나고 있습니다. 둘째, 조직들은 AI 에이전트 배포를 확장하려면 현대적인 아이덴티티 기반이 필요하다는 것을 깨닫고 있습니다. AI 보안에서 시작한 고객 대화가 더 넓은 아이덴티티 현대화 프로젝트로 확장되는 경우가 많은 데서 이것이 드러납니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 옥타의 통합 아이덴티티 플랫폼은 이런 과제를 해결할 독보적 위치에 있으며, 다음에 올 것에 대비해 역량을 빠르게 확장하고 있습니다. 신제품 출시 속도는 빨라지고 있고, 그 혁신은 라스베이거스에서 열린 연례 Oktane 컨퍼런스에서 유감없이 드러났습니다. 많은 발표가 가시성과 통제에 초점을 맞췄는데, 에이전트 행동을 모니터링하고, 런타임에 연결을 보호하고, 지속적인 에이전트 거버넌스를 적용하도록 설계된 혁신들이 포함됩니다. 이 새 기능들 덕분에 기업은 엔터프라이즈급 보안을 내장한 채 AI 에이전트를 빠르게 배포할 수 있습니다. 또 Auth0와, 현재 얼리 액세스 단계인 Auth for UCP로 에이전틱 커머스 보안을 어떻게 돕는지도 공유했습니다. 이 모멘텀을 이어 최근 Personal Agent Protocol(일명 Poppy)의 디자인 파트너가 됐습니다. Poppy는 기업이 개인 에이전트를 통해 소비자에게 안전하고 개인화된 경험을 제공할 수 있게 하는 신흥 표준입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 옥타의 해당 프로토콜 지원 제품인 Auth for Personal Agents는 현재 베타입니다. 또한 옥타와 업계 리더들이 결성한 다자 벤더 연합 Blueprint Alliance를 공개하게 되어 자랑스럽습니다. 연합은 조직이 에이전틱 스택을 하나의 통합·거버넌스된 시스템으로 운영하도록 돕는 개방형 산업 공통 아키텍처를 공동 작성했습니다. 창립 멤버로 아이덴티티, AI, 데이터, 애플리케이션, 인프라, 사이버보안 전반의 주요 엔터프라이즈 기업들이 참여해 AI 에이전트 보안에 관한 공통 원칙에 뜻을 모았습니다. 정리하면, 옥타·Auth0 핵심 플랫폼 전반에서 쌓이는 모멘텀, 신제품 포트폴리오의 성과, 그리고 조직의 AI 에이전트 보안을 돕는 데서의 선행 우위에 대해 매우 기대가 큽니다. 비할 데 없는 현대적 아이덴티티 보안 솔루션을 갖춘 옥타의 중립 플랫폼은 고객에게 더 많은 가치를 제공하고 리더십을 더 확대할 좋은 위치에 있습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 매일 옥타를 믿어 주는 충성 고객과 파트너께 감사드립니다. 그리고 17년간 헌신해 최근 S&amp;P 500 편입의 길을 닦은 옥타 팀에 깊은 감사를 표합니다. 이제 브렛이 재무 설명을 하겠습니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 고마워요, 토드. 오늘 함께해 주신 모든 분께 감사드립니다. 강한 3분기 재무 실적은 지난 몇 분기 동안 쌓아 온 모멘텀을 계속 이어 가고 있습니다. 이번 실적은 운영 효율화, 매출 성장 가속, 제품 혁신 속도 향상, 파트너 생태계 투자 노력에서 나온 실행력 개선을 반영합니다. 이 목표들에서 큰 진전을 이루면서도 탄탄한 파이프라인을 쌓았고, 매우 건전한 이익률과 FCF 마진을 유지했습니다. 3분기 성과를 설명드린 뒤 4분기와 FY27 전망으로 넘어가겠습니다. 강한 3분기 부킹에 힘입어 총 잔여이행의무(RPO)가 50억 달러라는 이정표를 넘어섰습니다. 강세는 전방위적이었고, 성장의 가장 중요한 레버인 대형 고객이 이끌었습니다. 3분기 ACV 100만 달러 이상 고객은 20% 넘게 늘었습니다. 신규 로고 확보와 더불어 업셀·크로스셀 모멘텀도 계속 강합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 고객들은 옥타의 통합 아이덴티티 플랫폼에서 큰 가치를 보고 있으며, 좌석을 더 사고, MAU를 늘리고, 신제품을 추가하고 있습니다. 이 결과의 바탕에는 낮은 이직률을 유지하면서 생산성을 계속 높이고 있는 안정적인 영업 조직이 있습니다. 미 연방 사업 성과에도 만족합니다. 옥타의 폭넓은 아이덴티티 보안 솔루션은 정부의 변화하는 사이버보안 의무 요건을 충족할 좋은 위치에 있습니다. 공공 부문은 지난 2년간 가장 빠르게 성장한 버티컬 중 하나였고, 전체 기회 중 이제 막 표면을 긁기 시작했을 뿐입니다. 지난 몇 분기 동안 일관된 주제는 파트너 생태계 투자가 훌륭한 사업 성과로 이어지고 있다는 점입니다. 3분기 파트너 소싱 ARR은 130% 넘게 증가했습니다. 그리고 3분기에 파트너가 참여한 딜의 평균 규모는 직접 판매 대비 거의 4배였습니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 상위 20개 딜 전부에 채널 파트너가 참여했습니다. 좋은 예가 AWS와의 파트너십입니다. 지난달 AWS와 다년 협력 계약을 확대해 협력을 강화한다고 발표했습니다. 앞으로의 협력과, 공동 고객의 AI 활용 보안을 어떻게 도울 수 있을지 기대가 큽니다. 모멘텀이 쌓이고 있습니다. 2025년 초, 마켓플레이스 입점 약 4년 만에 AWS를 통한 누적 거래액 10억 달러를 넘었습니다. 그로부터 2년이 채 안 돼 20억 달러를 돌파했습니다. 옥타는 이제 AWS 마켓플레이스에서 가장 널리 채택된 벤더 중 하나입니다. 재무상태표와 자본배분으로 넘어가겠습니다. 3분기에도 현금흐름이 훌륭했습니다. 분기 말 현금·현금성자산·단기투자는 약 22.5억 달러로 건전한 재무상태를 유지했습니다. 3분기 동안 약 31만 8천 주를 총 6천만 달러에 매입·소각했습니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 기존에 발표한 10억 달러 자사주 매입 프로그램 중 4.95억 달러가 남아 있습니다. 주주에게 지속 가능한 장기 가치를 제공하기 위해 자본배분 우선순위를 정기적으로 점검하고 있습니다. 이제 사업 전망으로 넘어가겠습니다. 앞으로도 신중한 가이던스 방식을 유지합니다. FY27 4분기에는 총매출 성장률 10~11%, cRPO 성장률 12~13%, Non-GAAP 영업이익률 24~25%, FCF 마진 28~30%를 예상합니다. FY27 연간으로는 총매출 성장률 11%, Non-GAAP 영업이익률 26%, FCF 마진 30%를 예상합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 정리하면, 모멘텀에 만족하며 사업에서 보이는 추세를 낙관하고 있습니다. 비용 구조 규율을 유지하면서 성장 투자를 최우선으로 둡니다. 핵심 사업의 강점과 성장하는 신제품 포트폴리오는 아이덴티티에서 옥타의 리더십을 확대할 토대가 됩니다. 앞으로 수년간 수익성 있는 성장을 이룰 좋은 위치에 있으며, FY27을 강하게 마무리하기를 기대합니다. 이제 Q&amp;A를 위해 데이브에게 넘기겠습니다. 데이브?</p>
+<div class="sec">Q&amp;A</div>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 좋습니다, 고마워요 브렛. 벌써 손을 든 분이 꽤 많은데, 정각까지 순서대로 받겠습니다. 시간 관계상 질문은 하나로 제한해 주세요. 바로 바클레이즈의 사켓 칼리아부터 하겠습니다.</p>
+<p><span class="spk">Saket Kalia · Barclays</span> : 네, 좋습니다. 질문 받아 주셔서 감사하고 S&amp;P 500 편입 축하드립니다. 토드께 질문드리겠습니다. 신제품(NPI)이든 늘어나는 파트너 사업이든 이야기할 거리가 많지만, 좀 더 파고들고 싶은 건 고객 아이덴티티(CIAM) 사업의 현황입니다. 전담 영업팀을 운영한 지 또 1년이 지났고, 코로나 이후 이탈도 상당 부분 지나갔을 것으로 보입니다. 그래서 질문은, 아이덴티티에서 여전히 가장 빠르게 성장하는 영역 중 하나일 이 시장의 성장과 경쟁 환경을 어떻게 보시는지입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 이번 분기는 전반적으로 훌륭했습니다. 말씀하신 고객 아이덴티티도 강했습니다. 워크포스 아이덴티티, 옥타·Auth0 모두 특히 대기업에서 강했습니다. 대기업에서 정말 강한 분기였고, 연초에 기억하시겠지만 그게 올해 3대 우선순위 중 하나였습니다. 첫째는 AI, 즉 Okta for AI Agents. 둘째는 대기업에서 확실히 성공하는 것. 셋째는 공공 부문과 연방이었습니다. 모두 강했지만 대기업이 특히 강했습니다. 100만 달러 이상 고객이 20% 넘게 늘었습니다. 아주 탄탄한 토대 위에서 잘 실행하고 있다고 생각합니다. 고객 아이덴티티에서 가장 흥미로운 점은 아직 AI로 인한 가속을 겪지 않았다는 것이고, 앞으로 그럴 거라고 봅니다. 개인 에이전트에서 일어나는 일이 기업들로 하여금 고객 대상 웹사이트와 모바일 앱에서 하는 일을 다시 생각하고 재구상하게 만들 겁니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 전자상거래에서는 Universal Commerce Protocol(UCP)로 조금씩 보이기 시작했습니다. Poppy라는 새 표준도 말씀드렸는데, 기업이 웹사이트에서 사람과 에이전트를 구분하도록 돕는 일종의 개방형 프로토콜로, 이런 개인 에이전트를 더 잘 지원하게 해 줍니다. 그래서 이 사업은 성장하고 있고, 내년에는 에이전틱 커머스에서 일어나는 일들과 기업들이 이 영역 투자를 우선시하면서 더 가속될 수도 있습니다. 기대가 크고, 지금 고객 아이덴티티 사업에서처럼 그 영역에서도 리더가 되도록 적절히 투자하고 있습니다.</p>
+<p><span class="spk">Saket Kalia · Barclays</span> : 많은 도움이 됐습니다, 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 트루이스트의 주나이드 시디키로 가겠습니다.</p>
+<p><span class="spk">Junaid Siddiqui · Truist Securities</span> : 네, 감사합니다 데이브. 토드, 같은 맥락에서, 특히 100만 달러 이상 ACV 코호트에서 보이는 대기업 모멘텀 중 얼마나 많은 부분이 광범위한 플랫폼 통합에서 오고, 얼마나 많은 부분이 더 큰 초기 도입에서 오나요? 그리고 이 성공을 커머셜·미드마켓 세그먼트에서도 재현할 기회가 보이나요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 둘 다 기대하고 있습니다. 대기업에 집중해 왔고, 저희 지표 중 100만 달러 이상 고객이 대기업을 가장 잘 보여 주는 지표지만 대기업에만 해당하는 건 아닙니다. 지금 보이는 추세는 아이덴티티에 대한 투자 확대, 레거시 아이덴티티 업그레이드 확대, 아이덴티티 플랫폼에 대한 집중인데, 아시다시피 그게 저희 전략입니다. 저희는 아이덴티티 거버넌스, 에이전트용 아이덴티티인 Okta for AI Agents, 아이덴티티 보안, 특권 접근 관리(PAM), 고객 아이덴티티, 워크포스를 갖고 있습니다. 그게 사업을 이끄는 큰 추세이고 잘 실행하고 있지만, 아직 비교적 초기라고 봅니다. 또 저희는 매우 독보적인 위치에 있습니다. 이렇게 넓은 아이덴티티 플랫폼을 가진 곳은 없습니다. 시장에서 통합 이야기가 많지만 저희 근처만큼의 아이덴티티 플랫폼을 가진 곳도 없습니다. 저희는 전부 갖고 있습니다. PAM, 거버넌스, 워크포스 아이덴티티, 고객 아이덴티티, 아이덴티티 보안 태세 관리(ISPM), 아이덴티티 위협 탐지·대응(ITDR), 그리고 에이전트 아이덴티티까지. 그래서 매우 기대하고 크게 투자하고 있습니다. 최상단을 보면 이번 분기에 회사 역사상 가장 큰 딜 1, 2위를 했습니다. 1위는 신규 고객이었는데, 옥타 플랫폼에 투자한 포춘 100대 리테일 기업입니다. 그런데 그 역대 최대 딜은 저희 플랫폼 모듈 몇 개에 불과했습니다. 이들은 레거시 온프렘 아이덴티티를 업그레이드해야 했기 때문에 도입했습니다. 기존 시스템으로는 강력한 인증 같은 사이버 보안의 기반을 갖출 수 없고, 무엇보다 이 AI 세상에서 앞으로 나아가며 필요한 만큼 적응할 유연성을 얻을 수 없다는 걸 알았던 겁니다. 그래서 현대적 플랫폼을 들였고 그게 저희였으며, 플랫폼 모듈 몇 개에 불과했기 때문에 여전히 업셀 여지가 많습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 역대 2위 딜은 좀 더 전통적인, 그러니까 모든 제품을 파는 형태였습니다. 이미 저희 최대 고객 중 하나였는데, 나머지 플랫폼을 업셀하면서 역대 2위 딜이 됐습니다. 여기에는 Okta for AI Agents 단일 제품에만 수백만 달러 규모의 상당한 투자가 포함됐습니다. 플랫폼의 다른 많은 모듈도 샀고, 이제 사실상 전사적으로 옥타로 표준화했습니다. 그래서 대기업에서 흥미로운 모멘텀이 많습니다. 그리고 말씀하신 것처럼, 그렇다고 해서 저희가 늘 강점이었던 커머셜 부문에서도 잘 실행하고 있다는 사실이 가려지는 건 아닙니다.</p>
+<p><span class="spk">Junaid Siddiqui · Truist Securities</span> : 감사합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 토드 말에 덧붙이면, 대형 고객 이야기를 하고 시장 최상단에서 잘하고 있지만 3분기, 실은 2분기에도 강세가 정말 전방위적이었습니다. 최상단만이 아니라 SMB도 강했습니다. 토드 말대로 SMB는 수년간 저희의 &#x27;머신&#x27; 역할을 해 왔고, FY27 들어 지금까지 정말 잘 실행하고 있습니다.</p>
+<p><span class="spk">Junaid Siddiqui · Truist Securities</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 도이치뱅크의 브래드 젤닉입니다.</p>
+<p><span class="spk">Brad Zelnick · Deutsche Bank</span> : 좋습니다. 정말 감사합니다. 신제품 모멘텀과 여러 지표에서 보이는 강한 가속을 축하드립니다. 브렛, 4분기 이익률 가이던스가 이전 가이던스에 내재된 수준보다 낮습니다. 룰 오브 40을 엄격히 지켜 오신 걸 감안하면 앞으로에 대해 매우 강세로 보고 계신다는 뜻으로 해석할 수 있을 것 같은데요. 플러스·마이너스 요인과 이를 어떻게 이해하면 될지 설명해 주시면 좋겠습니다. 감사합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 물론입니다. 저희 톤과 준비발언, 그리고 토드가 앞서 말한 데서 들으실 수 있듯이 저희는 사업을 매우 낙관하고 있습니다. 그래서 성장이 첫 번째 우선순위입니다. 말씀하신 룰 오브 40은 수년간 적어도 회사 경영의 기준으로 삼아 온 것입니다. 그리고 앞을 내다보며 사업의 낙관 요인과 기회를 보면, 성장이 1순위입니다. 그래서 두 영역에 투자하고 있습니다. 하나는 고투마켓(영업)입니다. 지난 2개 분기 동안 FY26 내내 늘린 추가 영업 인력을 소화하고 있다고 말씀드렸죠. 이제 4분기에 다시 인력을 늘리기 시작합니다. 더 빨리 성장할 기회가 보이기 때문입니다. 둘째로 R&amp;D에도 더 투자합니다. 훌륭한 제품들이 계속 나오고 있는데, 거기에 불을 더 지피고 싶습니다. 계속 혁신하고 훌륭한 제품을 내놓고 싶기 때문입니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 그래서 이 두 영역이 4분기에 투자하는 곳입니다. 그리고 FY28에도 투자 측면에서 집중할 주된 영역이 될 겁니다. FY28 계획은 아직 마무리하지 않았고 앞으로 두어 달에 걸쳐 해야 하지만, 투자 측면에서 정말 집중할 두 영역은 이것입니다.</p>
+<p><span class="spk">Brad Zelnick · Deutsche Bank</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 울프의 조시 틸턴으로 가겠습니다.</p>
+<p><span class="spk">Josh Tilton · Wolfe Research</span> : 질문 받아 주셔서 감사합니다. 데이브, 미리 사과드리지만 두 파트로 여쭙겠습니다. 첫째, 단순한 애널리스트 입장에서 보면 SSO, MFA, PAM 같은 핵심 플랫폼 구성요소는 한동안 갖고 계셨던 것 같고, 진짜 게임체인저는 AI 제품을 시장에 내놓았다는 점인 것 같습니다. 그래서 질문은, 이제 에이전틱 아이덴티티 솔루션도 제공하게 되면서 옥타 중심으로 플랫폼을 통합하려는 의지가 더 커지고 있나요? 둘째, 에이전트 아이덴티티 이야기가 초기라고 계속 말씀하시는 건 알지만, 에이전틱 여정 전체에서 아이덴티티가 이만큼 중요하다면, 이미 AI 보안 제품을 도입하는 고객과 아직 도입하지 않은 고객을 가르는 게 무엇인지 이해를 도와주실 수 있을까요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 사업 이야기를 하자면, 모멘텀은 사실 AI 제품에서 오는 게 아닙니다. AI 제품은 초기입니다. 이번 분기 고객 수가 이전 대비 두 배가 됐지만, 전체 사업에 비하면 아직 매우 초기입니다. 그 사업은 장기적으로 매우 기대하고 있습니다. 에이전트 아이덴티티의 기준 시스템(system of record)이 되는 것은 언젠가 전체 사업보다 커질 수 있다고 봅니다. 그만큼 큰 기회입니다. 하지만 잠시 제쳐 두죠. 두 번째 영향 영역이 바로 조시가 말씀하신 겁니다. 고객들이 저희 비전과, 오늘 시장에 출하된 에이전틱 아이덴티티 제품에 대해 이야기하고 싶어 합니다. 그래서 플랫폼 전체에 대한 관심이 커집니다. 그런 일이 일어나고 있다고 보지만 아직 매우 초기입니다. 매우 기대하는 부분이고 미래 성장 동인이지만, 오늘 당장 큰 동인은 아닙니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 지금 보시는 건 질문 처음에 말씀하신 그것, 즉 이제 저희가 제품을 갖췄다는 겁니다. 직원용 아이덴티티 인프라, 다중 인증, 피싱 방지 MFA, 거버넌스, PAM, 태세 관리 등 넓은 아이덴티티 보안 제품군을 갖췄고, 고투마켓 조직 전반에서 이 플랫폼을 명확하고 설득력 있게 파는 방식으로 잘 실행해 왔습니다. 그게 오늘 사업을 이끄는 것입니다. 그래서 정말 기대하는 업사이드는 첫째 에이전틱 아이덴티티 사업, 둘째는 뭐라고 불러야 할지 모르겠지만 풀스루, 즉 저희가 리더로 인정받고 에이전틱 아이덴티티에서 유일하게 정식 출시(GA)된 제품을 갖고 있다는 점이 플랫폼의 나머지를 어떻게 끌어당기느냐입니다. 그 흥미로운 새싹이 보이지만 아직 초기입니다.</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 네, 조시, 한 가지 덧붙이면 토드가 핵심 사업의 강점을 말했는데, 오늘 아이덴티티 보호를 저희에게 맡기는 고객이 2만 곳이 넘습니다. 에이전틱 아이덴티티에 투자하는 고객과 아직 하지 않은 고객의 차이를 물으셨는데, 제가 만나는 모든 CIO·CISO는 기업 내 배포되는 에이전트를 더 잘 보호하고 거버넌스하려면 투자가 필요하다는 걸 이해합니다. 그래서 지난 3개 분기 동안 이 신제품의 파이프라인 창출과 구축 성과를 이야기했고, 초기 단계에서 그 파이프를 거래로 전환한 성과도 이야기했습니다. 그 모멘텀은 매우 좋습니다. 하지만 사람들이 어떻게 시작해야 할지 이해하기에는 아직 시장이 초기입니다. 그래서 제품 모멘텀에 더해 저희가 하는 일 중 하나가 업계를 한데 모아 구매자가 시작하는 방법을 더 쉽게 이해하도록 돕는 것입니다.</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 그래서 처음에 Blueprint Alliance를 말씀드렸습니다. 한 달 전 출범한 연합으로, 기술 스택의 모든 영역 플레이어를 모아 고객이 저희가 함께 어떻게 문제를 해결할 수 있는지 이해하도록 돕는 게 목적입니다.</p>
+<p><span class="spk">Josh Tilton · Wolfe Research</span> : 충분히 이해됩니다. 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 키뱅크의 에릭 히스로 가겠습니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 에릭, 목소리가 안 들립니다.</p>
+<p><span class="spk">Eric Heath · KeyBanc Capital Markets</span> : 들리세요, 데이브?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 아주 잘 들립니다. 됐네요.</p>
+<p><span class="spk">Eric Heath · KeyBanc Capital Markets</span> : 좋습니다. 질문 받아 주셔서 감사합니다. 방금 질문의 연장선에서 여쭙겠습니다. 요즘 고객들과 이야기해 보면, CISO가 에이전트 보안을 생각할 때 아이덴티티가 최우선이라는 데는 동의하지만 시장은 여전히 비교적 미성숙하다는 느낌입니다. 에이전트용 아이덴티티 시장의 전반적 성숙도, 도입의 가장 큰 장애물, 그리고 지금 고객들이 요구하는 핵심이 무엇인지 현황을 말씀해 주시겠어요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 저희 에이전틱 아이덴티티 제품인 Okta for AI Agents는, 기준을 맞춰 드리면 4월 30일부터 정식 출시돼 있고 이건 꽤 독보적입니다. 사람들이 이야기하는 많은 제품이 아직 출시되지 않았거든요. 그래서 거기서 이미 앞서 있습니다. 이 제품이 채택되고 대규모로 배포되려면, 회사가 한 회사의 에이전트 하나를 배포하는 단계를 넘어서야 합니다. ChatGPT 하나를 배포하거나 Agentforce 에이전트 하나로 사람들을 지원하는 수준을 넘어야 합니다. 여러 공급사의 여러 에이전트를 쓰게 되고 일부는 직접 만들게 된다는 걸 충분히 생각하고 이해해야 합니다. 그리고 &#x27;이 모든 것을 아우르는 독립적이고 중립적인 플랫폼이 필요하겠구나&#x27;라는 게 분명해지는 지점에 도달해야 합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그 제품을 쓰고 있는 회사들은 그 성숙 단계를 거친 곳들입니다. 그리고 모든 회사가 그 단계를 거칠 거라고 봅니다. 반박할 수 없는 한 가지는 모두가 에이전트를 들고 그들에게 오고 있다는 점이기 때문입니다. 이 에이전트들은 매우 강력합니다. 게다가 그들은 직접 에이전트를 만들 겁니다. 저희가 일찍 베팅한 추세이고 그 보상을 보고 있습니다. 앞으로 더 많은 회사가 이런 플랫폼 서비스에 투자해야 한다는 걸 깨닫는 문턱을 넘을 겁니다. 15~18년 전 아이덴티티에서 같은 일이 있었습니다. 당시에는 &#x27;윈도우 서버와 Exchange가 있고, 자체 아이덴티티가 있는 SaaS 앱 몇 개가 있으니 중앙 아이덴티티 시스템은 필요 없다&#x27;는 분위기였습니다. 세상이 클라우드로 이동하면서 현관문 역할을 하는 아이덴티티가 얼마나 중요한지 이해하기까지 3~5년이 걸렸습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 같은 일이 여기서도 일어날 겁니다. 여러 플랫폼에서 에이전트를 들이고 직접 만들기 시작하면서 이런 플랫폼 서비스에 투자해야 한다는 걸 이해하게 될 겁니다. 그리고 저희는 리더십 지위를 활용해 이런 배포의 기준 시스템 분야에서 리더가 되도록 할 겁니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 좋습니다. 다음은 모건스탠리의 메타 마샬입니다.</p>
+<p><span class="spk">Meta Marshall · Morgan Stanley</span> : 좋습니다, 감사합니다. 이번 실적 시즌 내내 꽤 일관되게 들은 이야기가 전문 서비스 인력 부족입니다. 기업들이 어떤 사이버 전략을 가져갈지, 또는 이런 솔루션을 전반적으로 어떻게 도입할지 결정하는 데 도움을 구하고 있다는 거죠. 시간이 지나며 그 업무를 파트너에게 더 넘겨 오신 건 알지만, 서비스가 병목이 되는 현상을 어떻게 보시고, 그게 서비스 조직에 대한 생각을 어떻게 바꾸고 있나요?</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 네, 내부 역량 및 전문 서비스를 시스템 통합사(SI)·채널 파트너와의 협업과 어떻게 균형 맞춰 왔는지에 대해 꽤 만족합니다. 그게 파이프라인에 대한 파트너 기여에 늘 반영돼 있습니다. 이번 분기 상위 20개 딜 모두에 파트너가 참여했습니다. 파트너가 참여한 딜은 일반적으로 직접 판매 딜의 4배 규모였습니다. 그래서 통합사를 포함한 파트너 생태계에 기대는 전략이 원하는 효과를 내고 있다고 봅니다. 그리고 그 채널을 지원할 저희 자체 전문 서비스 역량을 충분히 확보하고, 파트너가 고객을 지원하는 데 필요한 역량을 갖추도록 신경 쓰고 있습니다.</p>
+<p><span class="spk">Meta Marshall · Morgan Stanley</span> : 좋습니다, 감사합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 저도 고객·잠재고객과 이야기하면서 전반적으로 확실히 보는 추세입니다. AI 시대의 큰 아이러니죠. 모두가 AI가 일자리를 대체할까 걱정하는데, 일자리 수요 1위는 이 모든 걸 배포할 현장 배치 엔지니어(FDE)와 전문 서비스 인력입니다. 고객들도 확실히 이걸 겪고 있습니다. 그리고 그게 저희가 Blueprint Alliance에 그렇게 기대하고 열심히 하는 이유 중 하나입니다. AWS, 구글, Wiz, Databricks, CrowdStrike, Zscaler와 손잡고 고객에게 가서 &#x27;이게 설계 패턴이고, 이렇게 조합하면 되고, 서비스 인력과 제품을 이렇게 써서 이 모든 걸 정리할 수 있다&#x27;고 말해야 합니다. 고객이 이걸 다소 혼란스럽게 보기 때문에 그 혼란을 뚫고, 이를 이해하고 풀어낼 사람을 찾으려는 겁니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 저희 전략으로 해결하려는 문제 중 하나입니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 제프리스의 조 갤로입니다.</p>
+<p><span class="spk">Joe Gallo · Jefferies</span> : 질문 감사합니다. 토드, 에이전틱 분야의 선점 우위는 이해하지만 분명 많은 벤더가 이 기회를 쫓고 있습니다. 오늘 아마존 발표도 봤고, 아마존과는 큰 파트너십을 맺고 계시죠. 수주한 수십 건의 딜에서 지금 누구와 경쟁하고 있는지 이해를 도와주세요. 그리고 하이퍼스케일러와의 경쟁 대 파트너십은 어떻게 보시나요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 첫 번째로, 전에도 말했듯이 문턱은 사실 경쟁의 문턱이 아닙니다. 벤더 간 맞대결(bake-off) 같은 게 아닙니다. 회사가 여러 에이전트에 걸친 이런 플랫폼 서비스에 투자해야 한다는 걸 이해하는 수준에 도달했느냐입니다. 그게 문턱이고, 거기서 저희는 매우 잘합니다. 그리고 그들이 선택지를 생각할 때는 각 플랫폼의 아이덴티티 시스템을 생각합니다. 마이크로소프트의 아이덴티티, 아마존의 아이덴티티, 구글의 아이덴티티를 떠올립니다. 그리고 그 베팅을 하면 해당 플랫폼에 묶이게 된다는 걸 깨닫습니다. 물론 일부는 그렇게 합니다. 모든 걸 한 플랫폼에서 구축하는 곳도 있죠. 하지만 매우 안전한 베팅 하나는 AI에서 여러 플랫폼, 여러 개발 하네스, 여러 모델, 여러 플랫폼이 공존할 거라는 점입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그래서 아이덴티티가 매우 중요한 핵심 계층이 된다는 저희 베팅은 매우 탄탄한 베팅이라고 생각합니다.</p>
+<p><span class="spk">Joe Gallo · Jefferies</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 스티븐스의 토드 웰러로 가겠습니다.</p>
+<p><span class="spk">Todd Weller · Stephens Inc.</span> : 질문 감사합니다. NRR이 이번 분기 2%p 개선됐습니다. 그중 좌석·MAU 확대와 크로스셀이 각각 얼마나 기여했나요? 그리고 앞으로 NRR이 어디로 갈지 어떻게 봐야 할까요?</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, NRR이 이번 분기 좋게 올랐습니다. 신제품 크로스셀과 좌석·MAU 증가가 꽤 건강하게 섞인 결과입니다. 아주 좋습니다. 꼭 기억하셔야 할 중요한 요소는, 옥타의 특징 중 하나가 이 모든 것의 바탕에 있는 매우 건전한 총유지율(GRR)이라는 점입니다. 그리고 이번 회계연도 남은 기간 동안 그 범위에 머물 거라고 계속 봅니다. 총 NRR 기대치는 지난 몇 분기에 말씀드린 것처럼 지금 수준에서 플러스마이너스라고 봅니다. 아까 말씀드렸듯 연간 계획을 아직 마무리하지 않아서 4분기 말까지만 전망을 갖고 있습니다. 하지만 분기 중 신규 판매와 업셀 판매 비중에 따라 조금씩 오르내리는 정도라고 봅니다. 계획을 마무리하면 FY28 전체에 걸친 더 긴 기간에 대해 조금 더 나은 시각을 드릴 수 있을 겁니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 하지만 FY27 남은 기간에는 이 범위에 머문다고 봅니다.</p>
+<p><span class="spk">Todd Weller · Stephens Inc.</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 구겐하임의 존 디푸치입니다.</p>
+<p><span class="spk">John DiFucci · Guggenheim Securities</span> : 고마워요 데이브. 토드, 구독매출이 이번 분기 다시 가속하고 있고, 저희 계산으로는 올해 매 분기 신규 ACV 성장률이 구독매출 성장률보다 높습니다. 미래에 좋은 신호죠. 모든 게 기여하는 것처럼 들리는데, 그 가속을 핵심 아이덴티티 솔루션, OIG, OPA, 그리고 작다는 건 알지만 Okta for Agents 사이에서 좀 더 자세히 분해해 주실 수 있나요? 특히 OIG와 OPA, 그리고 이 제품들의 시장에 남은 성장 여지가 얼마나 되는지 궁금합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 회사는 올해 계획을 매우 잘 실행하고 있고, 계획에는 세 개의 기둥이 있었습니다. 첫째는 AI 에이전트 제품인데, 말씀하신 대로 기여는 꽤 초기입니다. 아직 전체 실적에 의미 있는 규모가 아닙니다. 시간이 지나면 매우 커질 수 있다고 보지만 아직은 아닙니다. 두 번째 기둥은 대기업이고, 매우 잘 실행했습니다. 100만 달러 고객 수치를 보셨죠. 제가 꼽은 역대 최대 딜 2건을 보면, 하나는 신규 고객으로 플랫폼의 꽤 좁은 부분이었고, 하나는 그들이 갖고 있지 않던 플랫폼의 나머지 전부를 더한 업셀로 역대 2위 딜이 됐습니다. 이번 분기 아주 좋은 딜이었죠. 그래서 존, 답은 &#x27;둘 다&#x27;입니다. 하지만 하나를 꼽으라면 대기업입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그리고 올해 세 번째 우선순위는 연방이었습니다. 미 연방은 실제로 아주 좋은 분기였습니다. 상위 10개 딜 중 3개가 연방 딜이었고, 그쪽 집중이 정말 성과를 내고 있습니다. 그 사업도 기술 투자 측면에서 갈 길이 많이 남았다고 봅니다. 연방은 모든 시스템을 현대식으로 업그레이드해야 합니다. 낡은 시스템을 모두 패치하고 싶어 하지 않죠. 또 연방은 양자내성암호(PQC) 전환을 이끄는 대표적 규제 환경이기도 합니다. 그게 낡은 시스템의 대규모 업그레이드를 이끌 것이고, 이미 그렇듯 시간이 지나며 큰 성과로 이어질 거라고 믿습니다.</p>
+<p><span class="spk">John DiFucci · Guggenheim Securities</span> : 그리고 OIG 제품에 남은 여지, 특히 초기 견인력이 있었는데, 아직도 많은—</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그 제품은 아주 잘하고 있습니다. 하지만 큰 시장입니다. 앞으로 2년 안에 저희가 거버넌스 분야 최대 벤더가 될 거라고 생각합니다. 그리고 저희 제품이 그 시장을 훨씬 키웠다고 봅니다. 저희 제품이 더 낫다고 생각합니다. 대기업만이 아니라 미드마켓과 대기업 모두에 해당하고, 플랫폼의 나머지와 긴밀히 통합된다는 이점이 있습니다. 그래서 향후 2년 안에 그 시장의 선두 벤더를 넘어설 뿐 아니라, 제품이 더 낫기 때문에 시장 자체도 크게 키웠다고 생각합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 존, 덧붙이면 저희가 말하는 신제품 비중 30% 안에서 거버넌스가 계속 1위입니다. 토드 말대로 이제 꽤 큰 사업이 됐고, 앞으로 수년간 저희가 가진 성장 레버 중 하나라고 봅니다.</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 그리고 이제 아주 탄탄한 랜드(첫 진입) 제품으로 진화했습니다. 레거시 온프렘 교체 건에서 랜딩하고 있고, 그쪽에서 계속 성공하고 있어 매우 고무적입니다.</p>
+<p><span class="spk">John DiFucci · Guggenheim Securities</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 오펜하이머의 이타이 키드론으로 가겠습니다.</p>
+<p><span class="spk">Itay Kidron · Oppenheimer &amp; Co.</span> : 고마워요 데이브. 브렛, 4분기 가이던스를 좀 파고들고 싶습니다. 기준을 맞추기 위해 연간 갱신 물량 중 몇 %가 4분기에 몰려 있는지 다시 알려 주시겠어요? 그리고 포트폴리오가 넓어진 지금, 이야기할 게 많아져서 갱신 협상이 더 오래 걸리고 있나요? 이게 첫 번째입니다. 두 번째로, 이걸 cRPO 가이던스와 연결해 주셨으면 합니다. 다소 실망스러운 쪽이거든요. 아주 좋은 분기가 두어 번 있었지만, 지난 2년 정도 cRPO가 11%에서 14~14.5% 사이를 오가며 결코 돌파하지 못하는 패턴에 갇혀 있는 것 같습니다. 계절적으로 4분기에 왜 내려가는지 궁금합니다. 작년에는 오히려 4분기에 cRPO가 올라갔는데요. 과거 4분기들에서도요. 이번 4분기에 왜 이렇게 크게 한 단계 내려갈 걸로 봐야 하나요? 감사합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 에릭, cRPO 얘기 전에 갱신 부분 말해 줄래요?</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 네, 갱신 측면에서 대화 기간이 의미 있게 길어지는 건 보이지 않습니다. 흥미로운 건 이제 고객이 옥타 포트폴리오를 통해 쓸 수 있는 제품이 더 많아졌다는 점입니다. 많은 신제품과 기능을 혁신하고 추가해 왔기 때문에 갱신 대화에 이제 업사이드가 더 많습니다. 이야기할 것도, 제공할 가치도 더 많기 때문입니다. 하지만 말씀하신 것 같은 주기 연장은 보이지 않습니다. 미안해요 브렛, 나머지는 넘길게요.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 아뇨, 좋아요. 말해 줘서 다행이에요. 숫자와 NRR에서도 그게 보인다고 생각합니다. 아까 말씀드렸듯 갱신 측면에서 계속 잘 실행하고 있어서 총유지율이 계속 건전하게 유지되고 있기 때문입니다. 4분기 cRPO 가이던스에 대해서는, 저희가 두 번의 이례적인 분기를 막 지났다는 점을 기억해야 합니다. 지난번 대화 때 2분기가 매우 강했다고 말씀드렸죠. 장부의 거의 모든 숫자가 3분기가 2분기보다도 더 강했다는 걸 보여 줍니다. 그래서 연달아 정말 좋은 분기를 냈습니다. 그걸 감안하더라도 저희는 같은 가이던스 원칙을 따르고 있습니다. 솔직히 사업을 낙관하고 있고, 오늘 드리는 가이던스에 자신이 있습니다. 토드가 답변 내내 말한 것처럼 새싹이 많습니다. 4분기도 기대되고, 4분기뿐 아니라 FY28 이후도 기대됩니다. 사업이 아주 잘 실행되고 있기 때문입니다.</p>
+<p><span class="spk">Itay Kidron · Oppenheimer &amp; Co.</span> : 아주 좋습니다. 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 에버코어의 피터 레빈입니다.</p>
+<p><span class="spk">Peter Levine · Evercore ISI</span> : 감사합니다. 질문 받아 주셔서 감사합니다. 토드께, 존의 질문, 아니 그에 대한 답변에 이어서 여쭙겠습니다. Anthropic 관련 암호 기술 헤드라인을 감안할 때—주로 디지털 서명이 옥타 인증 아키텍처의 상당 부분을 떠받치고 있는 걸로 아는데—질문은 이렇습니다. 만약 암호가 깨지거나 표준이 무력화되면 옥타 아키텍처는 얼마나 견고한가요? MFA를 포함한 인가 통제는 얼마나 효과적인가요? 이게 고객과의 더 큰 논의 주제가 될 경우 옥타는 어떤 다른 보호 계층을 갖추고 있나요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 기술 업계 전체와 마찬가지로 저희도 암호화와 디지털 서명, 대칭·비대칭 방식에 많이 의존합니다. 저희의 가장 큰 장점은 모든 게 중앙에서 관리된다는 점입니다. 그래서 매우 빠르게 적응합니다. 어떤 변화가 있을지, 저희가 어떻게 대응할지는 추측이 될 수밖에 없어서 말하기 어렵습니다. 하지만 확실히 아는 한 가지는, 중앙 관리 덕분에 민첩성이 아주 높다는 겁니다. 패치도 마찬가지입니다. 고객이 옥타를 좋아하는 건 저희가 중앙에서 패치하기 때문입니다. 고객은 관리·업그레이드·모니터링해야 할 거대한 소프트웨어 자산을 보면서, 옥타 자체의 관리·모니터링·업그레이드는 저희에게 믿고 맡길 수 있습니다. 그건 그들의 집중력과 민첩성 측면에서 큰 장점입니다. 어떤 기술적 변화나 연동 변화든 마찬가지고, 암호 알고리즘도 마찬가지입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 어떤 변화든, 예기치 못한 사건이든, 수학적 진전이든 저희는 누구보다 빠르게 대응할 수 있습니다. 그리고 누구보다 집중력이 있습니다. 제가 만나는 고객들 사이에는 불확실성이 많습니다. 그 불확실성 속에서 그들은 침착함을 유지하며 기본에 집중하고 있습니다. 강력한 인증을 갖추고, 패치할 수 있는 능력과 모니터링할 수 있는 능력을 확보하고, 민첩성을 유지해 최대한 빨리 대응할 수 있도록 하는 거죠. 이번 분기 큰 딜 몇 건을 여러 번 언급했는데, 이게 그들에게 엄청난 우선순위였습니다. 상황이 바뀔 때 낡은 레거시 시스템에 묶이지 않고 더 빨리 대응하고 싶어 했습니다. 상황은 바뀔 겁니다. 그건 우리가 확실히 아는 유일한 사실입니다. 그 기반과 유연성을 유지하는 게 우리 모두가 집중하는 부분입니다.</p>
+<p><span class="spk">Peter Levine · Evercore ISI</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 D.A. 데이비드슨의 루디 케싱어입니다.</p>
+<p><span class="spk">Rudy Kessinger · D.A. Davidson</span> : 좋습니다. 질문 받아 주셔서 감사하고, 또 한 번 강한 분기 축하드립니다. 브렛, 구독매출 성장률이 지난 두어 분기 가속하기 시작한 걸 보니 정말 좋습니다. 가이던스에 늘 하시던 수준의 신중함과 보수성이 들어 있다는 건 이해하지만, cRPO 성장률이 지난 두어 분기 14~15%로 가속한 걸 생각하면, cRPO 성장률과 구독매출 성장률 사이에는 얼마나 시차가 있어야 하나요?</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 분기 중 딜을 어떻게 부킹하느냐에 따라 다르지만 시간이 좀 걸릴 겁니다. 즉각적이지 않습니다. 그래서 과거에 드린 커버리지 비율 계산 방식이 있는데, FY28을 내다보신다면 저희 가이던스를 볼 때 그런 계산을 해 보시길 권합니다. 그러니까 그 커버리지 비율의 과거 평균치를 그대로 적용해서, 예컨대 올해를 예시로 삼아 그런 식으로 전망해 보시면 됩니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 웰스파고의 리처드 폴랜드입니다.</p>
+<p><span class="spk">Richard Poland · Wells Fargo</span> : 질문 받아 주셔서 감사합니다. 지난 분기에 AI 딜이 평균 딜보다 크다고 하셨던 것 같습니다. 그리고 토드, Oktane에서는 전체 플랫폼, 즉 옥타가 4라면 AI는 그 4의 1~1.5 정도라고 설명하셨던 것 같은데요. AI 고객이 계속 늘고 도입이 확대되는 가운데, Okta for AI Agents가 포함될 때 딜 규모 상승폭을 어떻게 봐야 할지 업데이트가 있을까요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 이번 분기에 Okta for AI Agents 딜에서 고객 기반을 두 배로 늘렸습니다. 그래서 표본이 커지고 있고, 그 추세가 이어지는 걸 봤습니다. 매우 일관적이어서 고무적입니다. 더 고무적인 건, 앞서 조금 말씀드렸지만 AI 대화가 플랫폼의 여러 제품을 함께 끌어오는 구체적 사례가 점점 더 많이 보인다는 겁니다. 다시 말하지만 아직 초기지만 정말 고무적입니다. 잠재적으로 새롭고 정말 중요한 히트 제품을 가졌고, 그게 플랫폼의 여러 구성요소를 더 촉진하고 끌어당긴다는 뜻이기 때문입니다. 그리고 그게 장기적 추세가 될 거라는 사례가 점점 더 많이 보입니다.</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 덧붙이면, 앞서 나온 거버넌스 제품의 성장 여지 질문과 연결해, 거버넌스가 딜에 붙을 때도 비슷한 딜 규모 상승이 보입니다. Okta for AI Agents는 더 초기지만 지금 보이는 궤적에 매우 고무돼 있습니다.</p>
+<p><span class="spk">Richard Poland · Wells Fargo</span> : 두 분 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 베어드의 슈레닉 코타리입니다.</p>
+<p><span class="spk">Shrenik Kothari · Baird</span> : 네, 좋습니다. 저도 팀에 축하를 전합니다. 토드, 말씀하신 것 중 아마 가장 덜 주목받는 건 AI 기반 공격이 노후 인프라 전반의 보안 부채를 드러내고 있다는 부분입니다. 그게 연방 업그레이드 사이클을 이끌고 양자내성암호 의무화와도 맞물린다고 강조하셨죠. 궁금한 건, 연방 외에도 이렇게 바뀌는 위협 환경이 대기업들이 현대화 프로젝트를 더 빨리 추진하도록 긴급성과 예산 우선순위를 의미 있게 바꾸고 있나요? 그리고 에릭 말처럼, 결국 OIG·PAM의 성장 여지, 그리고 라이프사이클·워크포스 전반의 더 넓은 현대화를 촉진하고 확대하고 있나요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 저는 이게 몇 년째 사실이었다고 보는데, 옥타의 가장 큰 기회는 레거시 업그레이드입니다. 레거시 아이덴티티가 아직 많이 남아 있고, 대기업이 레거시를 현대적 아이덴티티로 업그레이드할 기회는 매우 큽니다. 그리고 사이버 취약점 때문에 늘어나는 패치 부담이 그걸 가속하고 있다고 봅니다. 그게 이번 분기 최대 딜, 저희가 한 역대 최대 딜의 한 요인이었습니다. 그 회사는 온프렘 레거시 아이덴티티를 쓰고 있었습니다. 잘 작동하지 않았고, 없애야 한다는 걸 알았습니다. 이런 일들이 벌어지는 와중에 그걸 업그레이드하지 않아 유연하지도 민첩하지도 않다는 걸 알았기 때문에 프로젝트 우선순위를 올렸다고 생각합니다. 그래서 단순한 일화가 아니라 이번 분기 최대 딜에 실제로 나타나고 있습니다. 그리고 이치에 맞습니다. 기업들은 이런 다양한 기술을 갖고 있고, 어떻게 관리하고 업그레이드하고 무엇을 우선할지 생각하고 있으니까요.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 가능한 곳에서는 서비스형으로 쓰는 게 합리적이죠.</p>
+<p><span class="spk">Shrenik Kothari · Baird</span> : 좋습니다, 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 TD 코웬의 샤울 에얄입니다.</p>
+<p><span class="spk">Shaul Eyal · TD Cowen</span> : 감사합니다. 모두 안녕하세요. 콜에 계신 모두가 펀더멘털 관점에서 가이던스를 줄 때의 높은 보수성을 잘 알 겁니다. 수요, 가격, 또는 지역별로 바뀐 게 있나요? 그리고 일부 고객이 플렉스(flex) 관련 프로그램을 요청하고 있나요? 그런 쪽이 궁금합니다.</p>
+<p><span class="spk">Eric Kelleher · 사장 겸 COO</span> : 플렉스 쪽은 제가 말씀드리고, 가이던스 원칙은 브렛이 말하겠습니다. 플렉스형 계약에 관심 있는 고객이 소수 있습니다. 검토하고 있는 부분입니다. 대기업에서의 성공과 성장·가속에 대한 저희 이야기를 들으셨으니 당연하겠지만, 그런 고객들은 선투자를 더 크게 하고 시간을 두고 유연하게 배포할 기회를 찾습니다. 아직 그와 관련해 발표한 건 없지만, 향후 분기에 어느 정도 성과를 기대하는 영역입니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 덧붙이면 플렉스 계약, 즉 이런 유연한 계약 구조는 저희가 이렇게 넓고 깊은 제품군을 갖췄기 때문에 이제 가능해진 겁니다. 몇 년 전이라면 아마 못 했겠지만, 오늘 R&amp;D 팀에서 나온 혁신을 모두 보면 이런 구조로 갈 수 있습니다. 가이던스 원칙은 아까 말씀드렸듯 변함없습니다. 똑같이 하고 있습니다. 연달아 두 번의 훌륭한 분기를 냈습니다. 숫자를 반박하긴 어렵죠. 대형 딜이든, SMB든, 파트너든, AE 생산성이든 팀이 정말 잘 실행했습니다. 연달아 두 번의 훌륭한 분기를 냈지만, 그것 때문에 가이던스 원칙이 바뀌지는 않을 겁니다. 도움이 됐길 바랍니다, 샤울.</p>
+<p><span class="spk">Shaul Eyal · TD Cowen</span> : 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 다음은 BMO의 키스 바크먼입니다.</p>
+<p><span class="spk">Keith Bachman · BMO Capital Markets</span> : 안녕하세요, 질문 받아 주셔서 정말 감사합니다. 데이브와 브렛도 토드와의 연대 차원에서 서 계셔야 할 것 같네요. 질문은 토드께 드리겠습니다. 토드, 다음 회계연도를 앞두고 성장 공식을 어떻게 생각하시나요? 무슨 뜻이냐면, 아이덴티티가 아직 실질적으로 기여하지 않는다고 몇 번 말씀하셨죠. 충분히 이해됩니다. 아니, AI, 네, 죄송합니다, 에이전트용 아이덴티티가 아직 실질적으로 기여하지 않는다고요. 그리고 고객이 두 배가 됐다고 하셨는데, 분기 대비 두 배라는 뜻이겠죠. 그런데 내년을 생각하면, 더 많은 고객이 캐즘을 넘어 에이전트를 더 배포하면서 에이전트용 아이덴티티가 그 시점에 성장에 의미 있게 기여할 수 있을까요? 그리고 믹스는 어떻게 보시나요? 그 연장선에서, 레거시 교체가 계속 보인다고 강조하셨는데 그게 지속될 수 있을까요, 아니면 내년에 MFA나 레거시 쪽이 둔화할 위험이 보이시나요?</p>
+<p><span class="spk">Keith Bachman · BMO Capital Markets</span> : 결국 에이전틱이 내년 성장에 더해질 수 있느냐를 감 잡고 싶습니다. 생각을 듣고 싶습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 에이전트 아이덴티티의 기준 시스템이 되는 것은 오늘 저희가 가진 어떤 사업보다 커질 수 있다고 봅니다. 그래서 장기적으로 매우 매우 강세입니다. 문제는 얼마나 빨리냐입니다. 고객이 에이전트 플랫폼 서비스가 필요하다는 걸 이해하는 지점에 얼마나 빨리 도달하느냐가 관건이라고 봅니다. 지금은 분명히 그 지점에 도달한 회사들의 얼리어답터 단계입니다. 테크 기업 상당수는 거기 와 있고, 다른 산업의 일부 회사도 곧 도달할 겁니다. 그리고 결국 일어날 거라고 봅니다. 하지만 15년 전 클라우드 전환 때 제가 본 것처럼 시간이 좀 걸렸습니다. 옥타를 팔던 초기에는 아무도 중앙 아이덴티티 서비스가 필요하다고 생각하지 않았던 몇 년이 있었습니다. &#x27;액티브 디렉터리가 있고 SaaS 앱 하나 있으니 그걸로 충분하다&#x27;는 거였죠. 하지만 잠재력 측면에서 제게는 매우 비슷해 보이고, 그래서 이렇게 기대가 큰 겁니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그리고 매우 다른 점은 저희가 이 선두를 갖고 있고, 매년 6억 달러 이상의 R&amp;D를 쏟아부어 여기서 빠르게 혁신하고 고객이 필요로 하는 최고의 솔루션을 만들 수 있다는 겁니다. 그래서 매우 강세입니다. 다시 말하지만 문제는 타이밍입니다. 1년 뒤를 생각하면, 기본 시나리오는 지금 궤적을 이어 가다가 내년 중 어느 시점에 금액을 이야기할 만큼 충분히 의미 있는 규모가 되는 겁니다. 업사이드 시나리오는 그게 일어나면서 말씀하신 방식으로 플랫폼의 나머지까지 정말 끌어오기 시작하는 겁니다. 그건 정말 흥미롭습니다. 그게 타임라인과, 의미 있어지기 위해 일어나야 할 일들에 대한 저희 생각입니다. 분기마다 여기 나와서 흥미롭다, 흥미롭다, 흥미롭다, 역대 최대다 하면서 의미 있는 규모라고 말하지 않을 수는 없겠죠.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 하지만 그게 저희가 생각하는 전개 타임라인입니다.</p>
+<p><span class="spk">Keith Bachman · BMO Capital Markets</span> : 알겠습니다, 감사합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 키스, 덧붙이면 더 넓게 보면 AI든 거버넌스든 핵심 사업이든, 사업에 대한 낙관과 저희가 보는 기회가 4분기에 인력을 더 늘리기로 선택한 이유입니다. 인력이라는 건 영업 인력, 고투마켓 인력을 말합니다. 지난 몇 분기 동안 말씀드렸듯 생산성이 좋게 개선되는 걸 봤기 때문입니다. 사업에 대한 낙관으로 그렇게 하면서도 매우 건전한 이익률을 유지합니다. 이번 분기에도 연간 이익률 전망을 다시 올렸습니다. FCF든 영업이익이든 매우 건전한 이익률 상태에 있으면서 성장도 가속할 수 있다고 봅니다. 저희 앞에 이 기회가 보이기 때문에 둘을 동시에 하려는 겁니다. R&amp;D에 투자해 제품을 더 좋게 만들고, 현장 인력을 더 배치해 더 많이 팔게 하면서, 매우 건전한 이익률 구조도 만드는 거죠.</p>
+<p><span class="spk">Keith Bachman · BMO Capital Markets</span> : 알겠습니다, 팀 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 레이먼드 제임스의 애덤 틴들입니다.</p>
+<p><span class="spk">Adam Tindle · Raymond James</span> : 네, 감사합니다. 안녕하세요. NRR이 안정되고 개선되는 걸 보니 아주 좋습니다. 분명 사업에 모멘텀이 많습니다. 옥타는 올해 사이버 전체에서 가장 좋은 성과를 낸 종목 중 하나이고, 내년 20% 성장이라는 투자자 기대, 혹은 &#x27;위스퍼 넘버&#x27;가 있습니다. 그에 대해 말씀하지 않으실 걸 알지만 질문의 서두로 꺼내 봤습니다. 브렛, 78% cRPO 지표를 언급하셨는데, 4분기 가이던스에 약간의 업사이드를 적용해도 내년은 20%가 아니라 10%대 중반에 가까워 보입니다. 그래서 한발 물러서서 78% 지표의 플러스·마이너스 요인을 말씀해 주실 수 있을까요? 혹시 AI 같은 신제품 때문에 내년에는 기간 내(in-period) 부킹이 늘어 그 지표가 좀 바뀌고, 그렇게 과학적으로 계산할 수 없게 될지도 궁금합니다. 그 부분을 명확히 해 주시면 감사하겠습니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 커버리지 비율은 제 계산으로는 79%에 더 가깝지만, 각자 계산하는 거니까요. 중요한 건 대략적인 범위를 잡게 해 준다는 겁니다. 아직 4분기를 지나야 하고 FY28 계획도 마무리해야 합니다. 또 cRPO 지표에서 매출 지표보다 성장이 먼저 보인다는 점도 인식해야 합니다. 그래도 결국 지금 사업을 매우 낙관하고 있습니다. 저희 톤에서도, 저희가 말하는 숫자에서도 들으실 수 있습니다. 그래서 4분기를 지나고 계획을 확정하면 FY28에 어떤 숫자를 기대하는 게 맞는지 조금 더 이야기할 수 있을 겁니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 좋습니다. 다음은 스티펠의 애덤 보그입니다.</p>
+<p><span class="spk">Adam Borg · Stifel</span> : 좋습니다, 질문 받아 주셔서 정말 감사합니다. 토드, PAM 쪽, 전반적인 OPA 현황 업데이트를 듣고 싶습니다. 기존 PAM 솔루션과 함께 배포되고 있는지, 아니면 기존 PAM을 교체할 기회가 보이는지, 그리고 더 폭넓은 주류 채택을 이끌려면 무엇이 필요한지 말씀해 주세요. 감사합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 진전에 만족하고 있습니다. 계속 진전하고 있습니다. 교체 측면에서는 다른 주요 PAM 벤더를 대체하는 사례가 있습니다. 보통은—PAM에 대해 한 가지 말씀드리면—OIG에서 본 것 같은 단독 교체는 아직 보지 못했습니다. 스위트의 일부로 들어갑니다. 하지만 제품이 성숙하고 레퍼런스 고객이 늘면서 그것도 시간이 지나면 나오기 시작할 겁니다. 그래도 스위트의 일부로 보는 게 맞다고 생각합니다. 그리고 특히 어떤 경우에는 Okta for AI Agents의 중요한 구성요소입니다. 에이전트가 공유된 볼트 보관 비밀정보(vaulted secrets)로 리소스에 접속할 때가 있는데, PAM이 Okta for AI Agents의 그 부분을 제공합니다. 항상 그런 건 아니지만 때로는 그렇습니다. 에이전트는 여러 방식으로 연결하는데 때로는 볼트 비밀정보, 때로는 다른 방식이라서, 어쨌든 스위트의 중요한 부분입니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 진전하고 있고 만족하며, 이번 분기 부킹의 30% 이상이 신제품이라는 지표에 기여하고 있습니다. 그리고 점점 좋아지고 있습니다. 신제품이 정말 강해지려면 5년이 걸리는데, 이제 4년, 4년 반째입니다. 그래서 좋아지고 있습니다.</p>
+<p><span class="spk">Adam Borg · Stifel</span> : 좋습니다. 다시 한번 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 루프 캐피털의 윤 김입니다.</p>
+<p><span class="spk">Yun Kim · Loop Capital</span> : 네, 감사합니다. Okta for AI Agents의 초기 성공 축하드립니다. 이 제품의 일반적인 배포 주기를 설명해 주실 수 있나요? 처음부터 전면 배포하나요, 아니면 일반적인 점진적 확장 경로가 있나요? 그리고 초기 배포에 걸리는 일반적인 기간은 어느 정도인가요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 정말 중요한 점을 짚으셨습니다. 장기적으로 성공적인 사업을 하려면 파는 것뿐 아니라 배포되고 고객이 성공해야 합니다. 그게 저희 DNA에 내장돼 있습니다. 모든 회사가 그렇지는 않습니다. 처음부터 SaaS 회사가 아니었던 곳은 고객을 가동시키고 성장과 고객 성공을 관리하는 데 익숙하지 않죠. 그래서 Okta for AI Agents에도 그런 자원을 쏟아붓고 있습니다. 보통 고객은 에이전트가 충분히 많아 이런 플랫폼 접근이 필요하다는 걸 확인한 상태입니다. 하지만 가동은 특히 에이전트 하나로 먼저 하고, 많은 경우 직접 만든 에이전트입니다. 항상은 아니지만 그렇게 하고, 시간이 지나며 다른 에이전트를 추가합니다. 가장 완전하게 도입한 고객은 모든 에이전틱 배포에 Okta for AI Agents를 쓰며 완전한 가시성과 통제를 확보하고, 보안 스택의 다른 요소들과 통합하고 있습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 플랫폼이 필요하다는 걸 깨닫고, 에이전트 하나로 시작하고, 다른 에이전트로 확장하는 것이 전형적인 경로입니다.</p>
+<p><span class="spk">Yun Kim · Loop Capital</span> : 네, 감사합니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 다음은 캐너코드의 루크 모리슨입니다.</p>
+<p><span class="spk">Luke Morison · Canaccord Genuity</span> : 네, 질문 받아 주시고 끼워 주셔서 감사합니다.</p>
+<p><span class="spk">Luke Morison · Canaccord Genuity</span> : 지금 아이덴티티는 여러 방향에서 많은 관심을 받고 있습니다. 엔드포인트·네트워크 쪽에서 들어오는 보안 플랫폼이 있고, 한계적으로는 애플리케이션 쪽에서 들어오는 워크플로·HR 플랫폼도 있습니다. 그런 시도들이 초기라는 건 알지만, 경쟁 구도가 여기서 어떻게 전개될지 생각해 볼 수 있게 도와주세요. 아이덴티티 카테고리의 경계는 결국 어디에 그어지고, 궁극적으로 옥타 같은 독립 플랫폼에 남아야 하는 건 무엇인가요?</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 네, 가끔은 여러분이 안 부럽습니다. 꽤 헷갈려서 분리해서 보기 어려울 때가 있죠. 놀랍지 않겠지만 저는 아이덴티티가 독립적이고 중립적으로 남는 게 매우 중요하다고 봅니다. 그런데 좀 까다로운 게, 모든 플랫폼은 자체 아이덴티티를 갖게 됩니다. 앱이나 플랫폼을 만들려면 그 안에 자체 아이덴티티가 있어야 하니까요. 그래서 어떤 형태의 아이덴티티는 갖게 됩니다. 문제는 그 플랫폼이 언제부터 다른 플랫폼들에 대해 중재하고, 정책을 집행하고, 인가와 인증을 하기 시작하느냐입니다. 그래서 아이덴티티는 플랫폼을 넘나들기 시작할 때 전략적이 된다고 봅니다. 그게 저희가 집중하는 부분입니다. 모든 것의 한가운데서 전체를 조율하고 묶어 주는 기준 시스템이 되는 데 집중하고, 거기에 모든 에너지를 쏟습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 여러 시스템에 연결된 거버넌스든, Okta for AI Agents든, Auth0든, 태세 관리든, 여러 시스템에 걸친 중앙 아이덴티티 인프라이자 보안이 되는 겁니다. 그래서 중립적·독립적으로 서로 다른 생태계와 프레임워크를 넘나드는 데 엄청난 노력을 쏟았고, 많은 브랜드 인지도와 신뢰, 기술을 쌓았습니다. 그리고 그건 15년간 마이크로소프트와 경쟁하며 단련되고 강해졌습니다. 그러니 기분 나쁘게 듣지 마시고—워크플로 회사, HR 회사, 보안 플랫폼이라고 표현하신 게 재밌는데—그분들께 실례지만, 마이크로소프트가 15년간 저희를 죽이려 했는데 통하지 않았습니다. 그래서 고객에게 자기 플랫폼이 아닌 것들과 연결하는 데 가치가 있고, 자기 플랫폼에 묶인 어떤 회사보다 옥타가 그걸 더 잘한다는 걸 이해시키는 데 꽤 능숙합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그게 저희 전략입니다. 그리고 장기적으로 Okta for AI Agents가 거대한 사업이 될 수 있을 뿐 아니라, 제가 설명하는 의미의 아이덴티티가 사이버보안에서 가장 큰 카테고리가 될 거라고 봅니다. 그래서 저희 전략은 아이덴티티에서 선도 벤더 지위를 지키고 점유율을 계속 늘리는 겁니다. 숫자를 따져 10년 뒤를 보면, 아이덴티티가 사이버에서 가장 큰 카테고리가 될 수 있고, 사이버는 테크에서 가장 큰 카테고리가 될 수 있습니다. 가장 큰 카테고리 안의 가장 큰 카테고리에서 리더가 될 저희 가능성이 아주 마음에 듭니다. 그래서 아이덴티티의 모든 영역을 장악하고 가치를 더하는 전략에 집중하고 있고, 지금 하는 게 에이전틱입니다. 그리고 그걸 해 온 실적이 있습니다. 여러 시스템에 연결할 수 있고 하나의 모델이나 플랫폼에 가두지 않으며 고객의 이익을 최우선으로 하는 한 벤더를 믿어야 한다는 인식을 계속 이어 가고 넓히고 쌓기 위해 열심히 일하고 있습니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 그게 공감을 얻고 있습니다. 세계 최대 기업들, 이번 분기 큰 딜들을 보면 그들이 동의하고 있습니다. &#x27;이건 정말 중요하다, 리더에 베팅하겠다&#x27;고 말하고 있습니다. 그게 계속될 거라 예상하고, 계속되도록 열심히 일하고 있습니다.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 좋습니다. 시간이 부족하지만 마지막으로 니덤의 마이크 시코스 질문 하나 받겠습니다.</p>
+<p><span class="spk">Mike Cikos · Needham &amp; Company</span> : 좋습니다. 끼워 주셔서 감사하고 강한 분기 축하드립니다. 브렛께 질문입니다. 여러 분이 이미 cRPO 가이던스를 이야기했지만, 작년 4분기를 생각해 보면 경영진이 실행, 파이프 전환, 갱신 측면에서 이례적인 분기였다고 했습니다. 오늘 4분기 cRPO 가이던스를 생각할 때 전체 갱신 물량 규모에 대해 주실 수 있는 코멘트가 있을까요? 또는 연초 이후 초과 달성을 감안할 때, 2·3분기의 조기 갱신이나 딜 앞당김이 오늘 4분기 가이던스에 영향을 줬다고 봐야 할까요?</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 계절적 정상 범위를 벗어나는 건 없습니다. 여전히 4분기가 연중 가장 큰 분기가 될 걸로 예상합니다. 2분기와 3분기는 정말 훌륭한 분기였습니다. 이번 콜에서 이미 몇 번 말씀드렸죠. 그래서 전체 사업 관점에서 모든 걸 고려하고 같은 가이던스 원칙을 고수하는 것뿐입니다. 그게 오늘 저희가 자신하는 것이고, 가이던스로 보여 드리는 것입니다.</p>
+<p><span class="spk">Mike Cikos · Needham &amp; Company</span> : 훌륭합니다. 감사합니다.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 네, 별말씀을요.</p>
+<p><span class="spk">Dave Gennarelli · IR 수석부사장</span> : 자, 모두 감사합니다. 모든 질문과 손 드신 분을 다 받지 못해 죄송합니다. 가시기 전에 알려 드리면, 이번 달과 다음 달 현장·가상 버스 투어를 여러 차례 진행합니다. 12월 9일 샌프란시스코 바클레이즈 테크 컨퍼런스, 1월 5일 에버코어 가상 소프트웨어 포럼에 참석합니다. 그중 한 곳에서 뵙기를 바랍니다. 감사합니다.</p>
+<p><span class="spk">Todd McKinnon · CEO</span> : 모두 안녕히 계세요.</p>
+<p><span class="spk">Brett Tighe · CFO</span> : 모두 감사합니다.</p>
+<p><span class="spk">Mike Cikos · Needham &amp; Company</span> : 모두 감사합니다.</p>
+</div></details>
+</section>
+
+<footer>
+<h4>소싱</h4>
+<ul>
+<li><b>확정 수치</b>: Okta 3Q FY27 실적 보도자료(8-K Ex.99.1, 2026-12-01), 2Q·1Q FY27 및 4Q FY26 보도자료, Fiscal.ai KPI(지역 매출·NRR·$10만+ 고객), Fiscal.ai 주가</li>
+<li><b>컨센서스</b>: LSEG(CNBC 보도) 매출·EPS·4Q 가이던스 비교, StockAnalysis RPO 추정치</li>
+<li><b>발언</b>: 3Q FY27·2Q FY27 컨콜 트랜스크립트(Fiscal.ai)</li>
+<li><b>추정·계산(KT)</b>: 가이던스 중간값 대비 차이, 4Q 내재 가이던스, 순증 cRPO, 커버리지 비율로 본 FY28 매출</li>
+</ul>
+<p>본 자료는 개인 리서치 정리 목적이며 투자 권유가 아닙니다. 발언 요약은 트랜스크립트를 한국어로 옮긴 것으로 원문과 표현이 다를 수 있습니다. · 작성 KT</p>
+</footer>
+</div>
+</body>
+</html>
