@@ -87,10 +87,10 @@ def main():
 
     if "--push" in sys.argv:
         g = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], check=True)
-        g("pull", "--rebase", "-q")
         g("add", "docs/research")
         if subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"]).returncode:
             g("commit", "-q", "-m", f"research: 자료 {len(items)}건 동기화")
+            g("pull", "--rebase", "--autostash", "-q")  # 커밋 뒤에 pull해야 작업트리 변경으로 막히지 않음
             g("push", "-q")
             print("푸시 완료")
         else:
