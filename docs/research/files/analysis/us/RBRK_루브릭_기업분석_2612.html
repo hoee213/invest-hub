@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>루브릭(RBRK) 기업 기본분석 · KT</title>
+<style>:root{--navy0:#0f1b2a;--navy:#1C3D5A;--org:#E5601F;--ink:#22303f;--mut:#6b7785;--line:#e3e8ee;--bg:#eef1f5;--blue:#2E6DA4}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans CJK KR","Noto Sans KR",sans-serif;font-size:15.5px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 48px}
+a{color:var(--blue)}
+small{font-size:.78em;color:var(--mut);font-weight:400}
+.cover{background:linear-gradient(135deg,var(--navy0) 0%,var(--navy) 62%,#27577f 100%);color:#fff;padding:44px 20px 30px;border-bottom:4px solid var(--org)}
+.cover .in{max-width:1008px;margin:0 auto}
+.cover .tk{font-size:12.5px;letter-spacing:.12em;color:#ffb58f;font-weight:700;text-transform:uppercase}
+.cover h1{margin:10px 0 8px;font-size:34px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.cover .sub{margin:0;font-size:16.5px;color:#d5e0ea;max-width:820px;text-wrap:pretty}
+.metagrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
+.metagrid div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:12px 14px}
+.metagrid b{display:block;font-size:22px;line-height:1.3;font-variant-numeric:tabular-nums}
+.metagrid span{font-size:12.5px;color:#c4d2df}
+.by{margin-top:16px;font-size:12.5px;color:#aebfce}
+section{background:#fff;border-radius:14px;padding:26px 24px;margin-top:18px;box-shadow:0 1px 2px rgba(15,27,42,.06)}
+h2{margin:0 0 14px;font-size:22px;color:var(--navy0);display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--navy);padding-bottom:8px;text-wrap:balance}
+h2 .no{color:var(--org);font-size:24px;font-weight:800}
+h3{margin:24px 0 8px;font-size:17.5px;color:var(--navy)}
+h4{margin:16px 0 6px;font-size:15.5px;color:var(--navy0)}
+p{margin:8px 0}
+ul{margin:6px 0 10px;padding-left:20px}
+li{margin:3px 0}
+li>ul{margin:2px 0 4px}
+.badge{display:inline-block;background:var(--org);color:#fff;font-weight:800;font-size:12px;border-radius:5px;padding:1px 7px;margin-right:6px;letter-spacing:.03em;vertical-align:1px}
+.badge.nv{background:var(--navy)}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.qgrid div{border:1px solid var(--line);border-left:4px solid var(--org);border-radius:8px;padding:10px 12px;background:#fffaf6}
+.tldr{background:#f4f7fa;border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px 34px;margin:10px 0}
+.tldr li{margin:7px 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.grid2>*,.grid3>*,.qgrid>*{min-width:0}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fff}
+.card h4{margin-top:0}
+.card .big{font-size:20px;font-weight:800;color:var(--navy);line-height:1.3;font-variant-numeric:tabular-nums}
+.diff{border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:12px 14px;background:#fbfcfd}
+.diff h4{margin:0 0 4px;color:var(--navy)}
+.diff p{margin:0;font-size:14.5px}
+.box{border-radius:10px;padding:12px 16px;margin:12px 0;border:1px solid}
+.box>b:first-child,.box>h4:first-child{display:block;margin:0 0 4px}
+.box.blue{background:#f0f6fb;border-color:#c9dcec}
+.box.warn{background:#fff6ee;border-color:#f6cdb2}
+.box.bull{background:#eef8f1;border-color:#bfe0c9}
+.box.bear{background:#fdf1f0;border-color:#f0c4c0}
+blockquote.q{margin:12px 0;padding:12px 16px;border-left:4px solid var(--org);background:#faf7f4;border-radius:0 8px 8px 0}
+blockquote.q .en{font-style:italic;color:var(--navy0);font-size:15.5px}
+blockquote.q .kr{margin-top:4px}
+blockquote.q .sp{margin-top:6px;font-size:12.5px;color:var(--mut)}
+.verdict{background:linear-gradient(135deg,var(--navy0),var(--navy));color:#fff;border-radius:12px;padding:18px 20px;margin:14px 0}
+.verdict h4{color:#ffb58f;margin:0 0 8px;font-size:16.5px}
+.verdict li{margin:8px 0}
+.verdict .badge{background:#fff;color:var(--navy)}
+.tblwrap{overflow-x:auto;margin:10px 0 14px;border:1px solid var(--line);border-radius:8px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+thead th{background:var(--navy);color:#fff;font-weight:700;padding:7px 9px;text-align:right;white-space:nowrap;vertical-align:bottom}
+thead th small{display:block;color:#b9cadb;font-size:10.5px}
+thead th:first-child{text-align:left;position:sticky;left:0;z-index:2;background:var(--navy)}
+tbody th{text-align:left;font-weight:500;padding:6px 9px;white-space:nowrap;position:sticky;left:0;background:#fff;border-right:1px solid var(--line);z-index:1}
+tbody td{padding:6px 9px;text-align:right;white-space:nowrap}
+tbody tr{border-top:1px solid var(--line)}
+tr.tot th,tr.tot td{background:#f4f7fa}
+tr.pc td,tr.pc th{color:var(--mut);font-size:12px}
+tr.self th,tr.self td{background:#fff3ea}
+tr.self.pc td,tr.self.pc th{color:var(--ink)}
+tr.bull th,tr.bull td{background:#eef8f1}
+tr.bear th,tr.bear td{background:#fdf1f0}
+.neg{color:#b3261e}
+table.txt{font-size:13.5px}
+table.txt td,table.txt tbody th{white-space:normal;text-align:left;vertical-align:top;min-width:92px}
+table.txt thead th{text-align:left}
+table.txt td.w{min-width:250px}
+table.txt td,table.txt th{overflow-wrap:normal}
+table.txt td.c,table.txt th.c{text-align:center;white-space:nowrap;min-width:0}
+table.fin{font-size:12.5px}
+table.fin thead th,table.fin tbody td{padding:6px 7px}
+table.fin tbody th{padding:6px 8px}
+.star{color:var(--org);letter-spacing:1px;white-space:nowrap}
+.up{color:#1b7a3d;font-weight:700}.dn{color:#b3261e;font-weight:700}
+.imgfig{margin:14px 0;border:1px solid var(--line);border-radius:10px;padding:12px 12px 10px;background:#fff}
+.imgfig .ft{font-weight:700;color:var(--navy0);font-size:14.5px;margin-bottom:4px}
+.imgfig .fc{font-size:12.5px;color:var(--mut);margin-top:4px}
+.chartwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chartwrap svg{display:block;width:100%;height:auto;min-width:600px}
+.chartwrap.fit svg{min-width:0;max-width:540px}
+table.txt td.cw,table.txt th.cw{text-align:center;min-width:150px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--ink);margin:2px 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#tip{position:fixed;display:none;z-index:50;background:var(--navy0);color:#fff;font-size:12.5px;padding:6px 9px;border-radius:6px;pointer-events:none;max-width:260px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.phase{border-left:3px solid var(--navy);padding:2px 0 2px 14px;margin:14px 0}
+.phase h4{margin:0 0 4px}
+.qd{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.qd h4{margin:0 0 4px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.qd h4 small{font-size:12.5px}
+.note{font-size:13px;color:var(--mut)}
+footer{margin-top:18px;background:#fff;border-radius:14px;padding:20px 24px;font-size:13px;color:#4a5665}
+footer h4{color:var(--navy0);margin:10px 0 4px;font-size:14px}
+footer ul{padding-left:18px}
+footer .disc{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px}
+@media (max-width:760px){
+ body{font-size:15px}
+ .cover{padding:30px 16px 22px}.cover h1{font-size:26px}.cover .sub{font-size:15px}
+ .metagrid{grid-template-columns:repeat(2,minmax(0,1fr))}.metagrid b{font-size:19px}
+ section{padding:20px 15px;border-radius:12px}
+ .wrap{padding:0 10px 36px}
+ h2{font-size:19.5px}
+ .grid2,.grid3,.qgrid{grid-template-columns:minmax(0,1fr)}
+ footer{padding:16px 15px}
+}
+@media print{body{background:#fff}section,footer{box-shadow:none;break-inside:avoid-page}.tblwrap,.chartwrap{overflow:visible}}
+</style></head>
+<body><header class="cover"><div class="in">
+<div class="tk">NYSE: RBRK · Cyber Resilience · 기업 기본분석</div>
+<h1>루브릭 (Rubrik)</h1>
+<p class="sub">공격을 막는 회사가 아니라 뚫린 뒤 되살리는 회사 — 상장 이후 11개 분기 컨콜과 재무제표로 본 '백업 어플라이언스'에서 '에이전틱 사이버 복원력'까지, 그리고 올린 가이던스에도 −13%가 나오는 주가의 이유</p>
+<div class="metagrid">
+<div><b>$122.65</b><span>주가(2026.12.4 종가) · 연초 대비 +60% · 공모가 $32</span></div>
+<div><b>$25.7B</b><span>시가총액(기본 주식 수 기준) · 순현금 $0.6B</span></div>
+<div><b>+32% · 21%</b><span>FY27 Q3 구독 ARR 성장률 · FCF 마진</span></div>
+<div><b>15.1x · 84x</b><span>EV/Sales · P/FCF (최근 12개월)</span></div>
+</div>
+<div class="by">작성 KT · 2026.12.05 · 결산월 1월(FY27 = 2026.2~2027.1) · 단위 미표기 금액은 미국 달러</div>
+</div></header>
+
+<div class="wrap">
+
+<section>
+<h2><span class="no">0</span>핵심질문</h2>
+<p>이 리포트는 아래 네 가지 질문에 답하는 순서로 구성했습니다. 마지막 결론에서 각 질문에 직접 답합니다.</p>
+<div class="qgrid">
+<div><span class="badge">Q1</span><b>AI가 공격을 기계 속도로 만들면 '복구'는 보안 예산의 중심으로 올라오는가 — Mythos 이후의 수요는 숫자로 보이는가?</b></div>
+<div><span class="badge">Q2</span><b>전 지표를 넘기고 가이던스를 올려도 주가가 −13%씩 빠지는 이유는 무엇인가 — 성장 둔화인가, 보수적 가이던스의 착시인가?</b></div>
+<div><span class="badge">Q3</span><b>백업 회사가 AI 에이전트 보안(Rubrik Agent Cloud)까지 가는 것은 자연스러운 확장인가, 붐비는 시장에 뒤늦게 뛰어드는 것인가?</b></div>
+<div><span class="badge">Q4</span><b>P/FCF 84배, 주식보상이 FCF보다 큰 회사 — ARR +30%대 성장이 이 가격을 정당화하는가?</b></div>
+</div>
+</section>
+
+<section>
+<h2><span class="no">1</span>한눈에 보기</h2>
+<ul class="tldr">
+<li><b>무엇을 하는 회사인가.</b> 2014년 백업 어플라이언스로 출발해 지금은 랜섬웨어·침해 이후 데이터와 아이덴티티를 '깨끗한 시점'으로 되살리는 클라우드 플랫폼(Rubrik Security Cloud)을 구독으로 파는 회사. 매출의 95%가 구독, 구독 ARR $1.78B, 연 $100K 이상 쓰는 고객 3,206곳이 ARR의 89%. 2024년 4월 NYSE 상장.</li>
+<li><b>11개 분기에 일어난 일.</b> 상장 당시 ARR +46%·영업이익률 −50%의 적자 성장주였으나 2년 반 만에 ARR $0.86B → $1.78B, Non-GAAP 영업이익률 +11%, 분기 FCF $96M. 실적은 11번 모두 가이던스를 넘겼지만 실적 다음 날 주가는 6번이 ±13% 이상 — 순증 ARR과 가이던스의 해석에 따라 크게 흔들리는 종목.</li>
+<li><b>AI의 의미.</b> ① AI가 취약점을 찾아 기계 속도로 공격하면 '완벽한 방어'는 불가능해지고 복구가 최후의 보루가 된다는 논리 — CEO는 Mythos가 고객 대화를 늘려 가이던스 상향의 이유가 됐다고 명시 ② AI 에이전트가 업무를 대신하면서 생기는 오작동·권한 남용을 감시하고 되돌리는 Rubrik Agent Cloud ③ 공격의 다수가 '로그인'으로 이뤄지면서 급성장하는 아이덴티티 복구.</li>
+<li><b>주가와 밸류에이션.</b> 공모가 $32 → 2026.4.10 $43.81(연중 저점) → 10.28 $136(사상 최고) → $122.65. EV/Sales 15배로 성장률(+32%) 대비 배수는 섹터에서 낮은 편이지만, P/FCF 84배이고 주식보상($366M)이 FCF($306M)보다 커서 주주 몫 기준으로는 아직 적자. 애널리스트 31명 중 29명이 매수.</li>
+</ul>
+<div class="grid3">
+<div class="card"><h4>매출 구성(FY27 Q3)</h4><div class="big">구독 95 · 기타 5</div><p class="note">분기 매출 $462M. 미주 69%, EMEA 24%, 아태 7%. 클라우드 ARR이 구독 ARR의 90%.</p></div>
+<div class="card"><h4>FY27 가이던스(중간값)</h4><div class="big">ARR $1.90B · FCF $337M</div><p class="note">ARR +30%, 매출 $1.733B(+32%), EPS $0.71. 연초 가이던스는 ARR $1.83B, FCF $270M — 세 번 상향.</p></div>
+<div class="card"><h4>이익의 질</h4><div class="big">GAAP 영업이익률 −13%</div><p class="note">Non-GAAP +11%, FCF 마진 21%. 차이는 주식보상(매출의 23%). 최근 12개월 GAAP 순손실 $239M.</p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="no">2</span>비즈니스모델·해자</h2>
+
+<h3>무엇을 파는가 — 하나의 플랫폼, 두 개의 제품군</h3>
+<div class="grid2">
+<div class="card"><h4>① Rubrik Security Cloud(RSC) — 사이버 복원력</h4>
+<ul>
+<li>데이터 보호: 데이터센터, 클라우드, SaaS(Microsoft 365 등), 비정형 데이터의 백업·복구</li>
+<li>위협 분석: 백업 데이터에서 이상 징후·악성코드를 찾아 '마지막으로 깨끗했던 시점'을 미리 계산</li>
+<li>데이터 보안(DSPM): 민감 데이터가 어디 있고 누가 접근하는지 파악</li>
+<li>아이덴티티 복원력: Active Directory·Entra ID·Okta의 복구 — 가장 빠르게 크는 제품</li>
+<li>매출의 거의 전부가 여기서 나옴</li>
+</ul></div>
+<div class="card"><h4>② Rubrik Agent Cloud(RAC) — AI 에이전트 보안·거버넌스</h4>
+<ul>
+<li>기업 안의 AI 에이전트를 찾아내고, 권한을 통제하고, 실행 중 가드레일을 걸고, 잘못한 일을 되돌림(Agent Rewind)</li>
+<li>2025년 인수한 Predibase가 기반. 2026년 초 정식 출시</li>
+<li>유료 고객 15곳 이상(2026.8). 회사는 올해 ARR 가이던스에 거의 반영하지 않았다고 설명</li>
+</ul></div>
+</div>
+
+<h3>어떻게 돈을 버는가</h3>
+<ul>
+<li><b>구독, 그리고 '쓰는 만큼 늘어나는' 과금.</b> 보호하는 데이터 용량, 워크로드·애플리케이션 수, 아이덴티티 수에 따라 과금하고 보안 기능은 상위 에디션으로 판매. 고객의 데이터가 늘면 매출이 따라 늘어 NRR이 약 119%</li>
+<li><b>핵심 지표는 구독 ARR.</b> 매출은 계약 형태(클라우드형은 기간 인식, 자체 호스팅형은 일부 선인식)에 따라 출렁이므로 경영진은 ARR과 분기 순증 ARR로 사업을 설명. 순증은 Q4에 가장 크고 Q2에 가장 작음</li>
+<li><b>수익성 지표는 '구독 ARR 기여 마진'.</b> 구독 ARR에서 관련 비용(Non-GAAP 원가·영업비용)을 뺀 비율(최근 12개월). −11%(상장 직후) → 16.4%</li>
+<li><b>클라우드 전환과 material rights.</b> 옛 어플라이언스·유지보수 고객을 클라우드형 구독으로 옮기는 과정에서 전환 혜택이 회계상 일회성 매출로 잡힘. FY26에는 분기 $25M까지 매출을 부풀렸고 FY27에는 연 $22M으로 축소 — ARR에는 포함되지 않음</li>
+<li><b>판매.</b> 대기업 직접 영업 + 채널·클라우드 마켓플레이스. 기존 제품을 키우는 팀과 신제품을 시장에 안착시키는 팀을 따로 운영. 2026년 6월 여러 제품을 한 계약으로 묶는 Rubrik Flex 도입</li>
+<li><b>하드웨어는 파트너로.</b> 장비 판매는 대부분 파트너로 넘겼고, 아태 등 일부 지역의 하드웨어 매출이 '기타 매출'에 남아 있음(FY28에 추가 축소 예정)</li>
+</ul>
+
+<h3>해자</h3>
+<div class="grid3">
+<div class="diff"><h4>① 복구를 전제로 설계된 구조</h4><p>백업 데이터를 변경 불가능하게 저장하고 운영 환경과 논리적으로 분리. 공격자가 백업부터 지우는 랜섬웨어 수법에 대응하는 설계가 레거시 백업과의 차이.</p></div>
+<div class="diff"><h4>② 시계열 데이터 + 메타데이터</h4><p>모든 워크로드의 변경 이력을 한 플랫폼에 보유. 평시에 깨끗한 복구 시점을 미리 계산해 두는 '선제 복구 엔진'과 위협 분석이 여기서 나옴.</p></div>
+<div class="diff"><h4>③ 한 플랫폼, 여러 진입점</h4><p>클라우드·데이터센터·M365·아이덴티티 어디로 들어와도 같은 정책 엔진. 신규 아이덴티티 고객의 40%가 Rubrik을 처음 쓰는 고객이었음(FY26 Q3).</p></div>
+<div class="diff"><h4>④ 레거시 교체 시장</h4><p>수십 년 된 백업 제품을 걷어 내는 수요. 회사는 경쟁 딜 승률이 90% 이상이라고 주장. Cohesity–Veritas 합병은 고객이 벤더를 재검토하는 계기.</p></div>
+<div class="diff"><h4>⑤ 예방 벤더와의 공생</h4><p>CrowdStrike·팔로알토·Okta·Microsoft와 경쟁하지 않고 신호를 주고받는 위치. '뚫린 뒤'를 맡기 때문에 누구와도 묶일 수 있음.</p></div>
+<div class="diff"><h4>약한 고리</h4><p>GAAP 적자와 높은 주식보상, 매출 인식의 복잡성(전환 혜택·선인식·하드웨어), 그리고 에이전트 보안처럼 본업 밖 신사업의 불확실성.</p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="no">3</span>제품·기술</h2>
+<p>Rubrik의 제품 전략은 "데이터 → 아이덴티티 → AI"의 순서로 '되살릴 대상'을 넓히는 것입니다. 회사는 스스로를 보안과 AI 운영(Security and AI Operations) 회사라고 부릅니다.</p>
+<div class="tblwrap"><table class="txt">
+<thead><tr><th>영역</th><th>제품</th><th>하는 일</th><th>현황(컨콜 기준)</th></tr></thead>
+<tbody>
+<tr><th>데이터 보호</th><td>RSC — 엔터프라이즈·클라우드·SaaS·비정형</td><td class="w">백업, 변경 불가 저장, 대량 복구. 데이터센터용은 자체 호스팅, 나머지는 클라우드형</td><td class="w">SaaS·클라우드·아이덴티티가 전체 ARR 성장률(+32%)보다 빠르고 엔터프라이즈(데이터센터)는 더 느림. 연 ARR $100M 이상 제품이 여러 개</td></tr>
+<tr><th>사이버 복구</th><td>선제 복구 엔진 · 위협 분석 · 복구 시뮬레이션</td><td class="w">깨끗한 복구 시점을 사전에 계산, 격리 환경에서 복구 검증, 우선순위별 복구</td><td class="w">레거시 교체의 결정 요인. 영국 공공기관이 백업 정책 400여 개를 하나로 통합한 사례(FY27 Q1)</td></tr>
+<tr class="self"><th>아이덴티티 복원력</th><td>AD·Entra ID·Okta 복구 · Identity Roll Forward · Strata</td><td class="w">아이덴티티 시스템을 깨끗한 상태로 복구하되 그 사이의 정상 변경은 유지. 주 인증 시스템 장애 시 자동 전환</td><td class="w">회사 역사상 가장 빨리 크는 제품군. ARR 약 $20M(FY26 Q3) 이후 수치는 미공개. 2026.6 Strata 인수</td></tr>
+<tr><th>데이터 보안</th><td>DSPM(Laminar)</td><td class="w">민감 데이터 분류·접근 위험 파악. Microsoft 365 Copilot 도입 전 점검에 사용</td><td class="w">RSC 콘솔에 통합. 단독 제품보다 상위 에디션의 구성 요소</td></tr>
+<tr class="self"><th>AI 에이전트</th><td>Rubrik Agent Cloud · Agent Rewind · Rubrik MCP</td><td class="w">에이전트 발견·권한 통제·실행 가드레일·되돌리기. 고객의 에이전트를 Rubrik에 안전하게 연결</td><td class="w">유료 고객 15곳 이상, 개념검증이 실제 도입으로 전환되는 중. 미국 대형 항공사가 GitHub 보호와 함께 도입(FY27 Q3)</td></tr>
+<tr><th>개발 자산</th><td>GitHub · Azure DevOps 사이버 복구</td><td class="w">공격자나 에이전트가 바꾼 소스코드·파이프라인을 선별 복구</td><td class="w">2026.11 발표. AI 에이전트가 코드를 대량 커밋하는 환경을 겨냥</td></tr>
+<tr><th>계약</th><td>Rubrik Flex</td><td class="w">전 제품을 하나의 라이선스·약정으로 사용</td><td class="w">2026.6 도입. 글로벌 자동차 제조사가 Flex로 신규 계약(FY27 Q3). 초기 단계</td></tr>
+</tbody></table></div>
+
+<div class="box blue"><b>구독 ARR 성장률과 분기 순증으로 본 궤적</b>
+성장률: +46% → +40% → +38% → +39% → +38% → +36% → +34% → +34% → +32% → +33% → +32%(FY25 Q1 → FY27 Q3). 분기 순증: $72M → $63M → $83M → $90M → $89M → $71M → $94M → $115M → $103M → $96M → $118M. 연간 순증은 FY25 $308M → FY26 $369M(+20%) → FY27 가이던스 약 $440M(+19%). 성장률은 내려오지만 순증 금액은 매년 약 20%씩 커지는 구조.</div>
+</section>
+
+<section>
+<h2><span class="no">4</span>상장 이후 11개 분기 컨콜 리뷰 (FY25 Q1 → FY27 Q3)</h2>
+<p>2024년 4월 상장 이후 열린 실적 발표 전부(2024년 6월~2026년 11월)입니다. 12개 분기가 아닌 11개 분기인 이유는 상장 이전에는 공개 컨콜이 없기 때문입니다. 주황색 음영은 Mythos 이후인 FY27 세 분기입니다.</p>
+<div class="tblwrap"><table class="txt"><thead><tr><th>분기</th><th>실적 발표</th><th>총매출 (YoY)</th><th>구독 ARR<br>YoY</th><th>순증 ARR<br>($M)</th><th>Non-GAAP<br>영업이익률</th><th>한 줄 요약</th><th>연간 구독 ARR<br>가이던스</th><th>익일<br>주가</th></tr></thead><tbody><tr class=""><th scope="row"><b>FY25 Q1</b></th><td class="c">2024.6.11</td><td class="c">$187M (+38%)</td><td class="c">46%</td><td class="c">72</td><td class="c"><span class="neg">(50%)</span></td><td class="w">상장 후 첫 실적. ARR +46%, 클라우드 ARR +104%. IPO 주식보상으로 GAAP 손실 $725M</td><td class="c">FY25 $983~997M</td><td class="c"><span class="dn">-8.9%</span></td></tr><tr class=""><th scope="row"><b>FY25 Q2</b></th><td class="c">2024.9.9</td><td class="c">$205M (+35%)</td><td class="c">40%</td><td class="c">63</td><td class="c"><span class="neg">(30%)</span></td><td class="w">ARR +40%, 기여 마진 −8%. Cohesity–Veritas 합병을 기회로 규정</td><td class="c">FY25 $1,026~1,032M</td><td class="c"><span class="dn">-1.5%</span></td></tr><tr class=""><th scope="row"><b>FY25 Q3</b></th><td class="c">2024.12.5</td><td class="c">$236M (+43%)</td><td class="c">38%</td><td class="c">83</td><td class="c"><span class="neg">(13%)</span></td><td class="w">ARR $1B 돌파, 순증 사상 최대, FCF 흑자 전환. FY26 손익분기 예고</td><td class="c">FY25 $1,057~1,061M</td><td class="c"><span class="up">+20.4%</span></td></tr><tr class=""><th scope="row"><b>FY25 Q4</b></th><td class="c">2025.3.13</td><td class="c">$258M (+47%)</td><td class="c">39%</td><td class="c">90</td><td class="c"><span class="neg">(11%)</span></td><td class="w">매출 +47%, 기여 마진 첫 플러스, Q4 FCF $75M. 아이덴티티 복구 출시</td><td class="c">FY26 $1,350~1,360M</td><td class="c"><span class="up">+27.8%</span></td></tr><tr class=""><th scope="row"><b>FY26 Q1</b></th><td class="c">2025.6.5</td><td class="c">$278M (+49%)</td><td class="c">38%</td><td class="c">89</td><td class="c"><span class="neg">(7%)</span></td><td class="w">매출 +49%(material rights +7%p). 직후 전환사채 $1.15B, Predibase 인수</td><td class="c">FY26 $1,380~1,388M</td><td class="c"><span class="dn">-0.7%</span></td></tr><tr class=""><th scope="row"><b>FY26 Q2</b></th><td class="c">2025.9.9</td><td class="c">$310M (+51%)</td><td class="c">36%</td><td class="c">71</td><td class="c"><span class="neg">(1%)</span></td><td class="w">순증 ARR $71M에 급락. '보안과 AI의 회사' 선언, Agent Rewind</td><td class="c">FY26 $1,408~1,416M</td><td class="c"><span class="dn">-18.1%</span></td></tr><tr class=""><th scope="row"><b>FY26 Q3</b></th><td class="c">2025.12.4</td><td class="c">$350M (+48%)</td><td class="c">34%</td><td class="c">94</td><td class="c">3%</td><td class="w">순증 ARR·FCF 사상 최대, Non-GAAP 영업흑자 전환. Agent Cloud 베타</td><td class="c">FY26 $1,439~1,453M</td><td class="c"><span class="up">+22.5%</span></td></tr><tr class=""><th scope="row"><b>FY26 Q4</b></th><td class="c">2026.3.12</td><td class="c">$378M (+46%)</td><td class="c">34%</td><td class="c">115</td><td class="c">2%</td><td class="w">순증 ARR $115M 신기록, FY26 FCF $238M. 영업 총괄 교체, FY27 ARR +25~26% 가이던스</td><td class="c">FY27 $1,829~1,839M</td><td class="c"><span class="dn">-1.1%</span></td></tr><tr class="self"><th scope="row"><b>FY27 Q1</b></th><td class="c">2026.6.4</td><td class="c">$387M (+39%)</td><td class="c">32%</td><td class="c">103</td><td class="c">6%</td><td class="w">'Mythos는 경종'. Q1 최대 순증, Glasswing 참여, 가이던스 상향. 애널리스트 데이</td><td class="c">FY27 $1,854~1,862M</td><td class="c"><span class="dn">-4.7%</span></td></tr><tr class="self"><th scope="row"><b>FY27 Q2</b></th><td class="c">2026.8.27</td><td class="c">$427M (+38%)</td><td class="c">33%</td><td class="c">96</td><td class="c">8%</td><td class="w">순증 ARR +35% 가속에도 급락 — 총이익률·FCF 마진 하락, 사상 최고가 직후</td><td class="c">FY27 $1,880~1,885M</td><td class="c"><span class="dn">-13.1%</span></td></tr><tr class="self"><th scope="row"><b>FY27 Q3</b></th><td class="c">2026.11.30</td><td class="c">$462M (+32%)</td><td class="c">32%</td><td class="c">118</td><td class="c">11%</td><td class="w">전 지표 상회·상향에도 급락 — Q4 매출 가이던스가 Q3보다 낮고 FY28 매출 역풍 예고</td><td class="c">FY27 $1,900~1,904M</td><td class="c"><span class="dn">-13.6%</span></td></tr></tbody></table></div>
+<p class="note">익일 주가 = 실적 발표(장 마감 후) 다음 거래일 종가 변동률. 11번 가운데 ±13% 이상이 여섯 번. 순증 ARR은 구독 ARR의 전분기 대비 증가분.</p>
+
+<figure class="imgfig"><figcaption class="ft">성장률: 총매출 vs 구독 ARR (YoY, %)</figcaption><div class="legend"><span><i style="background:#2E6DA4"></i>총매출 YoY</span><span><i style="background:#E5601F"></i>구독 ARR YoY</span></div><div class="chartwrap"><svg viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="성장률 선 차트" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><line x1="46" x2="662" y1="218.0" y2="218.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="222.0" text-anchor="end" font-size="11" fill="#6b7785">30%</text><line x1="46" x2="662" y1="178.0" y2="178.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="182.0" text-anchor="end" font-size="11" fill="#6b7785">35%</text><line x1="46" x2="662" y1="138.0" y2="138.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="142.0" text-anchor="end" font-size="11" fill="#6b7785">40%</text><line x1="46" x2="662" y1="98.0" y2="98.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="102.0" text-anchor="end" font-size="11" fill="#6b7785">45%</text><line x1="46" x2="662" y1="58.0" y2="58.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="62.0" text-anchor="end" font-size="11" fill="#6b7785">50%</text><line x1="46" x2="662" y1="18.0" y2="18.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="22.0" text-anchor="end" font-size="11" fill="#6b7785">55%</text><text x="74.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q1</text><text x="130.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q2</text><text x="186.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q3</text><text x="242.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q4</text><text x="298.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q1</text><text x="354.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q2</text><text x="410.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q3</text><text x="466.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q4</text><text x="522.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q1</text><text x="578.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q2</text><text x="634.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q3</text><polyline points="74.0,154.0 130.0,176.4 186.0,117.2 242.0,78.0 298.0,68.4 354.0,48.4 410.0,71.6 466.0,87.6 522.0,146.0 578.0,154.8 634.0,203.6" fill="none" stroke="#2E6DA4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="74.0" cy="154.0" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="130.0" cy="176.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="186.0" cy="117.2" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="242.0" cy="78.0" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="298.0" cy="68.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="354.0" cy="48.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="410.0" cy="71.6" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="466.0" cy="87.6" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="522.0" cy="146.0" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="578.0" cy="154.8" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="634.0" cy="203.6" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><polyline points="74.0,92.4 130.0,135.6 186.0,151.6 242.0,142.8 298.0,154.0 354.0,167.6 410.0,182.8 466.0,187.6 522.0,198.0 578.0,197.2 634.0,201.2" fill="none" stroke="#E5601F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="74.0" cy="92.4" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="130.0" cy="135.6" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="186.0" cy="151.6" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="242.0" cy="142.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="298.0" cy="154.0" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="354.0" cy="167.6" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="410.0" cy="182.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="466.0" cy="187.6" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="522.0" cy="198.0" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="578.0" cy="197.2" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="634.0" cy="201.2" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><text x="644.0" y="205.2" font-size="12" font-weight="700" fill="#22303f">32%</text><text x="644.0" y="219.2" font-size="12" font-weight="700" fill="#22303f">32%</text><circle cx="74.0" cy="154.0" r="12" fill="transparent" data-tip="FY25 Q1 · 총매출 YoY 38.0%"/><circle cx="130.0" cy="176.4" r="12" fill="transparent" data-tip="FY25 Q2 · 총매출 YoY 35.2%"/><circle cx="186.0" cy="117.2" r="12" fill="transparent" data-tip="FY25 Q3 · 총매출 YoY 42.6%"/><circle cx="242.0" cy="78.0" r="12" fill="transparent" data-tip="FY25 Q4 · 총매출 YoY 47.5%"/><circle cx="298.0" cy="68.4" r="12" fill="transparent" data-tip="FY26 Q1 · 총매출 YoY 48.7%"/><circle cx="354.0" cy="48.4" r="12" fill="transparent" data-tip="FY26 Q2 · 총매출 YoY 51.2%"/><circle cx="410.0" cy="71.6" r="12" fill="transparent" data-tip="FY26 Q3 · 총매출 YoY 48.3%"/><circle cx="466.0" cy="87.6" r="12" fill="transparent" data-tip="FY26 Q4 · 총매출 YoY 46.3%"/><circle cx="522.0" cy="146.0" r="12" fill="transparent" data-tip="FY27 Q1 · 총매출 YoY 39.0%"/><circle cx="578.0" cy="154.8" r="12" fill="transparent" data-tip="FY27 Q2 · 총매출 YoY 37.9%"/><circle cx="634.0" cy="203.6" r="12" fill="transparent" data-tip="FY27 Q3 · 총매출 YoY 31.8%"/><circle cx="74.0" cy="92.4" r="12" fill="transparent" data-tip="FY25 Q1 · 구독 ARR YoY 45.7%"/><circle cx="130.0" cy="135.6" r="12" fill="transparent" data-tip="FY25 Q2 · 구독 ARR YoY 40.3%"/><circle cx="186.0" cy="151.6" r="12" fill="transparent" data-tip="FY25 Q3 · 구독 ARR YoY 38.3%"/><circle cx="242.0" cy="142.8" r="12" fill="transparent" data-tip="FY25 Q4 · 구독 ARR YoY 39.4%"/><circle cx="298.0" cy="154.0" r="12" fill="transparent" data-tip="FY26 Q1 · 구독 ARR YoY 38.0%"/><circle cx="354.0" cy="167.6" r="12" fill="transparent" data-tip="FY26 Q2 · 구독 ARR YoY 36.3%"/><circle cx="410.0" cy="182.8" r="12" fill="transparent" data-tip="FY26 Q3 · 구독 ARR YoY 34.4%"/><circle cx="466.0" cy="187.6" r="12" fill="transparent" data-tip="FY26 Q4 · 구독 ARR YoY 33.8%"/><circle cx="522.0" cy="198.0" r="12" fill="transparent" data-tip="FY27 Q1 · 구독 ARR YoY 32.5%"/><circle cx="578.0" cy="197.2" r="12" fill="transparent" data-tip="FY27 Q2 · 구독 ARR YoY 32.6%"/><circle cx="634.0" cy="201.2" r="12" fill="transparent" data-tip="FY27 Q3 · 구독 ARR YoY 32.1%"/></svg></div><figcaption class="fc">ARR 성장률은 +46% → +32%로 완만히 하락. 매출 성장률은 클라우드 전환에 따른 일회성 인식(material rights)으로 FY26에 +46~51%까지 부풀었다가 FY27에 ARR 성장률로 수렴.</figcaption></figure>
+
+<div class="phase"><h4>1막 · 상장, 그리고 적자 성장주의 증명 (FY25 Q1 ~ Q4, 2024.6 ~ 2025.3)</h4>
+<p>공모가 $32로 상장한 직후에는 ARR +46%에도 현금을 태우는 회사였습니다. 1년 만에 FCF가 흑자로 돌고 가이던스를 매번 크게 넘기면서 주가는 두 배가 됐습니다.</p></div>
+
+<div class="qd"><h4>FY25 Q1 <small>2024.6.11 · 익일 <span class="dn">−8.9%</span></small></h4><ul>
+<li>상장(2024.4.25) 후 첫 실적. 구독 ARR $856M(+46%), 순증 $72M, 클라우드 ARR $606M(+104%), 매출 $187M(+38%), 구독 매출 +59%</li>
+<li>$100K 이상 고객 1,859곳, NRR 120% 이상. 기여 마진 −11%, FCF −$37M</li>
+<li>상장과 함께 쌓여 있던 주식보상이 한꺼번에 비용 처리돼 GAAP 영업손실 $725M(주식보상 $630M)</li>
+<li>AI 비서 Ruby, 데이터 보안(DSPM, 2023년 Laminar 인수), CrowdStrike 등과의 제휴를 소개</li>
+<li>Q1 순증에는 시점이 불규칙한 대형 딜이 포함됐다며 신중한 가이던스 제시: FY25 구독 ARR $983~997M, 매출 $810~824M, FCF −$115M~−$95M</li>
+</ul></div>
+
+<div class="qd"><h4>FY25 Q2 <small>2024.9.9 · 익일 <span class="dn">−1.5%</span></small></h4><ul>
+<li>ARR $919M(+40%), 클라우드 ARR $678M(+80%), 매출 $205M(+35%), 구독 매출 +50%, $100K 이상 고객 1,969곳(+35%)</li>
+<li>기여 마진 −8%(1년 전보다 13%p 개선), FCF −$32M</li>
+<li>Cohesity–Veritas 합병을 고객 재검토의 기회로 규정. 경쟁 딜의 대다수를 이긴다고 주장</li>
+<li>DSPM 고객 50곳 이상. Ruby는 별도 과금 없이 상위 에디션에 포함</li>
+<li>애널리스트의 우려: Salesforce의 백업 업체 인수 같은 SaaS 내장 기능, 계약 기간 단축에 따른 현금흐름 압박</li>
+<li>가이던스 상향: FY25 ARR $1.026~1.032B, 매출 $830~838M</li>
+</ul></div>
+
+<div class="qd"><h4>FY25 Q3 <small>2024.12.5 · 익일 <span class="up">+20.4%</span></small></h4><ul>
+<li>ARR $1.0B 돌파(+38%), 순증 $83M(당시 사상 최대), 클라우드 ARR $769M(+69%), 매출 $236M(+43%), 구독 매출 +55%</li>
+<li>FCF $16M으로 흑자 전환, 기여 마진 −3%</li>
+<li>FY26 조기 전망: 기여 마진 손익분기 이상, FCF 소폭 흑자 — 적자 탈출 시점을 처음 제시</li>
+<li>AI: Microsoft 365 Copilot용 데이터 점검, 생성형 AI용 데이터 서비스 Annapurna(수익화 방식 미정)</li>
+<li>유지보수 계약의 구독 전환 효과(ARR 성장률에 약 2%p)는 줄어드는 중이며 FY26에는 가정하지 않는다고 설명</li>
+<li>가이던스 상향: FY25 ARR $1.057~1.061B, 매출 $860~862M</li>
+</ul></div>
+
+<div class="qd"><h4>FY25 Q4 <small>2025.3.13 · 익일 <span class="up">+27.8%</span></small></h4><ul>
+<li>ARR $1.093B(+39%), 순증 약 $90M, 클라우드 ARR $876M(+67%), 매출 $258M(+47%), 구독 매출 +54%, $100K 이상 고객 2,246곳(+29%)</li>
+<li>기여 마진 +2%로 첫 플러스. Q4 FCF $75M, FY25 연간 $22M — 연초 가이던스(−$115M~−$95M)와 정반대 결과</li>
+<li>아이덴티티 복구(Active Directory) 정식 출시, DSPM을 RSC 콘솔에 통합</li>
+<li>전환 혜택(material rights) 매출이 성장률에 약 4%p 기여</li>
+<li>FY26 가이던스: ARR $1.35~1.36B(약 +24%), 매출 $1.145~1.161B(약 +30%), FCF $45~65M. 순증 ARR이 전년보다 줄어드는 보수적 숫자였지만 주가는 실적에 반응</li>
+</ul></div>
+
+<div class="phase"><h4>2막 · 클라우드 전환의 순풍과 'AI 회사' 선언 (FY26 Q1 ~ Q4, 2025.6 ~ 2026.3)</h4>
+<p>전환 혜택 매출로 보고 매출 성장률이 +50% 가까이 부풀었고 FCF가 본격적으로 쌓였습니다. 동시에 Predibase 인수와 Agent Cloud로 AI 에이전트 영역에 발을 들였습니다. 주가는 2025년 6월 $99까지 올랐다가 순증 ARR 실망과 2026년 초 소프트웨어 급락으로 $44까지 내려갔습니다.</p></div>
+
+<div class="qd"><h4>FY26 Q1 <small>2025.6.5 · 익일 <span class="dn">−0.7%</span></small></h4><ul>
+<li>ARR $1.18B(+38%), 순증 $89M(+23%), 클라우드 ARR $972M(+60%), 매출 $278M(+49%), 구독 매출 +54%, $100K 이상 고객 2,381곳(+28%)</li>
+<li>기여 마진 +8%, FCF $33M</li>
+<li>전환 혜택이 매출 성장률에 약 7%p 기여 — 매출 성장률(+49%)이 ARR 성장률(+38%)을 크게 웃도는 이유</li>
+<li>아이덴티티 복원력 수요는 "아직 매우 초기"라는 CFO 설명. Annapurna는 다년간의 과제</li>
+<li>가이던스 상향: FY26 ARR $1.380~1.388B, 매출 $1.179~1.189B, FCF $65~75M</li>
+<li>며칠 뒤 전환사채 $1.15B 발행을 발표(6.9~10 이틀간 주가 −11%), 기존 차입 $330M 상환. 6월 말 Predibase 인수</li>
+</ul></div>
+
+<div class="qd"><h4>FY26 Q2 <small>2025.9.9 · 익일 <span class="dn">−18.1%</span></small></h4><ul>
+<li>ARR $1.25B(+36%), 순증 $71M, 클라우드 ARR $1.06B(+57%), 매출 $310M(+51%, 전환 혜택 제외 약 +44%), 구독 매출 +55%, $100K 이상 고객 2,505곳(+27%)</li>
+<li>기여 마진 9%, FCF $58M. 연간 FCF 가이던스를 $145~155M으로 두 배 이상 상향</li>
+<li>"보안과 AI의 회사로 진화 중"이라고 선언. 에이전트가 저지른 변경을 되돌리는 Agent Rewind 발표</li>
+<li><b>급락의 이유.</b> 순증 ARR $71M이 전분기($89M)보다 줄었고, 매출 성장의 일부가 반복되지 않는 전환 혜택, FCF는 조기·다년 갱신의 도움, 비클라우드 ARR은 감소. 발표 전 이틀간 +8% 오른 주가</li>
+<li>가이던스: FY26 ARR $1.408~1.416B, 매출 $1.227~1.237B</li>
+</ul></div>
+
+<div class="qd"><h4>FY26 Q3 <small>2025.12.4 · 익일 <span class="up">+22.5%</span></small></h4><ul>
+<li>ARR $1.35B(+34%), 순증 $94M(당시 사상 최대), 클라우드 ARR $1.17B(+53%), 매출 $350M(+48%), 구독 매출 +52%, $100K 이상 고객 2,638곳(+27%)</li>
+<li>기여 마진 10%, FCF $77M. Non-GAAP 영업이익이 처음으로 흑자($10M)</li>
+<li>아이덴티티 복원력 ARR 약 $20M. 신규 아이덴티티 고객의 40%가 Rubrik을 처음 쓰는 고객</li>
+<li>Rubrik Agent Cloud 베타 공개. 전환 혜택 매출 약 $25M</li>
+<li>FY27에는 전환 혜택 감소가 보고 매출 성장률에 역풍이 된다고 미리 설명</li>
+<li>가이던스: FY26 ARR $1.439~1.453B, 매출 $1.280~1.282B, FCF $194~202M</li>
+</ul></div>
+
+<div class="qd"><h4>FY26 Q4 <small>2026.3.12 · 익일 <span class="dn">−1.1%</span></small></h4><ul>
+<li>ARR $1.46B(+34%), 순증 $115M(사상 최대), 클라우드 ARR $1.29B(+48%, ARR의 88%), 매출 $378M(+46%), 구독 매출 +50%, $100K 이상 고객 2,805곳(+25%)</li>
+<li>기여 마진 12%. Q4 FCF $70M, FY26 연간 $238M — 연초 가이던스($45~65M)의 네 배</li>
+<li>2월 4일 영업 총괄 교체(미주 사장 Jesse Green이 CRO로 승진)와 함께 잠정 실적을 미리 공개</li>
+<li>Agent Cloud 정식 출시, 아이덴티티 복구 대상에 Okta 추가</li>
+<li>애널리스트의 우려: 메모리·하드웨어 가격이 자체 호스팅 고객에 미칠 영향, AI가 복구 작업을 자동화할 가능성, Q4로의 계약 당겨 받기</li>
+<li>FY27 가이던스: ARR $1.829~1.839B(+25~26%), 매출 $1.597~1.607B(약 +22%), EPS $0.07~0.27, FCF $265~275M</li>
+<li>연초 소프트웨어 급락과 겹쳐 주가는 4월 10일 $43.81까지 하락(연초 대비 −43%)</li>
+</ul></div>
+
+<div class="phase"><h4>3막 · Mythos 이후 — '막을 수 없다면 되살려야 한다' (FY27 Q1 ~ Q3, 2026.6 ~ 11)</h4>
+<p>2026년 4월 Anthropic의 Mythos가 취약점 발견·공격의 자동화를 보여 준 뒤 보안주 전체가 재평가됐고, Rubrik은 '복구가 가장 근본적인 요건'이라는 서사의 중심에 섰습니다. 순증 ARR은 다시 빨라졌고 주가는 저점의 세 배가 됐지만, 실적 발표 때마다 가이던스의 행간을 두고 급락이 반복됐습니다.</p></div>
+
+<div class="qd"><h4>FY27 Q1 <small>2026.6.4 · 익일 <span class="dn">−4.7%</span></small></h4><ul>
+<li>ARR $1.57B(+32%), 순증 $103M(Q1 기준 최대), 클라우드 ARR $1.39B(+43%, ARR의 89%), 매출 $387M(+39%, 전환 혜택 조정 시 +43%), 구독 매출 $374M(+41%), $100K 이상 고객 2,946곳(+24%)</li>
+<li>FCF $74M, Non-GAAP 매출총이익률 82.9%, 기여 마진 5%p 이상 개선</li>
+<li>CEO: Mythos는 경종이었고 이미 지나간 일 — 더 빠른 모델이 개발 중. Mythos가 복원력에 관한 고객 대화를 늘렸고 그것이 가이던스 상향의 이유 중 하나라고 명시</li>
+<li>Anthropic의 Project Glasswing에 참여해 Mythos 프리뷰를 조기 사용</li>
+<li>하드웨어 가격·공급 제약의 영향은 없다고 반복. 유럽·중동의 소버린 수요로 비클라우드 사업이 감소를 멈추고 성장</li>
+<li>가이던스 상향: FY27 ARR $1.854~1.862B, 매출 $1.638~1.648B, EPS $0.25~0.35, FCF $293~303M</li>
+<li>6월 10일 애널리스트 데이: 장기 목표 매출총이익률 77~82%, 영업이익률 20% 이상, FCF 마진 25% 이상. Strata 인수와 Rubrik Flex 발표</li>
+</ul></div>
+<blockquote class="q"><div class="en">"Mythos has proven that attack detection is near impossible…"</div><div class="kr">"Mythos는 공격 탐지가 거의 불가능하다는 것을 증명했습니다…" — 그래서 AI 시대에 사이버 복원력이 가장 근본적인 보안 요건이 됐다는 주장으로 이어지는 대목.</div><div class="sp">Bipul Sinha, 공동창업자 겸 CEO · FY27 Q1 컨콜 (2026.6.4)</div></blockquote>
+
+<div class="qd"><h4>FY27 Q2 <small>2026.8.27 · 익일 <span class="dn">−13.1%</span></small></h4><ul>
+<li>ARR $1.66B(+33%), 순증 약 $96M(+35%), 매출 $427M(+38%, 조정 시 +43%), 구독 매출 $407M(+37%), $100K 이상 고객 3,084곳(+23%), $1M 이상 고객 +57%, NRR 119% 이상</li>
+<li>기여 마진 14.0%(1년 전 9.4%), FCF $66M. 미주 +33%, 미주 외 +52%</li>
+<li>"상장 후 10분기 연속 가이던스 상회". 두 분기 만에 연간 순증 ARR 전망을 $45M 올렸다고 강조</li>
+<li>Agent Cloud 유료 고객 15곳 이상. 올해 ARR 가이던스에는 거의 반영하지 않음. Strata의 ARR 기여도 0</li>
+<li>자율 AI 에이전트가 제로데이를 악용해 실제 시스템에 침입한 Hugging Face 사고를 '양면의 위험'의 실례로 언급</li>
+<li><b>급락의 이유.</b> 발표 당일 정규장에서 +11.3% 오르며 사상 최고가를 찍은 뒤였음. 매출총이익률(Non-GAAP 81.0%, 전분기 82.9%)과 FCF 마진(15%, 1년 전 19%)이 내려갔고, Q3 매출 가이던스($429~431M)는 Q2 실적과 같은 수준</li>
+<li>가이던스 상향: FY27 ARR $1.880~1.885B, 매출 $1.685~1.693B, EPS $0.47~0.53, FCF $323~333M</li>
+</ul></div>
+<blockquote class="q"><div class="en">"Both threat actors and business operators are now agentic."</div><div class="kr">"이제 공격자도, 업무를 수행하는 주체도 에이전트입니다." — 공격을 받는 쪽과 내부에서 사고를 내는 쪽이 모두 AI가 됐으므로 두 제품군(RSC·RAC)이 필요하다는 논리.</div><div class="sp">Bipul Sinha, 공동창업자 겸 CEO · FY27 Q2 컨콜 (2026.8.27)</div></blockquote>
+
+<div class="qd"><h4>FY27 Q3 <small>2026.11.30 · 익일 <span class="dn">−13.6%</span></small></h4><ul>
+<li>ARR $1.78B(+32%), 순증 약 $118M(+25%), 매출 $462M(+32%, 조정 시 +40%), 구독 매출 $439M(+31%), $100K 이상 고객 3,206곳(+22%, ARR의 89%), $1M 이상 고객 +50%, NRR 약 119%</li>
+<li>기여 마진 16.4%(1년 전 10.3%), FCF $96M(마진 21%), Non-GAAP 영업이익 $53M(11%), EPS $0.27. 미주 +25%, 미주 외 +50%</li>
+<li>사례: 미국 주정부와 사상 최대의 지방정부 계약, 글로벌 자동차 제조사가 Flex 계약으로 레거시 백업 전량 교체, 대형 항공사가 Agent Cloud와 GitHub 보호 도입</li>
+<li>제품별로는 SaaS·클라우드·아이덴티티가 전체보다 빠르게, 데이터센터용은 더 느리게 성장한다고 CFO가 설명</li>
+<li><b>급락의 이유 ①</b> Q4 매출 가이던스 $456~458M이 Q3 실적($462M)보다 낮음(전년 대비 +21%)</li>
+<li><b>급락의 이유 ②</b> 연간 ARR 가이던스($1.900~1.904B)로 역산한 Q4 순증은 약 $123M으로 전년 대비 +7% — Q2 +35%, Q3 +25%에서 급감속하는 그림</li>
+<li><b>급락의 이유 ③</b> FY28 예고: 하드웨어와 전환 혜택 매출 감소로 보고 매출 성장률이 ARR 성장률을 몇 %p 밑돌고, 성장 투자를 우선해 이익률 개선은 일부에 그침</li>
+<li>CFO는 Q4에서 Q3로 당겨 온 계약은 없으며 선인식 매출의 구성 차이라고 설명. 이틀 뒤 보안주 동반 급등(+16.4%)으로 낙폭 대부분을 회복</li>
+</ul></div>
+<blockquote class="q"><div class="en">"You can't outprevent everything. You have to outrecover it."</div><div class="kr">"모든 것을 막아 낼 수는 없습니다. 복구로 이겨야 합니다." — 예방·탐지만으로는 부족하다는, 이 회사가 수년째 반복해 온 주장을 AI 시대에 맞춰 다시 쓴 문장.</div><div class="sp">Bipul Sinha, 공동창업자 겸 CEO · FY27 Q3 컨콜 (2026.11.30)</div></blockquote>
+
+<h3>상장 이후 톤 변화</h3>
+<div class="tblwrap"><table class="txt">
+<thead><tr><th>주제</th><th>FY25 (2024)</th><th>FY26 (2025)</th><th>FY27 (2026)</th></tr></thead>
+<tbody>
+<tr><th>자기 규정</th><td class="w">데이터 보안, 사이버 복원력</td><td class="w">"보안과 AI의 회사"</td><td class="w">"에이전틱 사이버 복원력", 보안과 AI 운영</td></tr>
+<tr><th>구독 ARR 성장률</th><td class="w">+46% → +39%</td><td class="w">+38% → +34%</td><td class="w">+32~33%</td></tr>
+<tr><th>수익성</th><td class="w">기여 마진 −11% → +2%, FCF 흑자 전환</td><td class="w">기여 마진 12%, FCF $238M</td><td class="w">기여 마진 16%, Non-GAAP 영업이익률 11%</td></tr>
+<tr><th>AI 서사</th><td class="w">AI 비서 Ruby, Annapurna</td><td class="w">Predibase 인수, Agent Rewind, Agent Cloud 베타</td><td class="w">Mythos·Glasswing, Agent Cloud 유료 고객, MCP</td></tr>
+<tr><th>새 성장축</th><td class="w">DSPM, 클라우드 전환</td><td class="w">아이덴티티 복원력</td><td class="w">Flex, 소버린, 개발 자산 복구</td></tr>
+<tr><th>시장의 걱정</th><td class="w">적자와 현금 소진</td><td class="w">전환 혜택으로 부푼 매출, 순증 ARR의 변동</td><td class="w">성장 둔화, 보수적 가이던스, 높아진 주가</td></tr>
+</tbody></table></div>
+
+<h3>가이던스 습관 — 낮게 주고 크게 넘긴다, 그런데도 주가는 가이던스에 반응한다</h3>
+<div class="tblwrap sr"><table class="fin gd"><thead><tr><th>분기 매출($M)</th><th>FY25 Q1</th><th>FY25 Q2</th><th>FY25 Q3</th><th>FY25 Q4</th><th>FY26 Q1</th><th>FY26 Q2</th><th>FY26 Q3</th><th>FY26 Q4</th><th>FY27 Q1</th><th>FY27 Q2</th><th>FY27 Q3</th></tr></thead><tbody><tr class=""><th scope="row">직전 분기에 제시한 가이던스(중간값)</th><td>–</td><td>196</td><td>217</td><td>232</td><td>260</td><td>282</td><td>320</td><td>342</td><td>366</td><td>396</td><td>430</td></tr><tr class="self"><th scope="row">실제</th><td><b>187</b></td><td><b>205</b></td><td><b>236</b></td><td><b>258</b></td><td><b>278</b></td><td><b>310</b></td><td><b>350</b></td><td><b>378</b></td><td><b>387</b></td><td><b>427</b></td><td><b>462</b></td></tr><tr class="pc"><th scope="row">상회율</th><td>–</td><td>+4.6%</td><td>+8.7%</td><td>+11.0%</td><td>+7.1%</td><td>+9.9%</td><td>+9.4%</td><td>+10.4%</td><td>+5.8%</td><td>+7.9%</td><td>+7.3%</td></tr></tbody></table></div>
+<ul>
+<li>공개 가이던스가 있었던 10개 분기 모두 매출이 가이던스 중간값을 5~11% 상회. 평균 약 8%</li>
+<li>연간 ARR 가이던스도 같음: FY25는 첫 가이던스 $983~997M → 실제 $1,093M(+10%), FY26은 $1.35~1.36B → $1,462M(+8%)</li>
+<li>Q4 순증 ARR: FY25는 가이던스 역산 $55~59M → 실제 $90M, FY26은 $92~106M → $115M. 같은 습관이면 FY27 Q4의 역산치 $123M도 하한선에 가까움</li>
+<li>FY27 가이던스는 세 번 상향: FCF $265~275M → $332~342M, EPS $0.07~0.27 → $0.70~0.72</li>
+<li>같은 논리로 Q4 매출 가이던스 $457M에 평균 상회율을 얹으면 약 $490M(+30%) — '전분기 대비 감소'는 실제로 일어나지 않을 가능성이 높음(KT 추정)</li>
+<li>그럼에도 11번 중 6번이 ±13% 이상. 높은 배수의 주식에서는 가이던스의 행간(순증 ARR의 방향, 다음 해 코멘트)이 실적보다 크게 작용</li>
+</ul>
+
+<h3>경영진이 한 말과 결과</h3>
+<div class="tblwrap"><table class="txt">
+<thead><tr><th>시점</th><th>약속·전망</th><th>결과</th></tr></thead>
+<tbody>
+<tr><th>FY25 Q1</th><td class="w">FY25 FCF −$115M~−$95M</td><td class="w"><b>크게 초과.</b> +$22M으로 연간 흑자</td></tr>
+<tr><th>FY25 Q3</th><td class="w">FY26 기여 마진 손익분기 이상, FCF 소폭 흑자</td><td class="w"><b>크게 초과.</b> 기여 마진 12%, FCF $238M</td></tr>
+<tr><th>FY25 Q4</th><td class="w">FY26 구독 ARR $1.35~1.36B</td><td class="w"><b>초과.</b> $1,462M</td></tr>
+<tr><th>FY26 Q3</th><td class="w">FY27에는 전환 혜택 감소로 보고 매출 성장률 둔화</td><td class="w"><b>예고대로.</b> 매출 성장률 +46% → +32%. 조정 기준으로는 +40%</td></tr>
+<tr><th>FY26 Q4</th><td class="w">FY27 ARR $1.829~1.839B, FCF $265~275M</td><td class="w"><b>초과 진행.</b> 현 가이던스 $1.90B, $337M</td></tr>
+<tr><th>FY26 Q2~</th><td class="w">AI 에이전트 제품의 사업화</td><td class="w"><b>진행 중.</b> 유료 고객 15곳 이상이나 ARR 기여는 미미. 경영진도 '투자 영역'이라고 표현</td></tr>
+<tr><th>2026.6</th><td class="w">장기 영업이익률 20% 이상, FCF 마진 25% 이상</td><td class="w"><b>검증 대기.</b> 현재 Non-GAAP 영업이익률 7~11%, FCF 마진 19%</td></tr>
+<tr><th>FY27 Q3</th><td class="w">FY28 보고 매출 성장률은 ARR 성장률보다 낮음, 성장 투자 우선</td><td class="w"><b>검증 대기.</b> 2027년 3월 가이던스에서 구체화</td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2><span class="no">5</span>재무제표 (상장 이후 11개 분기)</h2>
+<p>FY25 Q1(2024년 4월 말)부터 FY27 Q3(2026년 10월 말)까지입니다. Rubrik의 회계연도는 1월에 끝나므로 FY27 Q3는 2026년 8~10월입니다. 표와 차트는 좌우로 밀어서 볼 수 있고(좁은 화면에서는 최신 분기가 먼저 보이도록 오른쪽 끝에 맞춰 둠), 차트의 점·막대에 손을 대면 값이 뜹니다.</p>
+
+<h3>5-1. 손익계산서</h3>
+<figure class="imgfig"><figcaption class="ft">분기 총매출 ($M)</figcaption><div class="chartwrap"><svg viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="분기 총매출 막대 차트" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><line x1="46" x2="708" y1="218.0" y2="218.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="222.0" text-anchor="end" font-size="11" fill="#6b7785">0</text><line x1="46" x2="708" y1="152.0" y2="152.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="156.0" text-anchor="end" font-size="11" fill="#6b7785">200</text><line x1="46" x2="708" y1="86.0" y2="86.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="90.0" text-anchor="end" font-size="11" fill="#6b7785">400</text><line x1="46" x2="708" y1="20.0" y2="20.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="24.0" text-anchor="end" font-size="11" fill="#6b7785">600</text><path d="M64.1,218.0 L64.1,160.2 Q64.1,156.2 68.1,156.2 L84.1,156.2 Q88.1,156.2 88.1,160.2 L88.1,218.0 Z" fill="#2E6DA4"/><text x="76.1" y="150.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22303f">187</text><text x="76.1" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q1</text><rect x="46.0" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q1 · 총매출 $187M (YoY 38.0%)"/><path d="M124.3,218.0 L124.3,154.4 Q124.3,150.4 128.3,150.4 L144.3,150.4 Q148.3,150.4 148.3,154.4 L148.3,218.0 Z" fill="#2E6DA4"/><text x="136.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q2</text><rect x="106.2" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q2 · 총매출 $205M (YoY 35.2%)"/><path d="M184.5,218.0 L184.5,144.1 Q184.5,140.1 188.5,140.1 L204.5,140.1 Q208.5,140.1 208.5,144.1 L208.5,218.0 Z" fill="#2E6DA4"/><text x="196.5" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q3</text><rect x="166.4" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q3 · 총매출 $236M (YoY 42.6%)"/><path d="M244.6,218.0 L244.6,136.8 Q244.6,132.8 248.6,132.8 L264.6,132.8 Q268.6,132.8 268.6,136.8 L268.6,218.0 Z" fill="#2E6DA4"/><text x="256.6" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q4</text><rect x="226.5" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q4 · 총매출 $258M (YoY 47.5%)"/><path d="M304.8,218.0 L304.8,130.1 Q304.8,126.1 308.8,126.1 L324.8,126.1 Q328.8,126.1 328.8,130.1 L328.8,218.0 Z" fill="#2E6DA4"/><text x="316.8" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q1</text><rect x="286.7" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q1 · 총매출 $278M (YoY 48.7%)"/><path d="M365.0,218.0 L365.0,119.7 Q365.0,115.7 369.0,115.7 L385.0,115.7 Q389.0,115.7 389.0,119.7 L389.0,218.0 Z" fill="#2E6DA4"/><text x="377.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q2</text><rect x="346.9" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q2 · 총매출 $310M (YoY 51.2%)"/><path d="M425.2,218.0 L425.2,106.4 Q425.2,102.4 429.2,102.4 L445.2,102.4 Q449.2,102.4 449.2,106.4 L449.2,218.0 Z" fill="#2E6DA4"/><text x="437.2" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q3</text><rect x="407.1" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q3 · 총매출 $350M (YoY 48.3%)"/><path d="M485.4,218.0 L485.4,97.4 Q485.4,93.4 489.4,93.4 L505.4,93.4 Q509.4,93.4 509.4,97.4 L509.4,218.0 Z" fill="#2E6DA4"/><text x="497.4" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q4</text><rect x="467.3" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q4 · 총매출 $378M (YoY 46.3%)"/><path d="M545.5,218.0 L545.5,94.3 Q545.5,90.3 549.5,90.3 L565.5,90.3 Q569.5,90.3 569.5,94.3 L569.5,218.0 Z" fill="#2E6DA4"/><text x="557.5" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q1</text><rect x="527.5" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q1 · 총매출 $387M (YoY 39.0%)"/><path d="M605.7,218.0 L605.7,81.0 Q605.7,77.0 609.7,77.0 L625.7,77.0 Q629.7,77.0 629.7,81.0 L629.7,218.0 Z" fill="#2E6DA4"/><text x="617.7" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q2</text><rect x="587.6" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q2 · 총매출 $427M (YoY 37.9%)"/><path d="M665.9,218.0 L665.9,69.7 Q665.9,65.7 669.9,65.7 L685.9,65.7 Q689.9,65.7 689.9,69.7 L689.9,218.0 Z" fill="#2E6DA4"/><text x="677.9" y="59.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22303f">462</text><text x="677.9" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q3</text><rect x="647.8" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q3 · 총매출 $462M (YoY 31.8%)"/></svg></div><figcaption class="fc">자료: 회사 공시, Fiscal.ai. FY25 Q1 $187M → FY27 Q3 $462M.</figcaption></figure>
+<div class="tblwrap sr"><table class="fin"><thead><tr><th>($M)</th><th>FY25 Q1<small>'24.4</small></th><th>FY25 Q2<small>'24.7</small></th><th>FY25 Q3<small>'24.10</small></th><th>FY25 Q4<small>'25.1</small></th><th>FY26 Q1<small>'25.4</small></th><th>FY26 Q2<small>'25.7</small></th><th>FY26 Q3<small>'25.10</small></th><th>FY26 Q4<small>'26.1</small></th><th>FY27 Q1<small>'26.4</small></th><th>FY27 Q2<small>'26.7</small></th><th>FY27 Q3<small>'26.10</small></th></tr></thead><tbody><tr class=""><th scope="row">구독 매출</th><td>172</td><td>191</td><td>222</td><td>244</td><td>266</td><td>297</td><td>336</td><td>365</td><td>374</td><td>407</td><td>439</td></tr><tr class=""><th scope="row">기타 매출(서비스·하드웨어·유지보수)</th><td>15</td><td>14</td><td>15</td><td>14</td><td>13</td><td>13</td><td>14</td><td>13</td><td>13</td><td>20</td><td>22</td></tr><tr class="tot"><th scope="row"><b>총매출</b></th><td><b>187</b></td><td><b>205</b></td><td><b>236</b></td><td><b>258</b></td><td><b>278</b></td><td><b>310</b></td><td><b>350</b></td><td><b>378</b></td><td><b>387</b></td><td><b>427</b></td><td><b>462</b></td></tr><tr class="pc"><th scope="row">　YoY</th><td>38.0%</td><td>35.2%</td><td>42.6%</td><td>47.5%</td><td>48.7%</td><td>51.2%</td><td>48.3%</td><td>46.3%</td><td>39.0%</td><td>37.9%</td><td>31.8%</td></tr><tr class=""><th scope="row">매출원가</th><td>96</td><td>55</td><td>56</td><td>58</td><td>60</td><td>64</td><td>68</td><td>70</td><td>75</td><td>92</td><td>97</td></tr><tr class="tot"><th scope="row"><b>매출총이익</b></th><td><b>91</b></td><td><b>150</b></td><td><b>180</b></td><td><b>200</b></td><td><b>218</b></td><td><b>246</b></td><td><b>282</b></td><td><b>308</b></td><td><b>312</b></td><td><b>335</b></td><td><b>364</b></td></tr><tr class="pc"><th scope="row">　매출총이익률</th><td>48.8%</td><td>73.1%</td><td>76.2%</td><td>77.4%</td><td>78.3%</td><td>79.5%</td><td>80.5%</td><td>81.5%</td><td>80.5%</td><td>78.4%</td><td>78.9%</td></tr><tr class=""><th scope="row">연구개발비(R&D)</th><td>285</td><td>86</td><td>80</td><td>80</td><td>82</td><td>92</td><td>98</td><td>102</td><td>114</td><td>127</td><td>127</td></tr><tr class=""><th scope="row">판매·마케팅비(S&M)</th><td>379</td><td>168</td><td>159</td><td>161</td><td>170</td><td>182</td><td>193</td><td>224</td><td>193</td><td>224</td><td>222</td></tr><tr class=""><th scope="row">일반관리비(G&A)</th><td>151</td><td>64</td><td>66</td><td>74</td><td>59</td><td>67</td><td>67</td><td>64</td><td>57</td><td>56</td><td>73</td></tr><tr class="tot"><th scope="row"><b>영업이익(GAAP)</b></th><td><b><span class="neg">(725)</span></b></td><td><b><span class="neg">(168)</span></b></td><td><b><span class="neg">(125)</span></b></td><td><b><span class="neg">(116)</span></b></td><td><b><span class="neg">(93)</span></b></td><td><b><span class="neg">(94)</span></b></td><td><b><span class="neg">(75)</span></b></td><td><b><span class="neg">(82)</span></b></td><td><b><span class="neg">(53)</span></b></td><td><b><span class="neg">(72)</span></b></td><td><b><span class="neg">(58)</span></b></td></tr><tr class="pc"><th scope="row">　영업이익률(GAAP)</th><td><span class="neg">(387.0%)</span></td><td><span class="neg">(82.1%)</span></td><td><span class="neg">(52.8%)</span></td><td><span class="neg">(45.0%)</span></td><td><span class="neg">(33.4%)</span></td><td><span class="neg">(30.5%)</span></td><td><span class="neg">(21.6%)</span></td><td><span class="neg">(21.8%)</span></td><td><span class="neg">(13.6%)</span></td><td><span class="neg">(16.8%)</span></td><td><span class="neg">(12.7%)</span></td></tr><tr class=""><th scope="row">영업외손익(순)</th><td><span class="neg">(8)</span></td><td><span class="neg">(4)</span></td><td><span class="neg">(4)</span></td><td>2</td><td><span class="neg">(8)</span></td><td>0</td><td>15</td><td>12</td><td>15</td><td>16</td><td>17</td></tr><tr class=""><th scope="row">세전이익</th><td><span class="neg">(733)</span></td><td><span class="neg">(173)</span></td><td><span class="neg">(129)</span></td><td><span class="neg">(114)</span></td><td><span class="neg">(101)</span></td><td><span class="neg">(94)</span></td><td><span class="neg">(61)</span></td><td><span class="neg">(71)</span></td><td><span class="neg">(37)</span></td><td><span class="neg">(56)</span></td><td><span class="neg">(42)</span></td></tr><tr class=""><th scope="row">법인세</th><td><span class="neg">(1)</span></td><td>4</td><td>2</td><td>1</td><td>1</td><td>2</td><td>3</td><td>16</td><td>5</td><td>5</td><td>7</td></tr><tr class="tot"><th scope="row"><b>순이익(GAAP)</b></th><td><b><span class="neg">(732)</span></b></td><td><b><span class="neg">(177)</span></b></td><td><b><span class="neg">(131)</span></b></td><td><b><span class="neg">(115)</span></b></td><td><b><span class="neg">(102)</span></b></td><td><b><span class="neg">(96)</span></b></td><td><b><span class="neg">(64)</span></b></td><td><b><span class="neg">(87)</span></b></td><td><b><span class="neg">(42)</span></b></td><td><b><span class="neg">(62)</span></b></td><td><b><span class="neg">(49)</span></b></td></tr><tr class=""><th scope="row">희석 EPS(GAAP, $)</th><td><span class="neg">(11.48)</span></td><td><span class="neg">(0.98)</span></td><td><span class="neg">(0.71)</span></td><td><span class="neg">(0.61)</span></td><td><span class="neg">(0.53)</span></td><td><span class="neg">(0.49)</span></td><td><span class="neg">(0.32)</span></td><td><span class="neg">(0.43)</span></td><td><span class="neg">(0.21)</span></td><td><span class="neg">(0.30)</span></td><td><span class="neg">(0.23)</span></td></tr><tr class=""><th scope="row">희석 가중평균 주식수(백만)</th><td>64</td><td>180</td><td>184</td><td>188</td><td>192</td><td>195</td><td>198</td><td>201</td><td>204</td><td>206</td><td>208</td></tr><tr class="self"><th scope="row"><b>Non-GAAP 영업이익</b></th><td><b><span class="neg">(94)</span></b></td><td><b><span class="neg">(62)</span></b></td><td><b><span class="neg">(31)</span></b></td><td><b><span class="neg">(29)</span></b></td><td><b><span class="neg">(18)</span></b></td><td><b><span class="neg">(4)</span></b></td><td><b>10</b></td><td><b>6</b></td><td><b>25</b></td><td><b>33</b></td><td><b>53</b></td></tr><tr class="self pc"><th scope="row">　Non-GAAP 영업이익률</th><td><span class="neg">(50%)</span></td><td><span class="neg">(30%)</span></td><td><span class="neg">(13%)</span></td><td><span class="neg">(11%)</span></td><td><span class="neg">(7%)</span></td><td><span class="neg">(1%)</span></td><td>3%</td><td>2%</td><td>6%</td><td>8%</td><td>11%</td></tr><tr class="self"><th scope="row">Non-GAAP 희석 EPS($)</th><td><span class="neg">(1.58)</span></td><td><span class="neg">(0.40)</span></td><td><span class="neg">(0.21)</span></td><td><span class="neg">(0.18)</span></td><td><span class="neg">(0.15)</span></td><td><span class="neg">(0.03)</span></td><td>0.10</td><td>0.04</td><td>0.16</td><td>0.20</td><td>0.27</td></tr><tr class=""><th scope="row">주식보상비용(SBC)</th><td>630</td><td>105</td><td>93</td><td>86</td><td>74</td><td>88</td><td>82</td><td>85</td><td>73</td><td>101</td><td>107</td></tr><tr class="pc"><th scope="row">　SBC/매출</th><td>337%</td><td>51%</td><td>39%</td><td>33%</td><td>26%</td><td>29%</td><td>24%</td><td>22%</td><td>19%</td><td>24%</td><td>23%</td></tr></tbody></table></div>
+<ul>
+<li><b>매출 $187M → $462M(2.5배).</b> 성장률은 +38% → +51%(FY26 Q2 정점) → +32%. FY26의 높은 성장률에는 클라우드 전환에 따른 일회성 인식이 섞여 있어, 사업의 실제 속도는 ARR 성장률(+46% → +32%)이 더 정확</li>
+<li><b>구독 비중 92% → 95%.</b> 기타 매출(서비스·하드웨어·유지보수)은 분기 $13~22M. 최근 두 분기는 아태 지역 하드웨어 가격·물량 증가로 늘었고, 회사는 FY28에 다시 줄인다는 방침</li>
+<li><b>매출총이익률(GAAP) 73% → 79%.</b> Non-GAAP으로는 77% → 81%. FY26 Q4의 84%가 정점이었고 전환 혜택 매출이 빠지면서 장기 목표 범위(77~82%)로 내려오는 중</li>
+<li><b>GAAP 영업이익률 −82% → −13%, Non-GAAP −30% → +11%</b>(FY25 Q2 → FY27 Q3. IPO 분기인 FY25 Q1은 일회성 주식보상 $630M으로 비교에서 제외). 영업·마케팅 비중 82% → 48%, R&D 42% → 28%, 일반관리 31% → 16%</li>
+<li><b>GAAP과 Non-GAAP의 차이 $111M.</b> 대부분 주식보상($107M, 매출의 23%). 최근 12개월 GAAP 순손실 $239M, 주당 −$1.17</li>
+<li><b>주식 수.</b> 가중평균 1.80억 → 2.08억 주(FY25 Q2 이후 +16%, 연 6~7%). 흑자 기준 희석 주식 수는 약 2.3억 주(회사 가이던스 기준)</li>
+</ul>
+
+<h3>5-2. 핵심 KPI</h3>
+<div class="tblwrap sr"><table class="fin"><thead><tr><th>KPI</th><th>FY25 Q1<small>'24.4</small></th><th>FY25 Q2<small>'24.7</small></th><th>FY25 Q3<small>'24.10</small></th><th>FY25 Q4<small>'25.1</small></th><th>FY26 Q1<small>'25.4</small></th><th>FY26 Q2<small>'25.7</small></th><th>FY26 Q3<small>'25.10</small></th><th>FY26 Q4<small>'26.1</small></th><th>FY27 Q1<small>'26.4</small></th><th>FY27 Q2<small>'26.7</small></th><th>FY27 Q3<small>'26.10</small></th></tr></thead><tbody><tr class=""><th scope="row">총매출 YoY</th><td>38%</td><td>35%</td><td>43%</td><td>47%</td><td>49%</td><td>51%</td><td>48%</td><td>46%</td><td>39%</td><td>38%</td><td>32%</td></tr><tr class="tot"><th scope="row"><b>구독 ARR</b></th><td><b>856</b></td><td><b>919</b></td><td><b>1,002</b></td><td><b>1,093</b></td><td><b>1,181</b></td><td><b>1,252</b></td><td><b>1,347</b></td><td><b>1,462</b></td><td><b>1,565</b></td><td><b>1,661</b></td><td><b>1,779</b></td></tr><tr class="pc"><th scope="row">　YoY</th><td>46%</td><td>40%</td><td>38%</td><td>39%</td><td>38%</td><td>36%</td><td>34%</td><td>34%</td><td>32%</td><td>33%</td><td>32%</td></tr><tr class="pc"><th scope="row">　전분기 대비 순증</th><td>+72</td><td>+63</td><td>+83</td><td>+90</td><td>+89</td><td>+71</td><td>+94</td><td>+115</td><td>+103</td><td>+96</td><td>+118</td></tr><tr class=""><th scope="row">클라우드 ARR</th><td>606</td><td>678</td><td>769</td><td>876</td><td>972</td><td>1,064</td><td>1,175</td><td>1,293</td><td>1,394</td><td>1,483</td><td>1,594</td></tr><tr class="pc"><th scope="row">　YoY</th><td>104%</td><td>80%</td><td>69%</td><td>67%</td><td>60%</td><td>57%</td><td>53%</td><td>48%</td><td>43%</td><td>39%</td><td>36%</td></tr><tr class="self"><th scope="row">구독 매출</th><td>172</td><td>191</td><td>222</td><td>244</td><td>266</td><td>297</td><td>336</td><td>365</td><td>374</td><td>407</td><td>439</td></tr><tr class="self pc"><th scope="row">　YoY</th><td>59%</td><td>50%</td><td>55%</td><td>54%</td><td>54%</td><td>55%</td><td>52%</td><td>50%</td><td>41%</td><td>37%</td><td>31%</td></tr><tr class=""><th scope="row">구독 ARR $100K 이상 고객 수</th><td>1,859</td><td>1,969</td><td>2,085</td><td>2,246</td><td>2,381</td><td>2,505</td><td>2,638</td><td>2,805</td><td>2,946</td><td>3,084</td><td>3,206</td></tr><tr class="pc"><th scope="row">　YoY</th><td>41%</td><td>35%</td><td>32%</td><td>29%</td><td>28%</td><td>27%</td><td>27%</td><td>25%</td><td>24%</td><td>23%</td><td>22%</td></tr><tr class=""><th scope="row">구독 순매출유지율(NRR, 약)</th><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>120%</td><td>119%</td><td>119%</td></tr><tr class=""><th scope="row">RPO(수주잔고)</th><td>1,378</td><td>1,513</td><td>1,561</td><td>1,811</td><td>1,858</td><td>2,023</td><td>2,130</td><td>2,400</td><td>2,440</td><td>2,620</td><td>2,700</td></tr><tr class="pc"><th scope="row">　YoY</th><td>–</td><td>–</td><td>–</td><td>–</td><td>35%</td><td>34%</td><td>36%</td><td>33%</td><td>31%</td><td>30%</td><td>27%</td></tr><tr class=""><th scope="row">미주 매출</th><td>135</td><td>147</td><td>169</td><td>185</td><td>203</td><td>225</td><td>256</td><td>268</td><td>279</td><td>299</td><td>319</td></tr><tr class="pc"><th scope="row">　YoY</th><td>47%</td><td>36%</td><td>46%</td><td>48%</td><td>51%</td><td>53%</td><td>51%</td><td>45%</td><td>38%</td><td>33%</td><td>25%</td></tr><tr class=""><th scope="row">EMEA 매출</th><td>45</td><td>51</td><td>57</td><td>61</td><td>65</td><td>73</td><td>81</td><td>94</td><td>92</td><td>106</td><td>112</td></tr><tr class=""><th scope="row">아태 매출</th><td>7</td><td>7</td><td>10</td><td>11</td><td>11</td><td>12</td><td>14</td><td>15</td><td>16</td><td>23</td><td>30</td></tr><tr class="tot"><th scope="row">FCF</th><td><span class="neg">(37)</span></td><td><span class="neg">(32)</span></td><td>16</td><td>75</td><td>33</td><td>58</td><td>77</td><td>70</td><td>74</td><td>66</td><td>96</td></tr><tr class="self pc"><th scope="row">　FCF 마진</th><td><span class="neg">(20%)</span></td><td><span class="neg">(16%)</span></td><td>7%</td><td>29%</td><td>12%</td><td>19%</td><td>22%</td><td>19%</td><td>19%</td><td>15%</td><td>21%</td></tr></tbody></table></div>
+<figure class="imgfig"><figcaption class="ft">분기별 순증 구독 ARR ($M)</figcaption><div class="chartwrap"><svg viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="분기별 순증 구독 ARR ($M)" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><line x1="46" x2="708" y1="218.0" y2="218.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="222.0" text-anchor="end" font-size="11" fill="#6b7785">0</text><line x1="46" x2="708" y1="152.0" y2="152.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="156.0" text-anchor="end" font-size="11" fill="#6b7785">50</text><line x1="46" x2="708" y1="86.0" y2="86.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="90.0" text-anchor="end" font-size="11" fill="#6b7785">100</text><line x1="46" x2="708" y1="20.0" y2="20.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="24.0" text-anchor="end" font-size="11" fill="#6b7785">150</text><path d="M64.1,218.0 L64.1,126.9 Q64.1,122.9 68.1,122.9 L84.1,122.9 Q88.1,122.9 88.1,126.9 L88.1,218.0 Z" fill="#2E6DA4"/><text x="76.1" y="116.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22303f">72</text><text x="76.1" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q1</text><rect x="46.0" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q1 · 순증 구독 ARR 72"/><path d="M124.3,218.0 L124.3,138.7 Q124.3,134.7 128.3,134.7 L144.3,134.7 Q148.3,134.7 148.3,138.7 L148.3,218.0 Z" fill="#2E6DA4"/><text x="136.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q2</text><rect x="106.2" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q2 · 순증 구독 ARR 63"/><path d="M184.5,218.0 L184.5,112.3 Q184.5,108.3 188.5,108.3 L204.5,108.3 Q208.5,108.3 208.5,112.3 L208.5,218.0 Z" fill="#2E6DA4"/><text x="196.5" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q3</text><rect x="166.4" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q3 · 순증 구독 ARR 83"/><path d="M244.6,218.0 L244.6,102.8 Q244.6,98.8 248.6,98.8 L264.6,98.8 Q268.6,98.8 268.6,102.8 L268.6,218.0 Z" fill="#2E6DA4"/><text x="256.6" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q4</text><rect x="226.5" y="20" width="60.2" height="198" fill="transparent" data-tip="FY25 Q4 · 순증 구독 ARR 90"/><path d="M304.8,218.0 L304.8,104.9 Q304.8,100.9 308.8,100.9 L324.8,100.9 Q328.8,100.9 328.8,104.9 L328.8,218.0 Z" fill="#2E6DA4"/><text x="316.8" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q1</text><rect x="286.7" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q1 · 순증 구독 ARR 89"/><path d="M365.0,218.0 L365.0,128.1 Q365.0,124.1 369.0,124.1 L385.0,124.1 Q389.0,124.1 389.0,128.1 L389.0,218.0 Z" fill="#2E6DA4"/><text x="377.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q2</text><rect x="346.9" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q2 · 순증 구독 ARR 71"/><path d="M425.2,218.0 L425.2,97.4 Q425.2,93.4 429.2,93.4 L445.2,93.4 Q449.2,93.4 449.2,97.4 L449.2,218.0 Z" fill="#2E6DA4"/><text x="437.2" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q3</text><rect x="407.1" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q3 · 순증 구독 ARR 94"/><path d="M485.4,218.0 L485.4,69.9 Q485.4,65.9 489.4,65.9 L505.4,65.9 Q509.4,65.9 509.4,69.9 L509.4,218.0 Z" fill="#2E6DA4"/><text x="497.4" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q4</text><rect x="467.3" y="20" width="60.2" height="198" fill="transparent" data-tip="FY26 Q4 · 순증 구독 ARR 115"/><path d="M545.5,218.0 L545.5,86.0 Q545.5,82.0 549.5,82.0 L565.5,82.0 Q569.5,82.0 569.5,86.0 L569.5,218.0 Z" fill="#2E6DA4"/><text x="557.5" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q1</text><rect x="527.5" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q1 · 순증 구독 ARR 103"/><path d="M605.7,218.0 L605.7,95.6 Q605.7,91.6 609.7,91.6 L625.7,91.6 Q629.7,91.6 629.7,95.6 L629.7,218.0 Z" fill="#2E6DA4"/><text x="617.7" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q2</text><rect x="587.6" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q2 · 순증 구독 ARR 96"/><path d="M665.9,218.0 L665.9,66.3 Q665.9,62.3 669.9,62.3 L685.9,62.3 Q689.9,62.3 689.9,66.3 L689.9,218.0 Z" fill="#2E6DA4"/><text x="677.9" y="56.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22303f">118</text><text x="677.9" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q3</text><rect x="647.8" y="20" width="60.2" height="198" fill="transparent" data-tip="FY27 Q3 · 순증 구독 ARR 118"/></svg></div><figcaption class="fc">Q4가 가장 크고 Q2가 가장 작은 계절성. 같은 분기끼리 비교하면 FY27은 +16%, +35%, +25%로 증가. 가이던스로 역산한 FY27 Q4는 약 $123M(+7%).</figcaption></figure>
+<figure class="imgfig"><figcaption class="ft">수익성: Non-GAAP 영업이익률 vs FCF 마진 (%)</figcaption><div class="legend"><span><i style="background:#2E6DA4"></i>Non-GAAP 영업이익률</span><span><i style="background:#E5601F"></i>FCF 마진</span></div><div class="chartwrap"><svg viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="수익성 선 차트" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><line x1="46" x2="662" y1="218.0" y2="218.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="222.0" text-anchor="end" font-size="11" fill="#6b7785">-60%</text><line x1="46" x2="662" y1="178.0" y2="178.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="182.0" text-anchor="end" font-size="11" fill="#6b7785">-40%</text><line x1="46" x2="662" y1="138.0" y2="138.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="142.0" text-anchor="end" font-size="11" fill="#6b7785">-20%</text><line x1="46" x2="662" y1="98.0" y2="98.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="102.0" text-anchor="end" font-size="11" fill="#6b7785">0%</text><line x1="46" x2="662" y1="58.0" y2="58.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="62.0" text-anchor="end" font-size="11" fill="#6b7785">20%</text><line x1="46" x2="662" y1="18.0" y2="18.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="22.0" text-anchor="end" font-size="11" fill="#6b7785">40%</text><text x="74.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q1</text><text x="130.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q2</text><text x="186.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q3</text><text x="242.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY25Q4</text><text x="298.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q1</text><text x="354.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q2</text><text x="410.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q3</text><text x="466.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY26Q4</text><text x="522.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q1</text><text x="578.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q2</text><text x="634.0" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">FY27Q3</text><polyline points="74.0,198.0 130.0,158.8 186.0,124.4 242.0,120.4 298.0,111.2 354.0,100.8 410.0,92.2 466.0,94.8 522.0,85.2 578.0,82.4 634.0,75.2" fill="none" stroke="#2E6DA4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="74.0" cy="198.0" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="130.0" cy="158.8" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="186.0" cy="124.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="242.0" cy="120.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="298.0" cy="111.2" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="354.0" cy="100.8" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="410.0" cy="92.2" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="466.0" cy="94.8" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="522.0" cy="85.2" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="578.0" cy="82.4" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><circle cx="634.0" cy="75.2" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><polyline points="74.0,137.6 130.0,129.2 186.0,84.8 242.0,39.8 298.0,74.0 354.0,60.8 410.0,54.0 466.0,60.8 522.0,60.0 578.0,67.2 634.0,56.2" fill="none" stroke="#E5601F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="74.0" cy="137.6" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="130.0" cy="129.2" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="186.0" cy="84.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="242.0" cy="39.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="298.0" cy="74.0" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="354.0" cy="60.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="410.0" cy="54.0" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="466.0" cy="60.8" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="522.0" cy="60.0" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="578.0" cy="67.2" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><circle cx="634.0" cy="56.2" r="4" fill="#E5601F" stroke="#fff" stroke-width="2"/><text x="644.0" y="60.2" font-size="12" font-weight="700" fill="#22303f">21%</text><text x="644.0" y="79.2" font-size="12" font-weight="700" fill="#22303f">11%</text><circle cx="74.0" cy="198.0" r="12" fill="transparent" data-tip="FY25 Q1 · Non-GAAP 영업이익률 -50.0%"/><circle cx="130.0" cy="158.8" r="12" fill="transparent" data-tip="FY25 Q2 · Non-GAAP 영업이익률 -30.4%"/><circle cx="186.0" cy="124.4" r="12" fill="transparent" data-tip="FY25 Q3 · Non-GAAP 영업이익률 -13.2%"/><circle cx="242.0" cy="120.4" r="12" fill="transparent" data-tip="FY25 Q4 · Non-GAAP 영업이익률 -11.2%"/><circle cx="298.0" cy="111.2" r="12" fill="transparent" data-tip="FY26 Q1 · Non-GAAP 영업이익률 -6.6%"/><circle cx="354.0" cy="100.8" r="12" fill="transparent" data-tip="FY26 Q2 · Non-GAAP 영업이익률 -1.4%"/><circle cx="410.0" cy="92.2" r="12" fill="transparent" data-tip="FY26 Q3 · Non-GAAP 영업이익률 2.9%"/><circle cx="466.0" cy="94.8" r="12" fill="transparent" data-tip="FY26 Q4 · Non-GAAP 영업이익률 1.6%"/><circle cx="522.0" cy="85.2" r="12" fill="transparent" data-tip="FY27 Q1 · Non-GAAP 영업이익률 6.4%"/><circle cx="578.0" cy="82.4" r="12" fill="transparent" data-tip="FY27 Q2 · Non-GAAP 영업이익률 7.8%"/><circle cx="634.0" cy="75.2" r="12" fill="transparent" data-tip="FY27 Q3 · Non-GAAP 영업이익률 11.4%"/><circle cx="74.0" cy="137.6" r="12" fill="transparent" data-tip="FY25 Q1 · FCF 마진 -19.8%"/><circle cx="130.0" cy="129.2" r="12" fill="transparent" data-tip="FY25 Q2 · FCF 마진 -15.6%"/><circle cx="186.0" cy="84.8" r="12" fill="transparent" data-tip="FY25 Q3 · FCF 마진 6.6%"/><circle cx="242.0" cy="39.8" r="12" fill="transparent" data-tip="FY25 Q4 · FCF 마진 29.1%"/><circle cx="298.0" cy="74.0" r="12" fill="transparent" data-tip="FY26 Q1 · FCF 마진 12.0%"/><circle cx="354.0" cy="60.8" r="12" fill="transparent" data-tip="FY26 Q2 · FCF 마진 18.6%"/><circle cx="410.0" cy="54.0" r="12" fill="transparent" data-tip="FY26 Q3 · FCF 마진 22.0%"/><circle cx="466.0" cy="60.8" r="12" fill="transparent" data-tip="FY26 Q4 · FCF 마진 18.6%"/><circle cx="522.0" cy="60.0" r="12" fill="transparent" data-tip="FY27 Q1 · FCF 마진 19.0%"/><circle cx="578.0" cy="67.2" r="12" fill="transparent" data-tip="FY27 Q2 · FCF 마진 15.4%"/><circle cx="634.0" cy="56.2" r="12" fill="transparent" data-tip="FY27 Q3 · FCF 마진 20.9%"/></svg></div><figcaption class="fc">Non-GAAP 영업이익률은 −50%에서 +11%로 2년 반 만에 61%p 개선. FCF 마진은 FY25 Q3에 플러스로 돌아선 뒤 12~29% 범위.</figcaption></figure>
+<ul>
+<li><b>구독 ARR $856M → $1,779M(2.1배).</b> 분기 순증은 $63~118M. 같은 분기끼리의 순증 증가율은 FY26 +23%, +13%, +13%, +28% → FY27 +16%, +35%, +25%</li>
+<li><b>클라우드 ARR 비중 71% → 90%.</b> 전환이 사실상 끝남. 회사는 클라우드·비클라우드 구분 공시를 중단할 계획 — 자체 호스팅(소버린·규제 산업) 수요가 다시 늘면서 구분의 의미가 줄었다는 설명이나, 투자자에게는 지표 하나가 사라지는 셈</li>
+<li><b>$100K 이상 고객 1,859 → 3,206곳.</b> ARR의 89%를 차지하므로 고객당 평균 약 $0.5M(KT 계산). $1M 이상 고객은 +50%로 더 빠르게 증가</li>
+<li><b>NRR 120% 이상 → 약 119%.</b> 신규 고객의 첫 계약이 커질수록 NRR은 구조적으로 내려간다는 것이 회사 설명. 구독 계약 중심 사업으로는 최상위 수준</li>
+<li><b>RPO $1.38B → $2.70B(+27%).</b> 12개월 내 인식 비중은 약 54%</li>
+<li><b>지역.</b> 미주 $319M(+25%), 미주 외 $143M(+50%). 아태는 $14M → $30M으로 두 배 — 하드웨어 매출이 포함된 숫자</li>
+<li><b>FCF 마진.</b> −20% → +21%. 분기별로 12~29%로 변동이 크고, 다년·조기 갱신이 많은 분기에 높음</li>
+</ul>
+
+<h3>5-3. 재무상태표</h3>
+<div class="tblwrap sr"><table class="fin"><thead><tr><th>($M)</th><th>FY25 Q1<small>'24.4</small></th><th>FY25 Q2<small>'24.7</small></th><th>FY25 Q3<small>'24.10</small></th><th>FY25 Q4<small>'25.1</small></th><th>FY26 Q1<small>'25.4</small></th><th>FY26 Q2<small>'25.7</small></th><th>FY26 Q3<small>'25.10</small></th><th>FY26 Q4<small>'26.1</small></th><th>FY27 Q1<small>'26.4</small></th><th>FY27 Q2<small>'26.7</small></th><th>FY27 Q3<small>'26.10</small></th></tr></thead><tbody><tr class=""><th scope="row">현금및현금성자산</th><td>503</td><td>142</td><td>104</td><td>186</td><td>284</td><td>323</td><td>307</td><td>380</td><td>429</td><td>416</td><td>435</td></tr><tr class=""><th scope="row">단기투자자산</th><td>104</td><td>459</td><td>528</td><td>519</td><td>478</td><td>1,200</td><td>1,296</td><td>1,296</td><td>1,320</td><td>1,331</td><td>1,341</td></tr><tr class="self"><th scope="row"><b>현금+단기투자 합계</b></th><td><b>606</b></td><td><b>601</b></td><td><b>632</b></td><td><b>705</b></td><td><b>762</b></td><td><b>1,523</b></td><td><b>1,603</b></td><td><b>1,676</b></td><td><b>1,749</b></td><td><b>1,748</b></td><td><b>1,776</b></td></tr><tr class=""><th scope="row">매출채권</th><td>97</td><td>138</td><td>148</td><td>178</td><td>166</td><td>217</td><td>220</td><td>257</td><td>199</td><td>269</td><td>283</td></tr><tr class=""><th scope="row">유동자산 합계</th><td>853</td><td>889</td><td>944</td><td>1,078</td><td>1,117</td><td>1,929</td><td>2,067</td><td>2,224</td><td>2,224</td><td>2,272</td><td>2,333</td></tr><tr class=""><th scope="row">영업권</th><td>100</td><td>100</td><td>100</td><td>100</td><td>102</td><td>195</td><td>200</td><td>200</td><td>200</td><td>223</td><td>223</td></tr><tr class="tot"><th scope="row"><b>자산총계</b></th><td><b>1,166</b></td><td><b>1,218</b></td><td><b>1,269</b></td><td><b>1,423</b></td><td><b>1,475</b></td><td><b>2,389</b></td><td><b>2,549</b></td><td><b>2,767</b></td><td><b>2,768</b></td><td><b>2,846</b></td><td><b>2,915</b></td></tr><tr class=""><th scope="row">이연수익(유동)</th><td>569</td><td>626</td><td>686</td><td>777</td><td>839</td><td>898</td><td>968</td><td>1,069</td><td>1,122</td><td>1,180</td><td>1,251</td></tr><tr class="self"><th scope="row">전환사채</th><td>297</td><td>307</td><td>317</td><td>322</td><td>323</td><td>1,129</td><td>1,130</td><td>1,131</td><td>1,132</td><td>1,133</td><td>1,134</td></tr><tr class=""><th scope="row">유동부채 합계</th><td>738</td><td>777</td><td>817</td><td>950</td><td>961</td><td>1,060</td><td>1,163</td><td>1,314</td><td>1,280</td><td>1,384</td><td>1,472</td></tr><tr class="tot"><th scope="row"><b>부채총계</b></th><td><b>1,681</b></td><td><b>1,717</b></td><td><b>1,790</b></td><td><b>1,977</b></td><td><b>2,031</b></td><td><b>2,953</b></td><td><b>3,073</b></td><td><b>3,286</b></td><td><b>3,250</b></td><td><b>3,346</b></td><td><b>3,422</b></td></tr><tr class=""><th scope="row">이익잉여금(결손금)</th><td><span class="neg">(2,415)</span></td><td><span class="neg">(2,592)</span></td><td><span class="neg">(2,722)</span></td><td><span class="neg">(2,837)</span></td><td><span class="neg">(2,939)</span></td><td><span class="neg">(3,035)</span></td><td><span class="neg">(3,099)</span></td><td><span class="neg">(3,186)</span></td><td><span class="neg">(3,228)</span></td><td><span class="neg">(3,290)</span></td><td><span class="neg">(3,338)</span></td></tr><tr class="tot"><th scope="row"><b>자본총계</b></th><td><b><span class="neg">(515)</span></b></td><td><b><span class="neg">(499)</span></b></td><td><b><span class="neg">(521)</span></b></td><td><b><span class="neg">(554)</span></b></td><td><b><span class="neg">(557)</span></b></td><td><b><span class="neg">(564)</span></b></td><td><b><span class="neg">(524)</span></b></td><td><b><span class="neg">(520)</span></b></td><td><b><span class="neg">(481)</span></b></td><td><b><span class="neg">(499)</span></b></td><td><b><span class="neg">(507)</span></b></td></tr><tr class="pc"><th scope="row">　순현금(현금·투자자산 − 차입금)</th><td>309</td><td>295</td><td>315</td><td>383</td><td>439</td><td>394</td><td>473</td><td>545</td><td>617</td><td>615</td><td>642</td></tr></tbody></table></div>
+<ul>
+<li><b>현금·단기투자 $0.6B → $1.78B, 순현금 $0.64B.</b> 2024년 IPO로 약 $0.7B, 2025년 6월 전환사채로 $1.13B를 조달하고 기존 차입 $0.33B를 상환</li>
+<li><b>자본은 −$0.5B.</b> 누적 결손이 $3.3B에 달하기 때문. 상장 전의 영업손실과 IPO 때 한꺼번에 인식한 주식보상이 원인이며, 현금이 부족하다는 뜻은 아님</li>
+<li><b>이연수익 $0.57B → $1.25B(전년 대비 +29%).</b> 선수금 성격으로 향후 매출의 재료. ARR 성장률과 비슷한 속도</li>
+<li><b>영업권 $0.10B → $0.22B.</b> Predibase(2025)·Strata(2026) 인수. 총자산의 8%로 인수 의존도는 낮음</li>
+<li><b>전환사채 $1.13B.</b> 2030년 만기. 주가가 전환가를 넘으면 희석 요인이며 회사는 캡드콜로 일부를 상쇄</li>
+</ul>
+
+<h3>5-4. 현금흐름표</h3>
+<div class="tblwrap sr"><table class="fin"><thead><tr><th>($M)</th><th>FY25 Q1<small>'24.4</small></th><th>FY25 Q2<small>'24.7</small></th><th>FY25 Q3<small>'24.10</small></th><th>FY25 Q4<small>'25.1</small></th><th>FY26 Q1<small>'25.4</small></th><th>FY26 Q2<small>'25.7</small></th><th>FY26 Q3<small>'25.10</small></th><th>FY26 Q4<small>'26.1</small></th><th>FY27 Q1<small>'26.4</small></th><th>FY27 Q2<small>'26.7</small></th><th>FY27 Q3<small>'26.10</small></th></tr></thead><tbody><tr class=""><th scope="row">순이익</th><td><span class="neg">(732)</span></td><td><span class="neg">(177)</span></td><td><span class="neg">(131)</span></td><td><span class="neg">(115)</span></td><td><span class="neg">(102)</span></td><td><span class="neg">(96)</span></td><td><span class="neg">(64)</span></td><td><span class="neg">(87)</span></td><td><span class="neg">(42)</span></td><td><span class="neg">(62)</span></td><td><span class="neg">(49)</span></td></tr><tr class=""><th scope="row">주식보상비용(비현금)</th><td>630</td><td>105</td><td>93</td><td>86</td><td>74</td><td>88</td><td>82</td><td>85</td><td>73</td><td>101</td><td>107</td></tr><tr class="tot"><th scope="row"><b>영업활동현금흐름</b></th><td><b><span class="neg">(31)</span></b></td><td><b><span class="neg">(27)</span></b></td><td><b>23</b></td><td><b>84</b></td><td><b>40</b></td><td><b>65</b></td><td><b>85</b></td><td><b>93</b></td><td><b>82</b></td><td><b>77</b></td><td><b>112</b></td></tr><tr class="pc"><th scope="row">　영업현금흐름/매출</th><td><span class="neg">(17%)</span></td><td><span class="neg">(13%)</span></td><td>10%</td><td>32%</td><td>14%</td><td>21%</td><td>24%</td><td>25%</td><td>21%</td><td>18%</td><td>24%</td></tr><tr class=""><th scope="row">자본적지출</th><td><span class="neg">(6)</span></td><td><span class="neg">(5)</span></td><td><span class="neg">(8)</span></td><td><span class="neg">(8)</span></td><td><span class="neg">(6)</span></td><td><span class="neg">(7)</span></td><td><span class="neg">(9)</span></td><td><span class="neg">(23)</span></td><td><span class="neg">(8)</span></td><td><span class="neg">(11)</span></td><td><span class="neg">(16)</span></td></tr><tr class="self"><th scope="row"><b>잉여현금흐름(FCF)</b></th><td><b><span class="neg">(37)</span></b></td><td><b><span class="neg">(32)</span></b></td><td><b>16</b></td><td><b>75</b></td><td><b>33</b></td><td><b>58</b></td><td><b>77</b></td><td><b>70</b></td><td><b>74</b></td><td><b>66</b></td><td><b>96</b></td></tr><tr class="self pc"><th scope="row">　FCF 마진</th><td><span class="neg">(20%)</span></td><td><span class="neg">(16%)</span></td><td>7%</td><td>29%</td><td>12%</td><td>19%</td><td>22%</td><td>19%</td><td>19%</td><td>15%</td><td>21%</td></tr><tr class=""><th scope="row">사업결합(인수) 지출</th><td>–</td><td>–</td><td>–</td><td>–</td><td><span class="neg">(2)</span></td><td><span class="neg">(8)</span></td><td><span class="neg">(11)</span></td><td><span class="neg">(0)</span></td><td>–</td><td><span class="neg">(24)</span></td><td>–</td></tr><tr class=""><th scope="row">투자활동현금흐름</th><td>41</td><td><span class="neg">(356)</span></td><td><span class="neg">(72)</span></td><td>4</td><td>34</td><td><span class="neg">(736)</span></td><td><span class="neg">(110)</span></td><td><span class="neg">(19)</span></td><td><span class="neg">(36)</span></td><td><span class="neg">(48)</span></td><td><span class="neg">(28)</span></td></tr><tr class=""><th scope="row">차입금 순증감</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>800</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr class=""><th scope="row">자사주 매입(RSU 원천세 순결제 포함)</th><td><span class="neg">(350)</span></td><td><span class="neg">(80)</span></td><td><span class="neg">(2)</span></td><td>–</td><td>–</td><td>–</td><td><span class="neg">(6)</span></td><td>–</td><td>–</td><td><span class="neg">(53)</span></td><td><span class="neg">(83)</span></td></tr><tr class=""><th scope="row">재무활동현금흐름</th><td>362</td><td>22</td><td>12</td><td>2</td><td>15</td><td>712</td><td>9</td><td>0</td><td>17</td><td><span class="neg">(52)</span></td><td><span class="neg">(65)</span></td></tr><tr class="tot"><th scope="row">현금 순증감</th><td>371</td><td><span class="neg">(360)</span></td><td><span class="neg">(37)</span></td><td>83</td><td>98</td><td>39</td><td><span class="neg">(16)</span></td><td>78</td><td>53</td><td><span class="neg">(24)</span></td><td>19</td></tr></tbody></table></div>
+<ul>
+<li><b>11개 분기 누적 영업현금흐름 $0.60B, FCF $0.50B.</b> 첫 두 분기는 마이너스였고 최근 12개월은 $306M(매출의 18.5%)</li>
+<li><b>FCF가 이익보다 훨씬 큰 이유.</b> ① 주식보상은 현금이 나가지 않음 ② 고객이 1년 치 이상을 선불로 내 이연수익이 증가. 따라서 FCF는 수금 조건(계약 기간·조기 갱신)에 따라 분기별로 출렁임</li>
+<li><b>주식보상 11개 분기 $1.52B</b>(IPO 분기 $630M 포함). 최근 12개월 $366M으로 FCF보다 큼</li>
+<li><b>표의 '자사주' 항목 $0.57B.</b> FY25 Q1~Q2의 $430M은 IPO 때 임직원 RSU의 세금 납부를 위해 주식을 차감 정산한 금액으로 보임. FY27 Q2~Q3의 $136M도 같은 성격일 가능성이 높으며, 주주환원 목적의 자사주 프로그램 발표는 확인하지 못함(KT 추정)</li>
+<li><b>설비투자 + 소프트웨어 개발비 자본화는 매출의 2~4%.</b> 클라우드 인프라는 하이퍼스케일러를 빌려 쓰므로 가벼움</li>
+</ul>
+
+<h3>5-5. 연간 요약과 FY27 가이던스</h3>
+<div class="tblwrap"><table class="fin ann"><thead><tr><th>($M)</th><th>FY23<small>'23.1</small></th><th>FY24<small>'24.1</small></th><th>FY25<small>'25.1</small></th><th>FY26<small>'26.1</small></th><th>FY27E<small>가이던스 중간값·KT 합산</small></th></tr></thead><tbody><tr class="tot"><th scope="row">총매출</th><td>600</td><td>628</td><td>887</td><td>1,316</td><td><b>1,733</b></td></tr><tr class="pc"><th scope="row">　YoY</th><td>19%</td><td>5%</td><td>41%</td><td>48%</td><td>32%</td></tr><tr class=""><th scope="row">영업이익(GAAP)</th><td><span class="neg">(262)</span></td><td><span class="neg">(307)</span></td><td><span class="neg">(1,134)</span></td><td><span class="neg">(345)</span></td><td>–</td></tr><tr class="self"><th scope="row">Non-GAAP 영업이익</th><td>–</td><td><span class="neg">(299)</span></td><td><span class="neg">(216)</span></td><td><span class="neg">(6)</span></td><td><b>120</b></td></tr><tr class="self pc"><th scope="row">　Non-GAAP 영업이익률</th><td>–</td><td><span class="neg">(48%)</span></td><td><span class="neg">(24%)</span></td><td><span class="neg">(0%)</span></td><td>약 7%</td></tr><tr class=""><th scope="row">순이익(GAAP)</th><td><span class="neg">(278)</span></td><td><span class="neg">(354)</span></td><td><span class="neg">(1,155)</span></td><td><span class="neg">(349)</span></td><td>–</td></tr><tr class=""><th scope="row">Non-GAAP 희석 EPS($)</th><td>–</td><td><span class="neg">(5.72)</span></td><td><span class="neg">(1.57)</span></td><td><span class="neg">(0.01)</span></td><td><b>0.71</b></td></tr><tr class="self"><th scope="row">FCF</th><td><span class="neg">(15)</span></td><td><span class="neg">(25)</span></td><td>22</td><td>238</td><td><b>337</b></td></tr><tr class="self pc"><th scope="row">　FCF 마진</th><td><span class="neg">(3%)</span></td><td><span class="neg">(4%)</span></td><td>2%</td><td>18%</td><td>19%</td></tr><tr class=""><th scope="row">주식보상비용(SBC)</th><td>7</td><td>6</td><td>914</td><td>329</td><td>–</td></tr><tr class="pc"><th scope="row">　SBC/매출</th><td>1%</td><td>1%</td><td>103%</td><td>25%</td><td>–</td></tr></tbody></table></div>
+<div class="box blue"><b>가이던스(2026.11.30 제시)</b>
+FY27 Q4: 매출 $456~458M(+21%, 전환 혜택 조정 시 약 +26%) · 기여 마진 약 17.5% · Non-GAAP EPS $0.07~0.09(가중평균 약 2.33억 주). FY27 연간: 구독 ARR $1.900~1.904B(약 +30%) · 매출 $1.732~1.734B(+32%) · EPS $0.70~0.72 · FCF $332~342M · 전환 혜택 매출 약 $22M. FY28 모델링 코멘트: 성장 투자를 우선하되 이익률은 소폭 개선, 하드웨어·전환 혜택 감소로 보고 매출 성장률이 ARR 성장률을 몇 %p 하회. 표의 연간 영업이익은 1~3분기 실적에 Q4 추정을 더한 값(약 $120M, KT 계산) — Q4는 연말 영업 수수료 등으로 비용이 계절적으로 큼. FY24 매출이 +5%에 그친 것은 어플라이언스 일시 판매에서 구독으로 바꾸던 전환기였기 때문.</div>
+</section>
+
+<section>
+<h2><span class="no">6</span>AI 시대의 기회</h2>
+<p>Rubrik의 AI 논리는 한 문장입니다 — "AI가 공격을 기계 속도로 만들면 막는 것만으로는 부족하고, 되살리는 능력이 필수가 된다." 여기에 AI 에이전트가 업무를 수행하다 내는 사고까지 '되돌릴 대상'에 넣은 것이 두 번째 축입니다.</p>
+
+<div class="grid2">
+<div class="card"><h4><span class="badge nv">이미 숫자에</span>① AI 속도의 공격 → 복원력 예산</h4><p>FY27 순증 ARR +16% → +35% → +25%, 연간 가이던스 세 번 상향. CEO가 Mythos를 상향의 이유로 직접 언급.</p></div>
+<div class="card"><h4><span class="badge nv">이미 숫자에</span>② 아이덴티티 복원력</h4><p>회사 역사상 가장 빠르게 크는 제품군. 신규 고객 유입 통로이자 CISO 예산으로 들어가는 첫 제품.</p></div>
+<div class="card"><h4><span class="badge">초기</span>③ Rubrik Agent Cloud</h4><p>에이전트 감시·통제·되돌리기. 유료 고객 15곳 이상, 개념검증의 도입 전환이 진행 중. ARR 기여는 미미.</p></div>
+<div class="card"><h4><span class="badge">아직 약속</span>④ 개발 자산·AI용 데이터</h4><p>GitHub·Azure DevOps 복구, Rubrik MCP, Annapurna. 에이전트가 코드와 데이터를 직접 다루는 환경을 겨냥한 신제품.</p></div>
+</div>
+
+<h3>① 왜 AI가 '복구' 수요를 키우는가</h3>
+<ul>
+<li><b>논리.</b> 프런티어 모델은 새 약점을 만드는 것이 아니라 원래 있던 약점을 찾아 엮음. 공격이 기계 속도가 되면 사람 속도의 탐지·대응은 맞지 않고, 방어자에게 남은 시간 자체가 새로운 경계선이 됨. 패치는 문을 닫을 뿐 이미 들어온 자를 알려 주지 않음</li>
+<li><b>회사가 든 근거.</b>
+ <ul>
+ <li>Mythos 이후 복원력·복구에 관한 고객 대화가 늘었고 가이던스 상향의 이유가 됨(FY27 Q1)</li>
+ <li>순증 ARR 증가율이 FY27 Q2에 +35%로 가속</li>
+ <li>이사회 차원의 복구 요구로 계약이 결정된 사례들(글로벌 IT 서비스 기업, 보험사, 주정부)</li>
+ <li>CISO·CIO 대화에서 내년 보안 투자도 견조하다는 전망(FY27 Q3)</li>
+ </ul></li>
+<li><b>위치의 장점.</b> 예방·탐지 도구가 '1차 방어선'이라면 Rubrik은 '최종 방어선'. 어느 보안 벤더가 이기든 침해는 일어나므로 복구 수요는 예방 시장의 승자와 무관</li>
+<li><b>자체 활용.</b> Project Glasswing 참여사로서 취약점 발견부터 코드 패치까지 이어지는 자체 체계를 구축했다고 설명. 제품도 스스로 정보를 모으고 복구 계획을 세운 뒤 사람의 승인을 받는 에이전트 형태로 제공</li>
+</ul>
+
+<h3>② 아이덴티티 — '침입'이 아니라 '로그인'</h3>
+<ul>
+<li>공격의 다수가 훔친 계정으로 로그인하는 방식. 아이덴티티 시스템(Active Directory, Entra ID, Okta)이 망가지면 직원이 로그인조차 못 하므로 복구의 긴급성이 가장 높음</li>
+<li>CEO: 신제품의 채택 속도는 고객이 느끼는 위험과 긴급성에 비례. 아이덴티티가 빨랐던 이유</li>
+<li>Identity Roll Forward(깨끗한 시점으로 되돌린 뒤 정상 변경만 다시 적용), Strata 인수(주 인증 시스템 장애 시 자동 전환)로 확장</li>
+<li>사업적 의미: 백업 예산(IT 인프라)이 아니라 보안 예산(CISO)에서 사는 첫 제품이고, 신규 고객의 40%가 여기로 들어옴. 이후 데이터 보호로 확장되는 사례가 FY27 Q3의 주정부 계약</li>
+</ul>
+
+<h3>③ Rubrik Agent Cloud — 에이전트가 낸 사고를 되돌린다</h3>
+<ul>
+<li><b>문제 정의.</b> AI 에이전트는 아이덴티티를 갖고 민감 데이터에 접근해 스스로 행동. 가드레일이 없으면 핵심 시스템을 수정·삭제하거나 통제를 벗어남</li>
+<li><b>제품.</b> 가시성(어떤 에이전트가 있는가) · 아이덴티티(무슨 권한인가) · 실행 보안(지금 무엇을 하는가) · 되돌리기(한 일을 취소) — 네 가지를 한 플랫폼으로. 경쟁사 대부분이 앞의 한두 가지만 한다는 것이 회사 주장</li>
+<li><b>차별점은 '되돌리기'.</b> 데이터·아이덴티티·애플리케이션의 변경 이력을 이미 갖고 있으므로 에이전트의 행동을 선별적으로 취소할 수 있음. 백업 회사만 가진 재료</li>
+<li><b>시장의 두 갈래.</b> 코딩·검색·Copilot 같은 기성 에이전트와 기업이 직접 만드는 맞춤 에이전트. 구매자는 CISO 조직이지만 실제 결정은 에이전트를 배포하는 운영팀과 함께 내림</li>
+<li><b>현재 위치.</b> 유료 고객 15곳 이상, 고객 수는 빠르게 증가. CFO는 올해가 제품을 본격 출시하고 사용 사례에서 배우는 해였다고 설명. FY28에도 제품과 영업 양쪽에 투자</li>
+</ul>
+
+<h3>④ 소버린과 비클라우드의 복귀</h3>
+<ul>
+<li>유럽·중동과 규제 산업·정부에서 데이터를 자체 통제 환경에 두려는 수요. Rubrik은 같은 소프트웨어를 자체 호스팅으로도 제공</li>
+<li>클라우드 전환으로 줄어들던 비클라우드 ARR이 안정화 후 성장으로 전환. 미주 외 매출 +50%의 한 요인</li>
+<li>AWS 유럽 소버린 클라우드 출시, 런던을 EMEA 본부로 지정하고 영국 투자 계획 발표(2026)</li>
+</ul>
+
+<div class="box blue"><b>Mythos 효과는 숫자로 얼마인가(KT 추정)</b>
+FY27 구독 ARR 가이던스 중간값은 연초 $1.834B에서 $1.902B로 $68M 상향. 연간 순증으로 보면 $372M → $440M. 다만 이 회사는 원래 연초 가이던스를 8~10%씩 넘겨 왔음(FY25 +10%, FY26 +8%). FY27은 현재 +3.7%, Q4에 예년처럼 상회하면 +5% 안팎. 즉 Mythos가 수요를 '한 단계 위로' 올렸다기보다, ARR 규모가 두 배가 되는 동안 순증 증가율을 연 +20% 수준에서 꺾이지 않게 지켜 준 것으로 보는 편이 정확. 수요의 구조적 상승 여부는 FY28 가이던스(2027년 3월)의 순증 ARR이 가를 것.</div>
+</section>
+
+<section>
+<h2><span class="no">7</span>AI 시대의 우려</h2>
+<p>사업의 방향에 대한 이견은 적습니다. 걱정은 '이미 좋은 것을 얼마에 사는가'와 '성장률이 30% 아래로 내려갈 때 무엇이 남는가'에 모여 있습니다. 강도는 발생 가능성과 충격을 함께 본 KT의 주관적 평가입니다.</p>
+<div class="tblwrap"><table class="txt">
+<thead><tr><th>리스크</th><th>내용</th><th class="c">강도</th><th>확인할 지표</th></tr></thead>
+<tbody>
+<tr><th>① 밸류에이션</th><td class="w">EV/Sales 15배, P/FCF 84배. 주식보상을 빼면 FCF가 마이너스. 기대가 높아 전 지표 상회·상향에도 −13%가 두 번 연속 발생</td><td class="c"><span class="star">★★★★☆</span></td><td>실적일 반응, FY28 가이던스</td></tr>
+<tr><th>② 성장 둔화</th><td class="w">ARR 성장률 +46% → +32%, FY27 가이던스 +30%. 가이던스 역산 Q4 순증은 +7%. NRR도 120% 이상 → 약 119%. 규모가 커질수록 순증 금액을 매년 20%씩 늘리기가 어려워짐</td><td class="c"><span class="star">★★★☆☆</span></td><td>분기 순증 ARR, NRR</td></tr>
+<tr><th>③ 주식보상과 희석</th><td class="w">SBC $366M(매출의 22%) > FCF $306M. 주식 수 연 6~7% 증가, 전환사채 $1.13B의 잠재 희석. GAAP 순손실 $239M</td><td class="c"><span class="star">★★★☆☆</span></td><td>SBC/매출, 희석 주식 수</td></tr>
+<tr><th>④ 매출의 질과 투명성</th><td class="w">전환 혜택, 자체 호스팅형의 선인식, 아태 하드웨어가 섞여 분기 매출이 출렁임. FY28에는 보고 매출 성장률이 ARR보다 낮아짐. 클라우드·비클라우드 ARR 구분 공시도 중단 예정</td><td class="c"><span class="star">★★★☆☆</span></td><td>조정 매출 성장률, 매출총이익률</td></tr>
+<tr><th>⑤ 에이전트 보안의 경쟁</th><td class="w">CrowdStrike·팔로알토·Okta·Microsoft와 다수 스타트업이 모두 에이전트 보안·거버넌스를 출시. Rubrik은 '되돌리기'가 차별점이나 구매자가 기존 보안 플랫폼의 기능으로 살 가능성. 아직 ARR 기여 미미</td><td class="c"><span class="star">★★★☆☆</span></td><td>RAC 고객 수·ARR 공개</td></tr>
+<tr><th>⑥ 이익률 개선의 정체</th><td class="w">FY28은 성장 투자 우선, 이익률은 '일부' 개선. 다제품 전문 영업 인력 확충. 장기 목표(영업이익률 20% 이상, FCF 마진 25% 이상)까지 현재 7~11%, 19%</td><td class="c"><span class="star">★★☆☆☆</span></td><td>기여 마진, FY28 FCF 가이던스</td></tr>
+<tr><th>⑦ 클라우드 내장 백업·AI의 복구 자동화</th><td class="w">하이퍼스케일러와 SaaS 업체의 자체 백업 기능, AI가 복구 작업 자체를 쉽게 만들 가능성. 회사는 멀티클라우드·깨끗한 시점 식별·대규모 복구가 차별점이라는 입장</td><td class="c"><span class="star">★★☆☆☆</span></td><td>경쟁 딜 승률, 클라우드 워크로드 ARR</td></tr>
+<tr><th>⑧ 백업 시장의 경쟁자</th><td class="w">Cohesity(Veritas 합병), Veeam, Commvault 모두 '사이버 복원력'으로 재포지셔닝. 레거시 교체가 끝나면 신세대 벤더끼리의 경쟁</td><td class="c"><span class="star">★★☆☆☆</span></td><td>$100K 이상 고객 증가율</td></tr>
+<tr><th>⑨ 영업 조직</th><td class="w">2026년 2월 영업 총괄 교체. 지금까지는 실적으로 우려를 잠재웠으나, 다제품 판매와 Flex로 영업 방식이 바뀌는 시기</td><td class="c"><span class="star">★★☆☆☆</span></td><td>영업 효율, 순증 ARR</td></tr>
+<tr><th>⑩ 하드웨어·지배구조</th><td class="w">메모리·서버 가격 상승은 자체 호스팅 고객의 총비용을 올림(회사는 영향 없다고 반복). 창업자 중심의 차등의결권 구조, 누적 결손 $3.3B</td><td class="c"><span class="star">★★☆☆☆</span></td><td>비클라우드 수요</td></tr>
+</tbody></table></div>
+
+<h3>12월 1일 — 올린 가이던스에 −13.6%가 나온 이유</h3>
+<ul>
+<li><b>겉으로는 호실적.</b> ARR +32%, 순증 +25%, EPS $0.27(컨센서스 $0.08), FCF $96M, 연간 가이던스 전 항목 상향</li>
+<li><b>시장이 본 것.</b>
+ <ul>
+ <li>Q4 매출 가이던스 $456~458M이 Q3 실적 $462M보다 낮음</li>
+ <li>연간 ARR 가이던스로 역산한 Q4 순증 약 $123M은 전년 대비 +7% — 직전 두 분기(+35%, +25%)에서 급감속</li>
+ <li>FY28에는 보고 매출 성장률이 ARR 성장률보다 낮고, 이익률 개선은 제한적이라는 예고</li>
+ <li>4월 저점 대비 2.7배 오른 주가. 8월에도 같은 패턴(호실적 뒤 −13.1%)</li>
+ </ul></li>
+<li><b>회사의 반론.</b> Q3로 당겨 온 계약은 없음. Q3에는 선인식되는 매출(자체 호스팅형·하드웨어)이 많았음. 전환 혜택 감소는 회계 효과이므로 수요는 ARR로 봐 달라는 것</li>
+<li><b>KT 판단.</b> 이 회사는 10개 분기 연속으로 매출 가이던스를 평균 8% 넘겼고 Q4 순증 ARR도 매년 가이던스 역산치를 크게 웃돌았음. 'Q4 매출 감소'와 '순증 +7%'가 그대로 실현될 가능성은 낮음. 그러나 FY28 ARR 성장률이 20%대 중후반으로 내려가는 것은 산술적으로 거의 확실하고, 그때 P/FCF 80배대가 유지되려면 순증 ARR이 계속 20%씩 늘어야 함 — 하락은 과민했지만 질문 자체는 타당</li>
+<li><b>그 뒤.</b> 12월 3일 미 정부의 암호 체계 취약점 경고로 보안주가 급등하며 +16.4%, 이틀간 $100.85 → $122.65로 낙폭을 모두 회복</li>
+</ul>
+
+<h3>주식보상을 빼면 무엇이 남는가</h3>
+<ul>
+<li><b>현재.</b> 최근 12개월 FCF $306M − 주식보상 $366M = −$60M. FCF 마진 18.5%, SBC/매출 22%</li>
+<li><b>방향.</b> SBC/매출은 51%(FY25 Q2) → 23%로 빠르게 내려옴. 다만 최근 세 분기는 19% → 24% → 23%로 하락이 멈춤 — 인수(Strata)와 AI 인력 확보의 영향으로 보임</li>
+<li><b>장기 목표와 대입.</b> FCF 마진 25%에 SBC가 매출의 15%까지 내려가면 주주 몫 기준 마진 10%. 그 상태를 FY30 매출(Base 가정 약 $3.1B)에 대입하면 약 $0.3B — 현 시가총액의 1% 남짓</li>
+<li><b>의미.</b> 지금의 가격은 '이익'이 아니라 '성장의 지속 기간'에 지불하는 것. ARR이 20% 이상으로 얼마나 오래 크느냐가 전부</li>
+</ul>
+
+<div class="grid2">
+<div class="box bull"><b>우려가 틀렸다는 신호</b><ul>
+<li>FY27 Q4 순증 ARR $135M 이상(+17% 이상)</li>
+<li>FY28 ARR 가이던스가 +25% 이상에서 출발</li>
+<li>SBC/매출이 20% 아래로 하락</li>
+<li>Agent Cloud·아이덴티티의 ARR 수치 공개</li>
+</ul></div>
+<div class="box bear"><b>우려가 맞았다는 신호</b><ul>
+<li>Q4 순증 ARR이 전년($115M) 수준에 그침</li>
+<li>FY28 ARR 가이던스 +20% 이하</li>
+<li>NRR 115% 아래로 하락</li>
+<li>기여 마진·FCF 마진의 정체 또는 하락</li>
+</ul></div>
+</div>
+</section>
+<section>
+<h2><span class="no">8</span>경쟁 구도 — 다른 보안주와 BM이 어떻게 다른가</h2>
+<p>보안 회사의 BM은 "무엇을 통제 지점으로 잡고, 무엇을 세어서 과금하느냐"로 갈립니다. Rubrik의 통제 지점은 공격 경로가 아니라 '모든 데이터와 아이덴티티의 변경 이력'이고, 보호하는 데이터량과 대상 수에 따라 과금합니다. 다른 보안주가 침해를 막는 데서 돈을 번다면, Rubrik은 침해가 일어난다는 전제에서 돈을 법니다.</p>
+
+<h3>8-1. 통제 지점과 과금 단위</h3>
+<div class="tblwrap"><table class="txt"><thead><tr><th>기업</th><th>통제 지점</th><th>과금 단위</th><th>주 구매자</th><th>플랫폼 전략</th><th>Rubrik와의 관계</th></tr></thead><tbody><tr class="self"><th>Rubrik</th><td>백업 데이터(복구 지점)</td><td>보호 데이터 용량·워크로드 기반 구독</td><td>CIO·CISO(사이버 복원력)</td><td class="w">백업 → 데이터 보안·아이덴티티 복구·AI 운영</td><td class="w">—</td></tr><tr class=""><th>Palo Alto Networks</th><td>네트워크(방화벽·SASE) + 보안관제 + 아이덴티티</td><td>장비+구독+지원, 사용자당(SASE), 데이터량(Cortex), 플랫폼화 묶음 계약</td><td>CISO·네트워크·SOC</td><td class="w">인수로 전 영역을 통합, 하나의 데이터 평면으로 묶음</td><td class="w">경쟁보다 제휴. 팔로알토는 예방·탐지, Rubrik은 침해 이후의 복구. 데이터 보안(DSPM)과 에이전트 보안에서는 일부 겹침</td></tr><tr class=""><th>CrowdStrike</th><td>엔드포인트 센서 → 보안 데이터 플랫폼(Zscaler 인수 시 네트워크 추가)</td><td>엔드포인트·워크로드당 모듈 구독, Falcon Flex(선약정 후 유연 사용)</td><td>CISO·보안관제</td><td class="w">단일 에이전트·단일 데이터에 모듈을 계속 추가. 2026.11 Zscaler 인수 합의($43.9B)</td><td class="w">제휴 관계(위협 신호 연동). 에이전트 보안·데이터 보호에서는 CrowdStrike가 영역을 넓히는 중</td></tr><tr class=""><th>Fortinet</th><td>네트워크 장비(자체 칩 방화벽)·SASE·보안운영</td><td>하드웨어 + 갱신형 보안 구독·지원</td><td>네트워크 조직·중견기업·통신사</td><td class="w">자체 칩·OS로 수직 통합, 가격 대비 성능</td><td class="w">경쟁 없음(네트워크 보안)</td></tr><tr class=""><th>Cloudflare</th><td>글로벌 엣지 네트워크(모든 트래픽의 앞단)</td><td>요금제 구독 + 사용량, 대형 고객은 풀(pool) 약정</td><td>개발자·네트워크·보안</td><td class="w">하나의 네트워크 위에 보안·성능·개발자 플랫폼</td><td class="w">경쟁 없음(엣지 네트워크)</td></tr><tr class=""><th>Zscaler</th><td>사용자와 앱 사이 트래픽(클라우드 프록시)</td><td>사용자당 구독, Z-Flex</td><td>CISO·네트워크</td><td class="w">제로트러스트 익스체인지 위에 데이터·AI 보안 추가. 2026.11 CrowdStrike에 피인수 합의</td><td class="w">제휴(데이터 분류 연동). 직접 경쟁 없음</td></tr><tr class=""><th>Check Point</th><td>방화벽(게이트웨이)과 통합 관리</td><td>장비 + 보안 구독 + 유지보수</td><td>네트워크 보안 조직</td><td class="w">Infinity 플랫폼, 고마진과 자사주 매입</td><td class="w">경쟁 없음(방화벽)</td></tr><tr class=""><th>Netskope</th><td>사용자와 클라우드 앱 사이 트래픽·데이터</td><td>사용자당 구독</td><td>CISO·네트워크</td><td class="w">데이터 보호 중심 SASE, 자체 사설망(NewEdge)</td><td class="w">데이터 보안(DSPM·DLP)에서 간접 경쟁</td></tr><tr class=""><th>SailPoint</th><td>아이덴티티 권한(누가 무엇을 가질 수 있나)</td><td>아이덴티티당 구독</td><td>CISO·컴플라이언스</td><td class="w">거버넌스 특화 → 기계·에이전트 아이덴티티</td><td class="w">아이덴티티에서 인접. SailPoint는 권한 관리, Rubrik은 아이덴티티 시스템의 복구. 에이전트 아이덴티티에서 겹칠 가능성</td></tr><tr class=""><th>SentinelOne</th><td>엔드포인트 에이전트 + 보안 데이터 레이크</td><td>엔드포인트당 구독, 데이터 수집량</td><td>CISO·보안관제·MSSP</td><td class="w">AI 자율 대응, 중견기업·MSSP 채널</td><td class="w">경쟁 없음(엔드포인트). 데이터 레이크·AI 보안에서 부분 인접</td></tr><tr class=""><th>Okta</th><td>아이덴티티(접근 허가의 원장)</td><td>사용자·MAU × 모듈 수</td><td>CIO·CISO·개발자</td><td class="w">어느 스택에도 속하지 않는 중립 아이덴티티 레이어</td><td class="w">제휴이자 보호 대상. Rubrik이 Okta·Entra ID 자체를 백업·복구. 에이전트 아이덴티티에서는 경쟁 가능성</td></tr><tr class=""><th>Microsoft</th><td>아이덴티티 + 생산성 스위트 + 클라우드</td><td>M365 E3/E5 번들</td><td>CIO</td><td class="w">자사 스택 번들, 보안은 스위트를 붙드는 접착제</td><td class="w">초기 투자자이자 최대 제휴처(Azure·M365 보호). 동시에 Azure 내장 백업이 대체재</td></tr></tbody></table></div>
+
+<h3>8-2. 숫자로 본 차이</h3>
+<div class="tblwrap"><table class="fin peer"><thead><tr><th>기업</th><th>시총($B)</th><th>매출 YoY<small>최근 분기</small></th><th>매출총이익률<small>GAAP</small></th><th>FCF 마진<small>LTM</small></th><th>SBC/매출<small>LTM</small></th><th>EV/Sales<small>TTM</small></th><th>P/FCF<small>TTM</small></th><th>EV/Sales ÷ 성장률</th></tr></thead><tbody><tr class=""><th scope="row">Palo Alto Networks*</th><td>383.1</td><td>39.2%</td><td>69%</td><td>34%</td><td>16%</td><td>30.7x</td><td>90x</td><td>0.78</td></tr><tr class=""><th scope="row">CrowdStrike</th><td>275.5</td><td>28.3%</td><td>75%</td><td>27%</td><td>23%</td><td>47.2x</td><td>174x</td><td>1.67</td></tr><tr class=""><th scope="row">Cloudflare</th><td>137.6</td><td>39.2%</td><td>72%</td><td>12%</td><td>21%</td><td>50.2x</td><td>427x</td><td>1.28</td></tr><tr class=""><th scope="row">Fortinet</th><td>131.0</td><td>20.5%</td><td>80%</td><td>44%</td><td>4%</td><td>16.1x</td><td>38x</td><td>0.79</td></tr><tr class=""><th scope="row">Zscaler</th><td>48.7</td><td>20.5%</td><td>77%</td><td>22%</td><td>25%</td><td>13.3x</td><td>62x</td><td>0.65</td></tr><tr class=""><th scope="row">Okta</th><td>40.0</td><td>12.4%</td><td>79%</td><td>31%</td><td>15%</td><td>11.9x</td><td>41x</td><td>0.96</td></tr><tr class="self"><th scope="row"><b>Rubrik</b></th><td>25.7</td><td>31.8%</td><td>80%</td><td>18%</td><td>22%</td><td>15.1x</td><td>84x</td><td>0.47</td></tr><tr class=""><th scope="row">Check Point</th><td>18.9</td><td>-1.1%</td><td>86%</td><td>42%</td><td>8%</td><td>6.8x</td><td>16x</td><td>–</td></tr><tr class=""><th scope="row">Netskope</th><td>15.4</td><td>26.7%</td><td>74%</td><td>-7%</td><td>34%</td><td>17.7x</td><td>–</td><td>0.66</td></tr><tr class=""><th scope="row">SailPoint</th><td>15.0</td><td>16.8%</td><td>66%</td><td>15%</td><td>20%</td><td>12.6x</td><td>85x</td><td>0.75</td></tr><tr class=""><th scope="row">SentinelOne</th><td>11.1</td><td>21.5%</td><td>72%</td><td>4%</td><td>28%</td><td>9.4x</td><td>258x</td><td>0.44</td></tr></tbody></table></div>
+<figure class="imgfig"><figcaption class="ft">EV/Sales (TTM, 배)</figcaption><div class="legend"><span><i style="background:#E5601F"></i>Rubrik</span><span><i style="background:#2E6DA4"></i>비교 기업</span></div><div class="chartwrap fit"><svg viewBox="0 0 430 320" width="430" height="320" role="img" aria-label="보안주 EV/Sales 가로 막대 차트" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><text x="132" y="24.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Cloudflare</text><path d="M140,13.0 L376.0,13.0 Q380.0,13.0 380.0,17.0 L380.0,23.0 Q380.0,27.0 376.0,27.0 L140,27.0 Z" fill="#2E6DA4"/><text x="386.0" y="24.0" font-size="12" font-weight="700" fill="#22303f">50.2x</text><rect x="0" y="6" width="430" height="28" fill="transparent" data-tip="Cloudflare · EV/Sales 50.2x"/><text x="132" y="52.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">CrowdStrike</text><path d="M140,41.0 L361.7,41.0 Q365.7,41.0 365.7,45.0 L365.7,51.0 Q365.7,55.0 361.7,55.0 L140,55.0 Z" fill="#2E6DA4"/><text x="371.7" y="52.0" font-size="12" font-weight="700" fill="#22303f">47.2x</text><rect x="0" y="34" width="430" height="28" fill="transparent" data-tip="CrowdStrike · EV/Sales 47.2x"/><text x="132" y="80.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Palo Alto Networks*</text><path d="M140,69.0 L282.8,69.0 Q286.8,69.0 286.8,73.0 L286.8,79.0 Q286.8,83.0 282.8,83.0 L140,83.0 Z" fill="#2E6DA4"/><text x="292.8" y="80.0" font-size="12" font-weight="700" fill="#22303f">30.7x</text><rect x="0" y="62" width="430" height="28" fill="transparent" data-tip="Palo Alto Networks* · EV/Sales 30.7x"/><text x="132" y="108.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Netskope</text><path d="M140,97.0 L220.6,97.0 Q224.6,97.0 224.6,101.0 L224.6,107.0 Q224.6,111.0 220.6,111.0 L140,111.0 Z" fill="#2E6DA4"/><text x="230.6" y="108.0" font-size="12" font-weight="700" fill="#22303f">17.7x</text><rect x="0" y="90" width="430" height="28" fill="transparent" data-tip="Netskope · EV/Sales 17.7x"/><text x="132" y="136.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Fortinet</text><path d="M140,125.0 L213.0,125.0 Q217.0,125.0 217.0,129.0 L217.0,135.0 Q217.0,139.0 213.0,139.0 L140,139.0 Z" fill="#2E6DA4"/><text x="223.0" y="136.0" font-size="12" font-weight="700" fill="#22303f">16.1x</text><rect x="0" y="118" width="430" height="28" fill="transparent" data-tip="Fortinet · EV/Sales 16.1x"/><text x="132" y="164.0" text-anchor="end" font-size="12" font-weight="700" fill="#22303f">Rubrik</text><path d="M140,153.0 L208.2,153.0 Q212.2,153.0 212.2,157.0 L212.2,163.0 Q212.2,167.0 208.2,167.0 L140,167.0 Z" fill="#E5601F"/><text x="218.2" y="164.0" font-size="12" font-weight="700" fill="#22303f">15.1x</text><rect x="0" y="146" width="430" height="28" fill="transparent" data-tip="Rubrik · EV/Sales 15.1x"/><text x="132" y="192.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Zscaler</text><path d="M140,181.0 L199.6,181.0 Q203.6,181.0 203.6,185.0 L203.6,191.0 Q203.6,195.0 199.6,195.0 L140,195.0 Z" fill="#2E6DA4"/><text x="209.6" y="192.0" font-size="12" font-weight="700" fill="#22303f">13.3x</text><rect x="0" y="174" width="430" height="28" fill="transparent" data-tip="Zscaler · EV/Sales 13.3x"/><text x="132" y="220.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">SailPoint</text><path d="M140,209.0 L196.2,209.0 Q200.2,209.0 200.2,213.0 L200.2,219.0 Q200.2,223.0 196.2,223.0 L140,223.0 Z" fill="#2E6DA4"/><text x="206.2" y="220.0" font-size="12" font-weight="700" fill="#22303f">12.6x</text><rect x="0" y="202" width="430" height="28" fill="transparent" data-tip="SailPoint · EV/Sales 12.6x"/><text x="132" y="248.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Okta</text><path d="M140,237.0 L192.9,237.0 Q196.9,237.0 196.9,241.0 L196.9,247.0 Q196.9,251.0 192.9,251.0 L140,251.0 Z" fill="#2E6DA4"/><text x="202.9" y="248.0" font-size="12" font-weight="700" fill="#22303f">11.9x</text><rect x="0" y="230" width="430" height="28" fill="transparent" data-tip="Okta · EV/Sales 11.9x"/><text x="132" y="276.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">SentinelOne</text><path d="M140,265.0 L180.9,265.0 Q184.9,265.0 184.9,269.0 L184.9,275.0 Q184.9,279.0 180.9,279.0 L140,279.0 Z" fill="#2E6DA4"/><text x="190.9" y="276.0" font-size="12" font-weight="700" fill="#22303f">9.4x</text><rect x="0" y="258" width="430" height="28" fill="transparent" data-tip="SentinelOne · EV/Sales 9.4x"/><text x="132" y="304.0" text-anchor="end" font-size="12" font-weight="400" fill="#22303f">Check Point</text><path d="M140,293.0 L168.5,293.0 Q172.5,293.0 172.5,297.0 L172.5,303.0 Q172.5,307.0 168.5,307.0 L140,307.0 Z" fill="#2E6DA4"/><text x="178.5" y="304.0" font-size="12" font-weight="700" fill="#22303f">6.8x</text><rect x="0" y="286" width="430" height="28" fill="transparent" data-tip="Check Point · EV/Sales 6.8x"/></svg></div><figcaption class="fc">2026-12-04 종가 기준, Fiscal.ai. *Palo Alto는 CyberArk 연결 효과 포함. 표의 P/FCF는 Fiscal.ai 표준(영업현금흐름 − 설비투자) 기준.</figcaption></figure>
+<ul>
+<li><b>성장률 상위권.</b> 최근 분기 매출 +31.8%는 팔로알토·Cloudflare(+39%) 다음이고 CrowdStrike(+28%)보다 높음. 팔로알토의 숫자에는 대형 인수(CyberArk) 효과가 포함돼 있어, 유기 성장률로는 섹터 최상위권</li>
+<li><b>성장률 대비 배수는 낮은 편.</b> EV/Sales 15.1배 ÷ 성장률 = 0.47로 표에서 SentinelOne(0.44) 다음으로 낮음. CrowdStrike 1.67, Cloudflare 1.28, 팔로알토·Fortinet 약 0.8</li>
+<li><b>이익의 성숙도는 초기.</b> FCF 마진 18%는 중간이지만 주식보상이 매출의 22%로 높은 축(Netskope 34%, SentinelOne 28%, Zscaler 25%, CrowdStrike 23% 다음). GAAP 영업이익률 −13%</li>
+<li><b>P/FCF 84배.</b> 팔로알토(90배)와 비슷하고 CrowdStrike(174배)·Cloudflare(427배)보다 낮음. 다만 Fortinet(38배)·Check Point(16배) 같은 이익 회사와는 다른 세계</li>
+<li><b>시가총액 $25.7B.</b> 표의 11곳 중 7위. 상장 2년 반 만에 Check Point($18.9B)를 넘어섬</li>
+</ul>
+
+<h3>8-3. Rubrik이 구조적으로 다른 다섯 가지</h3>
+<ul>
+<li><b>'막는' 회사가 아니라 '되살리는' 회사.</b> 예방·탐지 벤더와 경쟁하지 않고 연동. CrowdStrike·Microsoft Defender의 신호를 받아 복구 판단에 쓰고, Okta·Entra ID 자체를 보호 대상으로 삼음. 어느 플랫폼이 이기든 수요가 남는 위치</li>
+<li><b>과금 단위가 데이터.</b> 사용자 수나 장비 대수가 아니라 보호하는 데이터량·워크로드·아이덴티티 수. 기업 데이터는 AI 도입과 함께 늘어나므로 NRR 약 119%가 구조적으로 나옴</li>
+<li><b>두 개의 예산에서 산다.</b> 백업은 IT 인프라 예산, 사이버 복구·아이덴티티·에이전트는 CISO 예산. 수십 년 된 레거시 백업 예산을 교체하면서 보안 예산을 추가로 가져오는 구조</li>
+<li><b>옛 어플라이언스 회사의 구독 전환.</b> 하드웨어 일시 판매 → 구독 → 클라우드형으로 두 번 모델을 바꾼 회사. 그 흔적(전환 혜택, 선인식, 하드웨어 잔존 매출)이 재무제표를 복잡하게 만들고, 클라우드 세대 보안주보다 매출 인식이 불규칙</li>
+<li><b>이익은 아직 약속.</b> Non-GAAP 흑자 전환이 1년 전. 분기마다 가이던스를 크게 넘기며 신뢰를 쌓는 단계이고, 주가는 그만큼 가이던스의 행간에 민감</li>
+</ul>
+
+<h3>8-4. 영역별 경쟁 지도</h3>
+<div class="tblwrap"><table class="txt">
+<thead><tr><th>영역</th><th>Rubrik 제품</th><th>주요 경쟁자</th><th>Rubrik의 위치</th></tr></thead>
+<tbody>
+<tr><th>데이터 보호(백업·복구)</th><td>RSC 엔터프라이즈·클라우드·SaaS</td><td class="w">Cohesity(Veritas 합병), Veeam, Commvault, Dell, 클라우드 내장 백업</td><td class="w">신세대 선두권. 레거시 교체 딜에서 승률이 높다고 주장. 대기업·규제 산업에 강함</td></tr>
+<tr><th>사이버 복구</th><td>선제 복구 엔진 · 위협 분석</td><td class="w">Cohesity, Commvault, Veeam</td><td class="w">'보안 회사로서의 백업'을 가장 먼저 내세워 범주를 정의. IDC 사이버 복구 평가 리더(회사 발표)</td></tr>
+<tr class="self"><th>아이덴티티 복원력</th><td>AD·Entra ID·Okta 복구 · Strata</td><td class="w">Semperis, Quest, 아이덴티티 업체의 자체 기능</td><td class="w">데이터 복구와 한 흐름으로 묶는 것이 차별점. 가장 빠른 성장</td></tr>
+<tr><th>데이터 보안(DSPM)</th><td>Laminar 기반 DSPM</td><td class="w">Cyera, Varonis, Wiz(Google), 팔로알토, Netskope</td><td class="w">단독 경쟁보다 플랫폼의 부가 기능. 전문 업체 대비 존재감은 작음</td></tr>
+<tr class="self"><th>AI 에이전트 보안</th><td>Rubrik Agent Cloud</td><td class="w">CrowdStrike, 팔로알토, Okta, Microsoft, SailPoint, 다수 스타트업</td><td class="w">후발이자 가장 붐비는 시장. '되돌리기'가 유일한 차별점. 유료 고객 15곳 이상</td></tr>
+<tr><th>개발 자산 보호</th><td>GitHub·Azure DevOps 복구</td><td class="w">플랫폼 자체 기능, 전문 스타트업</td><td class="w">2026.11 진입. 에이전트 코딩 확산에 맞춘 신규 영역</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>본업의 경쟁은 유리한 국면.</b> Veritas가 Cohesity로 넘어가고 레거시 제품의 교체 주기가 도래. 회사는 경쟁사가 정체된 동안 자신들만 성장한다고 표현(FY27 Q1). 다만 Veeam·Cohesity도 같은 '사이버 복원력' 메시지로 수렴 중</li>
+<li><b>보안 플랫폼과의 경계.</b> 지금은 제휴지만 CrowdStrike(데이터 보호·에이전트 보안), 팔로알토(DSPM·AI 보안), Okta(에이전트 아이덴티티)가 모두 Rubrik의 신사업 쪽으로 넓히는 중. 본업은 겹치지 않고 신사업은 정면으로 겹치는 구도</li>
+<li><b>CrowdStrike–Zscaler 합병의 함의.</b> 보안 플랫폼의 대형화는 '한 벤더가 뚫리면 전부 뚫린다'는 집중 위험을 키움. 독립적인 복구 계층의 필요성은 오히려 커진다는 것이 Rubrik에 유리한 해석</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="no">9</span>밸류에이션</h2>
+<figure class="imgfig"><figcaption class="ft">주가: 월말 종가 ($)</figcaption><div class="chartwrap"><svg viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="월말 종가 선 차트" xmlns="http://www.w3.org/2000/svg" font-family="inherit"><line x1="46" x2="662" y1="218.0" y2="218.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="222.0" text-anchor="end" font-size="11" fill="#6b7785">$25</text><line x1="46" x2="662" y1="168.0" y2="168.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="172.0" text-anchor="end" font-size="11" fill="#6b7785">$50</text><line x1="46" x2="662" y1="118.0" y2="118.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="122.0" text-anchor="end" font-size="11" fill="#6b7785">$75</text><line x1="46" x2="662" y1="68.0" y2="68.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="72.0" text-anchor="end" font-size="11" fill="#6b7785">$100</text><line x1="46" x2="662" y1="18.0" y2="18.0" stroke="#e6eaef" stroke-width="1"/><text x="40" y="22.0" text-anchor="end" font-size="11" fill="#6b7785">$125</text><text x="55.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2024.04</text><text x="167.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2024.10</text><text x="279.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2025.04</text><text x="391.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2025.10</text><text x="503.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2026.04</text><text x="615.3" y="238" text-anchor="middle" font-size="10.5" fill="#6b7785">2026.10</text><polyline points="55.3,204.0 74.0,207.0 92.7,206.7 111.3,193.6 130.0,198.4 148.7,203.7 167.3,185.5 186.0,166.4 204.7,137.3 223.3,121.5 242.0,137.8 260.7,146.0 279.3,126.9 298.0,77.3 316.7,88.8 335.3,78.1 354.0,89.2 372.7,103.5 391.3,117.5 410.0,129.4 428.7,115.0 447.3,141.6 466.0,164.1 484.7,170.1 503.3,161.6 522.0,110.7 540.7,107.4 559.3,123.3 578.0,81.9 596.7,39.1 615.3,19.7 634.0,34.5 652.7,22.7" fill="none" stroke="#2E6DA4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="652.7" cy="22.7" r="4" fill="#2E6DA4" stroke="#fff" stroke-width="2"/><text x="662.7" y="26.7" font-size="12" font-weight="700" fill="#22303f">$123</text><circle cx="55.3" cy="204.0" r="9" fill="transparent" data-tip="2024.04 말 · $32.02"/><circle cx="74.0" cy="207.0" r="9" fill="transparent" data-tip="2024.05 말 · $30.48"/><circle cx="92.7" cy="206.7" r="9" fill="transparent" data-tip="2024.06 말 · $30.66"/><circle cx="111.3" cy="193.6" r="9" fill="transparent" data-tip="2024.07 말 · $37.20"/><circle cx="130.0" cy="198.4" r="9" fill="transparent" data-tip="2024.08 말 · $34.82"/><circle cx="148.7" cy="203.7" r="9" fill="transparent" data-tip="2024.09 말 · $32.15"/><circle cx="167.3" cy="185.5" r="9" fill="transparent" data-tip="2024.10 말 · $41.26"/><circle cx="186.0" cy="166.4" r="9" fill="transparent" data-tip="2024.11 말 · $50.82"/><circle cx="204.7" cy="137.3" r="9" fill="transparent" data-tip="2024.12 말 · $65.36"/><circle cx="223.3" cy="121.5" r="9" fill="transparent" data-tip="2025.01 말 · $73.27"/><circle cx="242.0" cy="137.8" r="9" fill="transparent" data-tip="2025.02 말 · $65.12"/><circle cx="260.7" cy="146.0" r="9" fill="transparent" data-tip="2025.03 말 · $60.98"/><circle cx="279.3" cy="126.9" r="9" fill="transparent" data-tip="2025.04 말 · $70.53"/><circle cx="298.0" cy="77.3" r="9" fill="transparent" data-tip="2025.05 말 · $95.35"/><circle cx="316.7" cy="88.8" r="9" fill="transparent" data-tip="2025.06 말 · $89.59"/><circle cx="335.3" cy="78.1" r="9" fill="transparent" data-tip="2025.07 말 · $94.95"/><circle cx="354.0" cy="89.2" r="9" fill="transparent" data-tip="2025.08 말 · $89.40"/><circle cx="372.7" cy="103.5" r="9" fill="transparent" data-tip="2025.09 말 · $82.25"/><circle cx="391.3" cy="117.5" r="9" fill="transparent" data-tip="2025.10 말 · $75.27"/><circle cx="410.0" cy="129.4" r="9" fill="transparent" data-tip="2025.11 말 · $69.32"/><circle cx="428.7" cy="115.0" r="9" fill="transparent" data-tip="2025.12 말 · $76.48"/><circle cx="447.3" cy="141.6" r="9" fill="transparent" data-tip="2026.01 말 · $63.19"/><circle cx="466.0" cy="164.1" r="9" fill="transparent" data-tip="2026.02 말 · $51.96"/><circle cx="484.7" cy="170.1" r="9" fill="transparent" data-tip="2026.03 말 · $48.97"/><circle cx="503.3" cy="161.6" r="9" fill="transparent" data-tip="2026.04 말 · $53.18"/><circle cx="522.0" cy="110.7" r="9" fill="transparent" data-tip="2026.05 말 · $78.63"/><circle cx="540.7" cy="107.4" r="9" fill="transparent" data-tip="2026.06 말 · $80.28"/><circle cx="559.3" cy="123.3" r="9" fill="transparent" data-tip="2026.07 말 · $72.36"/><circle cx="578.0" cy="81.9" r="9" fill="transparent" data-tip="2026.08 말 · $93.04"/><circle cx="596.7" cy="39.1" r="9" fill="transparent" data-tip="2026.09 말 · $114.47"/><circle cx="615.3" cy="19.7" r="9" fill="transparent" data-tip="2026.10 말 · $124.15"/><circle cx="634.0" cy="34.5" r="9" fill="transparent" data-tip="2026.11 말 · $116.73"/><circle cx="652.7" cy="22.7" r="9" fill="transparent" data-tip="2026.12 말 · $122.65"/></svg></div><figcaption class="fc">52주 저점 2026-04-10 $43.81 → 고점 2026-10-28 $136.00. 마지막 점은 2026-12-04 종가 $122.65. 분할 조정 주가, 자료: Fiscal.ai.</figcaption></figure>
+<div class="tblwrap"><table class="txt"><thead><tr><th>지표</th><th class="cw">값</th><th>산식·비고</th></tr></thead><tbody><tr><th>시가총액 / EV</th><td class="cw">$25.7B / $25.0B</td><td class="w">주가 $122.65 × 209백만 주. 현금·단기투자 $1.78B, 전환사채 $1.13B</td></tr><tr><th>EV/Sales</th><td class="cw">15.1x (TTM) · 14.4x (FY27E) · 12.1x (FY28E)</td><td class="w">TTM 매출 $1.65B, FY27E 가이던스 $1.73B, FY28E 컨센서스 $2.07B</td></tr><tr><th>P/FCF</th><td class="cw">84x (TTM) · EV/FCF 74x (FY27E)</td><td class="w">TTM FCF $306M, FY27E 가이던스 $337M, FCF 수익률 1.2%</td></tr><tr><th>Non-GAAP P/E</th><td class="cw">173x (FY27E) · 136x (FY28E)</td><td class="w">FY27E 가이던스 EPS $0.71, FY28E 컨센서스 EPS $0.90</td></tr><tr><th>GAAP P/E</th><td class="cw">적자</td><td class="w">TTM 희석 EPS $-1.17</td></tr><tr><th>SBC 차감 FCF 배수</th><td class="cw">음수(SBC > FCF)</td><td class="w">(FCF $306M − SBC $366M) 기준, KT 계산</td></tr><tr><th>Rule of 40</th><td class="cw">50</td><td class="w">최근 분기 매출 성장 32% + 최근 12개월 FCF 마진 18.5%. 회사가 쓰는 수익성 지표는 구독 ARR 기여 마진(16.4%)</td></tr></tbody></table></div>
+
+<h3>컨센서스</h3>
+<ul><li>FY28(2028년 1월 결산) 매출 $2.07B, Non-GAAP EPS $0.90. FY29 매출 $2.51B(+21%), EPS $1.34. 매출 추정치는 Q3 실적 발표 전(11월 중순) 집계라 새 FY27 가이던스($1.733B) 대비로는 +19% — 상향 조정될 가능성이 높은 숫자</li><li>목표주가: 평균 $126, 중간값 $122, 최고 $155, 최저 $95(30명, 12.02 기준). 현 주가 $123는 평균 대비 -3%</li><li>투자의견: 31명 중 적극매수 29, 매수 0, 보유 2, 매도 0(12.01 기준)</li></ul><p class="note">컨센서스·목표주가·투자의견: Data provided by Zacks Investment Research, Inc., <a href="https://www.zacksdata.com" target="_blank" rel="noopener">www.zacksdata.com</a></p>
+
+<h3>주가 흐름의 분해</h3>
+<ul>
+<li>공모가 $32(2024.4) → $99.74(2025.6.2) → $43.81(2026.4.10, 고점 대비 −56%) → $136(2026.10.28, 사상 최고) → $100.85(12.1, Q3 실적 다음 날) → $122.65. 연초 대비 +60%</li>
+<li>4월 저점 이후 +180% 오르는 동안 최근 12개월 매출은 $1.32B → $1.65B(+26%). 저점 당시 EV/Sales 약 6배(KT 추정) → 현재 15배. 상승분의 대부분이 멀티플 확장</li>
+<li>동력: ① Mythos 이후 '막을 수 없다면 복구'라는 서사가 섹터 재평가의 한 축이 됨 ② 순증 ARR 가속과 가이던스 세 번 상향 ③ 9월 14일 Anthropic CEO의 에이전트 위험 관련 글 뒤 보안주 급등(+15.6%) ④ 12월 3일 미 정부의 암호 체계 경고 랠리(+16.4%)</li>
+<li>변동성: 2026년에만 하루 ±10% 이상 움직인 날이 10번. 실적일뿐 아니라 섹터 뉴스에도 가장 크게 반응하는 종목</li>
+<li>표의 시가총액은 기본 주식 수(2.09억 주) 기준. 회사가 EPS 가이던스에 쓰는 희석 주식 수(약 2.3억 주)로는 약 $28B</li>
+</ul>
+
+<h3>3년 시나리오(KT 추정)</h3>
+<p>FY27 가이던스 매출 $1,733M에서 출발해 FY30(2030년 1월 결산) FCF에 배수를 적용한 단순 계산입니다. 순현금 $2.0B(현재 $0.6B + 3년 FCF 약 $1.8B − 주식 정산·인수), 희석 주식 수 2.55억 주(현재 약 2.3억 주에서 연 3~4% 증가)를 공통으로 가정했습니다.</p>
+<div class="tblwrap"><table class="fin sc"><thead><tr><th>시나리오(FY30, 3년 뒤)</th><th>매출 CAGR</th><th>FY30 매출($M)</th><th>FCF 마진</th><th>FY30 FCF($M)</th><th>적용 배수</th><th>주당 가치($)</th><th>현 주가 대비</th><th>연환산</th></tr></thead><tbody><tr class="bear"><th scope="row"><b>Bear</b><small> 성장 급감속·배수 하락</small></th><td>15%</td><td>2,636</td><td>22%</td><td>580</td><td>25x</td><td><b>65</b></td><td><span class="neg">-47%</span></td><td><span class="neg">-19.2%</span></td></tr><tr class="self"><th scope="row"><b>Base</b><small> ARR 20%대 성장·장기 마진 목표 도달</small></th><td>22%</td><td>3,147</td><td>25%</td><td>787</td><td>35x</td><td><b>116</b></td><td><span class="neg">-6%</span></td><td><span class="neg">-1.9%</span></td></tr><tr class="bull"><th scope="row"><b>Bull</b><small> AI發 복원력 예산 확대</small></th><td>27%</td><td>3,550</td><td>28%</td><td>994</td><td>45x</td><td><b>183</b></td><td>+49%</td><td>+14.3%</td></tr></tbody></table></div>
+<ul>
+<li>Base(매출 연 22% 성장, FCF 마진이 장기 목표인 25%에 도달, 35배)에서 3년 뒤 주당 가치는 현 주가 대비 -6%. 좋은 실행을 가정해도 현 주가가 3년 치 성장을 이미 반영하고 있다는 뜻</li>
+<li>연 27% 성장과 FCF 마진 28%, 45배를 가정한 Bull에서 연환산 +14.3%. AI發 복원력 수요가 구조적으로 커지고 아이덴티티·Agent Cloud가 두 번째 성장축이 되는 경로</li>
+<li>Bear(-47%)는 성장률이 연 15%로 내려가고 FCF 마진 22%, 배수 25배 — 레거시 교체가 일단락되고 신사업이 자리 잡지 못하는 경우</li>
+<li>주식보상을 비용으로 보면 모든 시나리오의 가치는 더 낮아짐. 가정에 따라 크게 달라지는 계산이며 방향성 확인용</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="no">10</span>투자의견과 Bull · Bear</h2>
+<div class="box blue"><b>KT 관점(분석 의견이며 투자 권유가 아님)</b>
+<ul>
+<li><b>사업: 긍정적.</b> AI 시대에 수요의 방향이 가장 분명한 보안 영역 가운데 하나. 예방 시장의 승자와 무관한 위치, 레거시 교체라는 확실한 재원, 11개 분기 연속 가이던스 상회라는 실행력</li>
+<li><b>가격: 부담.</b> 성장률 대비 배수는 섹터에서 낮은 편이지만 P/FCF 84배이고 주식보상을 빼면 아직 적자. Base 가정의 3년 기대수익률은 0 근처</li>
+<li><b>정리.</b> 좋은 회사이고, 주가는 그 사실을 대체로 반영하고 있음. 이 종목의 특징은 호실적에도 −13~18%가 반복된다는 점 — 사업의 방향보다 진입 가격이 결과를 좌우해 왔음(2026년 4월 $44, 12월 1일 $101). 판단 기준은 2027년 3월의 Q4 순증 ARR과 FY28 가이던스</li>
+</ul></div>
+<div class="grid2">
+<div class="box bull"><h4>Bull</h4><ul>
+<li>구독 ARR +32%, 순증 ARR 연 +20%씩 증가</li>
+<li>11개 분기 연속 상회, 매출 가이던스 평균 8% 초과</li>
+<li>Mythos 이후 '복구'가 보안 예산의 필수 항목으로</li>
+<li>아이덴티티 복원력: 가장 빠른 제품, 신규 고객 통로</li>
+<li>Non-GAAP 영업이익률 −50% → +11%, FCF 가이던스 $337M</li>
+<li>예방 벤더와 경쟁하지 않는 위치, 레거시 교체 수요</li>
+<li>성장률 대비 EV/Sales는 섹터 하위</li>
+</ul></div>
+<div class="box bear"><h4>Bear</h4><ul>
+<li>P/FCF 84배, SBC($366M) > FCF($306M), GAAP 순손실 $239M</li>
+<li>ARR 성장률 +46% → +32% → 가이던스 +30%, FY28은 20%대</li>
+<li>호실적에도 두 번 연속 −13% — 기대가 실적보다 앞섬</li>
+<li>FY28: 보고 매출 성장률 하회, 이익률 개선 제한</li>
+<li>에이전트 보안은 대형 플랫폼이 모두 뛰어든 시장</li>
+<li>매출 인식의 복잡성, 공시 지표 축소</li>
+<li>주식 수 연 6~7% 증가, 전환사채 잠재 희석</li>
+</ul></div>
+</div>
+<h3>앞으로 확인할 것</h3>
+<ul>
+<li><b>FY27 Q4 실적과 FY28 가이던스(2027년 3월 중순 예상).</b> Q4 순증 ARR(가이던스 역산 약 $123M, 전년 $115M), FY28 ARR 성장률의 출발점</li>
+<li><b>NRR.</b> 약 119%에서 유지되는지. 다제품 판매와 Flex가 확장을 받쳐 주는지</li>
+<li><b>이익률.</b> FY28 기여 마진·FCF 가이던스, SBC/매출의 하락 재개 여부</li>
+<li><b>신제품의 숫자.</b> 아이덴티티 복원력 ARR의 갱신 공개, Agent Cloud 고객 수와 ARR 기여</li>
+<li><b>매출의 구성.</b> 전환 혜택·하드웨어가 빠진 뒤의 매출총이익률과 조정 매출 성장률</li>
+<li><b>경쟁.</b> CrowdStrike·팔로알토·Okta의 에이전트 보안 제품과의 수주 경합, Cohesity·Veeam의 대응</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="no">11</span>결론</h2>
+<div class="verdict"><h4>핵심질문에 대한 답</h4>
+<ul>
+<li><span class="badge">Q1</span><b>방향은 맞고, 숫자로는 '가속'보다 '감속 방지'로 보인다.</b> CEO가 Mythos를 가이던스 상향의 이유로 직접 들었고 순증 ARR 증가율이 +35%까지 올라간 분기가 있었음. 다만 연간으로는 순증 ARR이 FY26 +20% → FY27 가이던스 +19%로 비슷한 속도. AI가 복원력 수요를 한 단계 끌어올렸는지는 FY28 가이던스에서 확인될 것이고, 지금까지의 증거는 '규모가 두 배가 돼도 속도가 꺾이지 않게 해 줬다'는 수준.</li>
+<li><span class="badge">Q2</span><b>대부분 보수적 가이던스의 착시이지만, 질문은 타당하다.</b> 10개 분기 연속으로 매출 가이던스를 평균 8% 넘긴 회사이므로 'Q4 매출 감소'나 '순증 +7%'가 실제로 일어날 가능성은 낮음. 그러나 ARR 성장률이 FY28에 20%대로 내려가는 것은 거의 확실하고, 이익률 개선도 제한적이라고 회사가 직접 말함. 84배짜리 주식에서 그 조합은 충분한 하락 사유.</li>
+<li><span class="badge">Q3</span><b>논리는 자연스럽지만 시장은 가장 붐빈다.</b> 데이터·아이덴티티의 변경 이력을 가진 회사만이 에이전트의 행동을 '되돌릴' 수 있다는 차별점은 진짜. 그러나 가시성·권한·실행 보안은 CrowdStrike·팔로알토·Okta·Microsoft가 모두 내놓았고, 고객은 아직 문제를 정의하는 단계. 유료 고객 15곳 이상은 시작일 뿐이며 FY28까지는 투자 항목으로 봐야 함. 당장의 두 번째 성장축은 Agent Cloud가 아니라 아이덴티티 복원력.</li>
+<li><span class="badge">Q4</span><b>성장이 3년 더 이어진다는 전제에서만 정당화된다.</b> 매출 연 22% 성장과 FCF 마진 25%를 가정해도 3년 뒤 가치가 현 주가와 비슷. 주식보상을 비용으로 보면 더 빠듯함. 사업의 질은 섹터 상위지만, 이 종목에서 수익을 낸 구간은 늘 급락 직후였음.</li>
+</ul></div>
+</section>
+
+<footer>
+<h4>소싱</h4>
+<ul>
+<li><b>확정(회사 공시·컨콜 원문):</b> 11개 분기 손익·재무상태·현금흐름·KPI는 Rubrik 10-Q/10-K 및 실적 보도자료 수치(Fiscal.ai 경유, 백만 달러 반올림). FY27 Q1~Q3 컨콜은 Fiscal.ai 트랜스크립트 원문. FY25 Q1~FY26 Q4 여덟 분기 컨콜은 roic.ai 트랜스크립트. 가이던스는 각 분기 8-K 보도자료.</li>
+<li><b>확정이나 2차 자료 기준:</b> 2026.6 애널리스트 데이의 장기 목표(행사 요약 자료), 주가 급변일의 배경(2026.8.28, 9.14, 12.1, 12.3 보도), 클라우드·비클라우드 ARR 공시 중단 계획(보도), 영업 총괄 교체와 Strata 인수(회사 보도자료), 전환사채 발행 조건.</li>
+<li><b>회사 주장(검증 불가):</b> 경쟁 딜 승률 90% 이상, 고객 사례, Agent Cloud 유료 고객 수, 아이덴티티 복원력 ARR과 신규 고객 비중, Mythos가 수요에 미친 영향, 하드웨어 가격의 영향 없음은 경영진 발언 그대로.</li>
+<li><b>시장 데이터:</b> 주가·시가총액·피어 재무·멀티플은 Fiscal.ai, 2026.12.4 종가 기준. FCF는 회사 정의(영업현금흐름 − 설비투자 − 소프트웨어 개발비 자본화). 컨센서스·목표주가·투자의견은 Zacks Investment Research(<a href="https://www.zacksdata.com" target="_blank" rel="noopener">www.zacksdata.com</a>) — 매출 추정치는 Q3 실적 발표 전 집계.</li>
+<li><b>추정(KT 계산·판단):</b> 분기 순증 ARR과 증가율(ARR 차이로 계산), 가이던스 역산 Q4 순증, 평균 상회율을 적용한 Q4 매출, 고객당 평균 ARR, 연간 영업이익 합산, 저점 당시 EV/Sales, 희석 기준 시가총액, '자사주' 항목의 성격, SBC 차감 FCF, Mythos 효과 분해, 3년 시나리오, 리스크 강도(★).</li>
+<li><b>주요 링크:</b>
+<a href="https://www.sec.gov/Archives/edgar/data/0001943896/000194389626000063/rubrikinc-991pressrelease1.htm" target="_blank" rel="noopener">FY27 Q3 보도자료(8-K)</a> ·
+<a href="https://www.sec.gov/Archives/edgar/data/0001943896/000194389626000055/rubrikinc-991pressrelease7.htm" target="_blank" rel="noopener">FY27 Q2 보도자료(8-K)</a> ·
+<a href="https://www.sec.gov/Archives/edgar/data/0001943896/000194389626000041/rubrikinc-991pressrelease4.htm" target="_blank" rel="noopener">FY27 Q1 보도자료(8-K)</a> ·
+<a href="https://www.sec.gov/Archives/edgar/data/1943896/000194389626000004/rubrikinc-991pressrelease1.htm" target="_blank" rel="noopener">FY26 Q4 보도자료(8-K)</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2026-year/4-quarter" target="_blank" rel="noopener">FY26 Q4 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2026-year/3-quarter" target="_blank" rel="noopener">FY26 Q3 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2026-year/2-quarter" target="_blank" rel="noopener">FY26 Q2 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2026-year/1-quarter" target="_blank" rel="noopener">FY26 Q1 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2025-year/4-quarter" target="_blank" rel="noopener">FY25 Q4 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2025-year/3-quarter" target="_blank" rel="noopener">FY25 Q3 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2025-year/2-quarter" target="_blank" rel="noopener">FY25 Q2 컨콜</a> ·
+<a href="https://www.roic.ai/quote/RBRK/transcripts/2025-year/1-quarter" target="_blank" rel="noopener">FY25 Q1 컨콜</a> ·
+<a href="https://quartr.com/events/rubrik-inc-rbrk-investor-day-2026_F3MapGF0" target="_blank" rel="noopener">2026 애널리스트 데이 요약</a> ·
+<a href="https://www.businesswire.com/news/home/20260204481721/en/Rubrik-Promotes-Jesse-Green-to-Chief-Revenue-Officer" target="_blank" rel="noopener">영업 총괄 교체(2026.2.4)</a> ·
+<a href="https://www.businesswire.com/news/home/20260609068100/en/Rubrik-Advances-Identity-Resilience-Through-Strata-Acquisition-and-Identity-Roll-Forward-Innovation" target="_blank" rel="noopener">Strata 인수(2026.6.9)</a></li>
+</ul>
+<div class="disc">본 자료는 공개 정보를 바탕으로 한 리서치 정리이며 특정 종목의 매수·매도를 권유하지 않습니다. 수치는 작성 시점(2026.12.05) 기준이고 이후 변동될 수 있으며, 추정·시나리오는 가정에 따라 달라집니다. 투자 판단과 그 결과의 책임은 투자자 본인에게 있습니다. · 작성 KT</div>
+</footer>
+</div>
+<div id="tip" role="tooltip"></div><script>(function(){var t=document.getElementById('tip');function pos(e){var p=e.touches?e.touches[0]:e;t.style.left=Math.max(8,Math.min(p.clientX+12,window.innerWidth-t.offsetWidth-8))+'px';t.style.top=Math.max(8,p.clientY-40)+'px';}function show(e){t.textContent=this.getAttribute('data-tip');t.style.display='block';pos(e);}function hide(){t.style.display='none';}document.querySelectorAll('[data-tip]').forEach(function(el){el.addEventListener('mouseenter',show);el.addEventListener('mousemove',pos);el.addEventListener('mouseleave',hide);el.addEventListener('touchstart',show,{passive:true});});document.addEventListener('scroll',hide,true);function sr(){document.querySelectorAll('.chartwrap:not(.fit),.tblwrap.sr').forEach(function(e){e.scrollLeft=e.scrollWidth;});}sr();window.addEventListener('load',sr);})();</script></body></html>

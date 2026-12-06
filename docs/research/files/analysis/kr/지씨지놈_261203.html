@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지씨지놈(340450) 기업 기본분석 | KT</title>
+<style>
+:root{
+  color-scheme: light;
+  --navy:#0f1b2a; --navy2:#1C3D5A; --or:#E5601F; --or-soft:#ffb48f;
+  --ink:#1b2733; --mut:#5b6b7b; --line:#e3e8ee; --bg:#f3f5f8;
+  --s1:#2A6FA8; --s2:#E5601F; --s3:#1F9E8C;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.68;word-break:keep-all;
+  font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",sans-serif;font-size:15px;-webkit-text-size-adjust:100%}
+.wrap{max-width:980px;margin:0 auto;padding:0 14px 56px}
+.cover{background:linear-gradient(135deg,#0f1b2a 0%,#1C3D5A 72%,#285a7d 100%);color:#fff;padding:42px 34px 28px;border-radius:0 0 18px 18px}
+.ticker{font-size:12.5px;letter-spacing:.09em;color:var(--or-soft);font-weight:800}
+h1{font-size:42px;line-height:1.2;margin:10px 0 8px;letter-spacing:-.01em}
+.sub{font-size:17px;color:#d6e1eb;max-width:760px}
+.by{font-size:12.5px;color:#a9bccd;margin-top:10px}
+.metagrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.meta{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:12px 14px}
+.meta .k{font-size:12px;color:#b9c8d6}
+.meta .v{font-size:21px;font-weight:800;line-height:1.35}
+.meta .s{font-size:12px;color:var(--or-soft)}
+section.sec{background:#fff;border-radius:14px;padding:26px 28px;margin-top:18px;box-shadow:0 1px 3px rgba(15,27,42,.07)}
+h2{font-size:22px;line-height:1.35;color:var(--navy2);border-left:5px solid var(--or);padding-left:12px;margin:0 0 16px}
+h2 .num{color:var(--or);margin-right:6px}
+h3{font-size:16.5px;color:var(--navy);margin:24px 0 8px}
+p{margin:8px 0}
+ul{margin:6px 0 6px;padding-left:20px}
+li{margin:5px 0}
+.badge{display:inline-block;background:var(--or);color:#fff;font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle;letter-spacing:.02em}
+.badge.navy{background:var(--navy2);margin-left:0;margin-right:6px}
+.tldr{background:var(--navy);color:#fff;border-radius:12px;padding:16px 20px}
+.tldr ol{margin:0;padding-left:20px}
+.tldr li{margin:8px 0}
+.tldr b{color:var(--or-soft)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card .t{font-weight:800;color:var(--navy2);font-size:14.5px;margin-bottom:4px}
+.card .big{font-size:24px;font-weight:800;color:var(--navy);line-height:1.3}
+.card .x{font-size:13px;color:var(--mut)}
+.card ul{padding-left:18px;font-size:14px}
+.box{border-radius:10px;padding:13px 16px;margin:14px 0;font-size:14.5px}
+.box.blue{background:#eef4fa;border-left:4px solid var(--navy2)}
+.box.warn{background:#fff4ec;border-left:4px solid var(--or)}
+.box.bull{background:#edf7f2;border-left:4px solid #1f8a5b}
+.box.bear{background:#fdeeee;border-left:4px solid #c0392b}
+.box .h{font-weight:800;display:block;margin-bottom:4px}
+.diff{border:1px solid var(--line);border-top:4px solid var(--navy2);border-radius:10px;padding:12px 14px;background:#fff}
+.diff .h{font-weight:800;color:var(--navy)}
+.diff .x{font-size:13.5px;color:#3d4b59;margin-top:4px}
+blockquote.q{margin:14px 0;padding:12px 16px;border-left:4px solid var(--or);background:#fafbfc;font-size:15.5px;font-weight:600;color:var(--navy)}
+blockquote.q .who{display:block;font-size:12.5px;font-weight:400;color:var(--mut);margin-top:6px}
+.imgfig{margin:16px 0;border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px;background:#fff}
+.imgfig .ft{font-weight:800;color:var(--navy);font-size:14.5px;margin-bottom:6px}
+.imgfig figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}
+.imgfig .sv{overflow-x:auto}
+.imgfig svg{display:block;width:100%;height:auto;max-width:560px;margin:0 auto}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#3d4b59;margin:0 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+th{background:var(--navy2);color:#fff;padding:8px 10px;text-align:left;font-weight:700;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.self td{background:#fff6ef;font-weight:700}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.num{text-align:right}
+.neg{color:#b83227;font-weight:700}
+.pos{color:#1f7a50;font-weight:700}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .n{flex:1 1 150px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#f8fafc;font-size:13.5px}
+.flow .n b{display:block;color:var(--navy2);font-size:14px}
+.flow .n.hl{background:#fff6ef;border-color:#f3c5a8}
+.flow .a{align-self:center;color:var(--or);font-weight:800}
+.verdict{background:linear-gradient(135deg,#0f1b2a,#1C3D5A);color:#fff;border-radius:14px;padding:22px 24px}
+.verdict .vh{font-size:19px;font-weight:800;color:var(--or-soft);margin-bottom:10px}
+.verdict .qa{border-top:1px solid rgba(255,255,255,.16);padding:10px 0}
+.verdict .qa b{color:var(--or-soft)}
+.stars{color:var(--or);letter-spacing:1px;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.tag.c{background:#e3eef8;color:#1C3D5A}
+.tag.s{background:#f0e9f7;color:#5b3a86}
+.tag.e{background:#fff0e6;color:#b4480f}
+.small{font-size:13px;color:var(--mut)}
+footer{margin-top:18px;background:#fff;border-radius:14px;padding:22px 26px;font-size:12.8px;color:#48566a}
+footer h4{margin:14px 0 6px;color:var(--navy2);font-size:13.5px}
+footer ul{padding-left:18px}
+footer a{color:var(--navy2)}
+@media(max-width:720px){
+  .cover{padding:30px 20px 22px}
+  h1{font-size:32px}
+  .sub{font-size:15.5px}
+  .metagrid{grid-template-columns:1fr 1fr}
+  .grid2,.grid3,.grid4{grid-template-columns:1fr}
+  section.sec{padding:20px 16px}
+  footer{padding:18px 16px}
+  .flow .a{display:none}
+  .imgfig{padding:10px 8px 8px}
+}
+@media print{body{background:#fff}.wrap{max-width:none}section.sec,footer{box-shadow:none;border:1px solid var(--line);break-inside:avoid-page}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <div class="ticker">KOSDAQ 340450 · GC GENOME · 기업 기본분석</div>
+  <h1>지씨지놈</h1>
+  <div class="sub">본업은 흑자를 내는 유전체 검사실, 주가는 미국 췌장암 검사 옵션. 검사 건수는 뛰는데 매출은 +5%에 그친 이유부터 확인해야 하는 종목</div>
+  <div class="by">2026.12.03 · 작성 KT · 주가 기준 12/2 종가 · 재무 기준 2026년 3분기 분기보고서(별도)</div>
+  <div class="metagrid">
+    <div class="meta"><div class="k">주가 · 시가총액</div><div class="v">10,880원</div><div class="s">2,573억원 · 공모가 대비 +3.6%</div></div>
+    <div class="meta"><div class="k">순현금 (3Q26 말)</div><div class="v">418억원</div><div class="s">무차입 · 시총의 16%</div></div>
+    <div class="meta"><div class="k">3Q26 누적 매출</div><div class="v">247억원</div><div class="s">+5.1% YoY · 영업이익 14.3억</div></div>
+    <div class="meta"><div class="k">EV / 2026E 매출</div><div class="v">6.2배</div><div class="s">키움 추정 매출 347억 기준</div></div>
+  </div>
+</header>
+
+<!-- 1 -->
+<section class="sec">
+  <h2><span class="num">1.</span>한눈에 보기</h2>
+  <div class="tldr">
+    <ol>
+      <li><b>무엇을 하는 회사인가.</b> 병원이 보낸 혈액·조직의 DNA를 읽고 판독 결과를 돌려주는 유전체 검사 회사. 국내 병·의원 1,000여 곳에 300종 이상을 공급하고, 2025년 2분기부터 6개 분기 연속 영업흑자.</li>
+      <li><b>숫자가 말하는 것.</b> 3분기 검사 건수는 아이캔서치 +147%, G-NIPT +47%로 보도됐지만 전사 매출은 3분기 +1.2%, 누적 +5.1%. 아이캔서치가 속한 검진 부문 매출은 누적 −8.1%. 건수와 매출의 간극이 첫 번째 확인 사항.</li>
+      <li><b>주가를 움직인 것.</b> 미국 췌장암 조기 선별검사 '팬사이트'. 후향 연구에서 민감도 93.7%·특이도 95.4%. 다만 미국에서 허가받고 파는 주체는 관계사 GC Labtech(지분 24.1%)이고, 지씨지놈 몫은 로열티와 지분이다.</li>
+      <li><b>가격이 반영한 것.</b> 시총 2,573억원에서 순현금과 GC Labtech 장부가를 빼면 약 2,000억원. 52주 저점(4,100원) 대비 2.65배 오른 지금 가격에는 미국 옵션이 이미 상당 부분 들어 있다.</li>
+    </ol>
+  </div>
+
+  <h3>이 리포트가 답하려는 네 가지 질문</h3>
+  <div class="grid2">
+    <div class="card"><div class="t"><span class="badge navy">Q1</span>국내 본업은 얼마나 벌고 얼마나 크는가</div><div class="x">영업이익률 5.8%, 이익의 절반 가까이가 이자수익. 상장 때 약속한 숫자와의 격차가 크다. → 4장</div></div>
+    <div class="card"><div class="t"><span class="badge navy">Q2</span>아이캔서치 건수 급증은 왜 매출에 안 보이나</div><div class="x">기존 검진 상품 공백과 단가 하락 가능성. 4분기 검진 매출이 답을 준다. → 5장</div></div>
+    <div class="card"><div class="t"><span class="badge navy">Q3</span>팬사이트는 언제, 얼마가 지씨지놈 몫인가</div><div class="x">첫 매출 시점은 출처에 따라 2027년 상반기~2028년 상반기. 귀속은 로열티 + 24.1%. → 6장</div></div>
+    <div class="card"><div class="t"><span class="badge navy">Q4</span>지금 시총은 무엇을 사고 있는가</div><div class="x">본업을 후하게 쳐도 미국 옵션에 400억~1,200억원이 얹혀 있다. → 9장</div></div>
+  </div>
+
+  <h3>세 줄 정리</h3>
+  <div class="grid3">
+    <div class="card"><div class="t">공시로 확인된 것</div>
+      <ul><li>6개 분기 연속 영업흑자</li><li>순현금 418억원, 차입금 없음</li><li>재무적 투자자 물량 대부분 소화</li></ul></div>
+    <div class="card"><div class="t">시장이 사고 있는 것</div>
+      <ul><li>팬사이트 미국 진출</li><li>아이캔서치 건수 성장</li><li>일본 진출, 유전체 테마</li></ul></div>
+    <div class="card"><div class="t">아직 모르는 것</div>
+      <ul><li>검진 매출이 줄어든 진짜 이유</li><li>미국 로열티율과 유통 파트너</li><li>FDA가 요구할 임상의 크기</li></ul></div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="sec">
+  <h2><span class="num">2.</span>비즈니스모델 · 해자</h2>
+  <h3>돈이 흐르는 길</h3>
+  <div class="flow">
+    <div class="n"><b>환자 · 임산부 · 검진자</b>검사비 지불 (비급여 또는 건강보험)</div><div class="a">→</div>
+    <div class="n"><b>병 · 의원 1,000여 곳</b>상급종합병원 47곳 전부 포함. 채혈·검체 채취</div><div class="a">→</div>
+    <div class="n hl"><b>녹십자의료재단</b>그룹의 수탁검사기관. 검체 수거망 운영. 지씨지놈 매출의 83.8%가 이곳 경유</div><div class="a">→</div>
+    <div class="n"><b>지씨지놈</b>NGS 분석 + 전문의 판독 → 결과지 회신</div>
+  </div>
+  <ul>
+    <li>제품이 아니라 <b>검사 서비스</b>를 판다. 병원이 검체를 보내면 차세대 염기서열 분석(NGS) 장비로 읽고, 진단검사의학 전문의가 판독해 결과지를 돌려준다.</li>
+    <li>수주 산업이 아니다. 병원 의뢰가 들어오는 즉시 매출이 생기므로 <b>검사 건수 × 건당 단가</b>가 전부다.</li>
+    <li>해외는 22개국 57개 파트너에 검사를 수출하지만 비중은 작다. 3분기 누적 국외 매출 4.7억원으로 전체의 1.9%, 전년 대비 −13.2%.</li>
+    <li>원가의 핵심은 시약. 3분기 누적 원재료 매입 83.4억원(매출의 33.8%), 주 매입처는 일루미나코리아. 설비 가동률은 51.5%로 절반만 돌고 있다.</li>
+  </ul>
+
+  <h3>네 개 부문 (2026년 3분기 누적)</h3>
+  <div class="tw"><table>
+    <tr><th>부문</th><th>대표 검사</th><th>주 고객</th><th class="num">매출</th><th class="num">비중</th><th class="num">전년 대비</th></tr>
+    <tr><td>암 정밀진단</td><td>고형암 NGS 패널, 그린플랜 HRD, 가던트360 위탁</td><td>혈액종양내과 · 외과</td><td class="num">91.4억</td><td class="num">37.0%</td><td class="num">+3.0%</td></tr>
+    <tr><td>산과</td><td>G-NIPT (비침습 산전검사)</td><td>산부인과</td><td class="num">69.0억</td><td class="num">28.0%</td><td class="num pos">+10.5%</td></tr>
+    <tr><td>유전희귀</td><td>희귀질환 패널, 전장 엑솜 · 전장 유전체</td><td>소아과 · 신경과</td><td class="num">46.7억</td><td class="num">18.9%</td><td class="num pos">+16.0%</td></tr>
+    <tr><td>검진</td><td>아이캔서치, 지놈헬스, 리스크 스크린</td><td>검진센터 · 기업</td><td class="num">39.3억</td><td class="num">15.9%</td><td class="num neg">−8.1%</td></tr>
+    <tr class="self"><td>합계</td><td></td><td></td><td class="num">246.6억</td><td class="num">100%</td><td class="num">+5.1%</td></tr>
+  </table></div>
+  <p class="small">자료: 분기보고서(2026.09, 2025.09). 기타 0.3억 포함.</p>
+
+  <h3>해자 카드</h3>
+  <div class="grid2">
+    <div class="diff"><div class="h">① 그룹이 깔아 둔 채널</div><div class="x">녹십자의료재단과 지씨셀이 운영하는 5,000여 병·의원 수거망 위에 검사를 얹는다. 새 검사를 추가하는 영업·물류 비용이 낮다.</div></div>
+    <div class="diff"><div class="h">② 판독 인력과 인증</div><div class="x">전문의 판독 체계, 미국병리학회 CAP 인증(2017), 식약처 NGS 임상검사실 인증, 임상시험검체분석기관(2022). 대학병원 납품의 기본 요건.</div></div>
+    <div class="diff"><div class="h">③ 임상 데이터와 특허</div><div class="x">아이캔서치는 4,063명으로 학습하고 4,373명 외부 집단에서 검증. 핵심 특허(혈중 DNA 조각의 말단 서열·크기로 암을 찾는 방법)는 한국·미국·일본 등 등록.</div></div>
+    <div class="diff"><div class="h">④ 생애 전주기 포트폴리오</div><div class="x">산전 → 신생아 → 검진 → 암 → 희귀질환까지 300종 이상. 병원은 유전체 검사를 한 곳에 몰아서 맡길 수 있다.</div></div>
+  </div>
+  <div class="box warn"><span class="h">해자의 뒷면</span>
+    채널이 강점이자 족쇄다. 매출의 83.8%(3분기 누적 206.8억원)가 특수관계자인 녹십자의료재단 한 곳에서 나오므로, 지씨지놈이 받는 단가는 사실상 그룹 내부 가격이다. 회사 스스로도 사업보고서에 유전자 검사는 신고제여서 진입장벽이 낮은 편이라고 적었다. 해자의 실체는 기술보다 채널과 신뢰에 가깝다.
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="sec">
+  <h2><span class="num">3.</span>제품 · 기술</h2>
+  <div class="tw"><table>
+    <tr><th>검사</th><th>무엇을 보나</th><th>현재 위치</th><th>핵심 숫자</th></tr>
+    <tr><td><b>G-NIPT</b><br><span class="small">2015년 출시</span></td><td>임산부 혈액 속 태아 DNA로 다운증후군 등 염색체 이상을 선별</td><td>국내 판매. 미세결실 140종 이상으로 적용 확대. 일본 인증 추진</td><td>검사 건수 1.4만(2023) → 1.8만(2024) → 2.52만(2025) → 상반기 1.4만(2026)※</td></tr>
+    <tr class="self"><td><b>아이캔서치</b><br><span class="small">2023년 9월 출시</span></td><td>혈액 10mL로 여러 암의 신호를 한 번에 선별하는 다중암 조기선별(MCED)</td><td>6종 → 2026년 1월 10종(10 Plus) → 20종 개발 중. 2025년 4월 일본 출시</td><td>외부 검증 4,373명: 민감도 79.7%, 특이도 95.5%. 건수 900(2024) → 5,100(2025) → 3분기 누적 7,400※</td></tr>
+    <tr><td><b>암 정밀진단</b></td><td>암 환자의 유전자 변이를 분석해 표적치료제 선택과 예후 판단을 돕는다</td><td>고형암 패널, 그린플랜 HRD(2022년 신의료기술), 가던트360 임상검사 위탁(2019~)</td><td>최대 매출 부문. 온코플랜21(유방암 예후) 2027년 2월 출시 예정</td></tr>
+    <tr><td><b>유전희귀</b></td><td>7,000여 종 희귀질환의 원인 유전자 확인</td><td>패널 · 전장 엑솜 · 전장 유전체</td><td>3분기 누적 +16.0%로 가장 빠르게 성장</td></tr>
+    <tr><td><b>팬사이트</b><br><span class="small">개발 중</span></td><td>혈액으로 췌장암 한 가지만 조기 탐지</td><td>미국 진출용. 관계사 GC Labtech가 미국 개발·허가·판매</td><td>후향 연구 약 2,800검체: 민감도 93.7%, 특이도 95.4%※ (6장)</td></tr>
+    <tr><td><b>G-MRD</b><br><span class="small">개발 중</span></td><td>수술 후 남은 극미량의 암 DNA(미세잔존암) 검출</td><td>2026년 6월 글로벌 NGS 기업과 플랫폼 평가 협약. 유방암·대장암</td><td>국내 출시 검토 단계</td></tr>
+  </table></div>
+  <p class="small">※ 증권사 리포트·언론 보도 인용 수치. 건수 집계 기준이 출처마다 다르다(푸터 '걸러낸 수치와 충돌' 참조).</p>
+
+  <h3>기술을 쉬운 말로</h3>
+  <ul>
+    <li>암세포에서 흘러나온 DNA 조각은 정상 세포의 것과 <b>잘린 위치와 길이</b>가 다르다. 아이캔서치는 유전체 전체를 얕게 읽은 뒤 이 '잘린 패턴'을 딥러닝으로 구분한다. 회사는 이 기술을 FEMS라고 부른다.</li>
+    <li>미국 GRAIL의 갤러리(Galleri)는 DNA에 붙은 화학 표지(메틸화)를 깊게 읽는 방식이다. 접근이 다르고, 성능의 균형점도 다르다. 갤러리는 특이도 약 99.5%에 민감도를 낮게 가져갔고, 아이캔서치는 민감도 약 80%에 특이도 95.5%를 택했다.</li>
+    <li>특이도 95.5%는 <b>암이 없는 100명 중 4~5명이 양성</b>으로 나온다는 뜻이다. 임직원 단체 검진처럼 건강한 사람을 많이 검사할수록 이 숫자가 추가 검사 비용과 민원으로 돌아온다(5장).</li>
+    <li>연구개발 인력 35명(석·박사 32명), 3분기 누적 연구개발비 49.8억원으로 매출의 20.2%. 전액 비용 처리한다.</li>
+  </ul>
+</section>
+
+<!-- 4 -->
+<section class="sec">
+  <h2><span class="num">4.</span>실적 · 재무 <span class="badge">Q1</span></h2>
+  <div class="grid2">
+    <figure class="imgfig"><div class="ft">분기 매출 (억원)</div><div class="sv"><svg viewBox="0 0 420 220" role="img" aria-label="매출" font-family="inherit" class="half">
+<line x1="34" x2="412" y1="190.0" y2="190.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="194.0" text-anchor="end" font-size="11" fill="#5b6b7b">0</text>
+<line x1="34" x2="412" y1="147.5" y2="147.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="151.5" text-anchor="end" font-size="11" fill="#5b6b7b">25</text>
+<line x1="34" x2="412" y1="105.0" y2="105.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="109.0" text-anchor="end" font-size="11" fill="#5b6b7b">50</text>
+<line x1="34" x2="412" y1="62.5" y2="62.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="66.5" text-anchor="end" font-size="11" fill="#5b6b7b">75</text>
+<line x1="34" x2="412" y1="20.0" y2="20.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="24.0" text-anchor="end" font-size="11" fill="#5b6b7b">100</text>
+<path d="M53.5,190.0 V61.2 a4,4 0 0 1 4,-4 H73.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>2Q25 매출: 78.1억원</title></path>
+<text x="65.5" y="52.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">78.1</text>
+<text x="65.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2Q25</text>
+<path d="M116.5,190.0 V43.7 a4,4 0 0 1 4,-4 H136.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>3Q25 매출: 88.4억원</title></path>
+<text x="128.5" y="34.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">88.4</text>
+<text x="128.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">3Q25</text>
+<path d="M179.5,190.0 V56.6 a4,4 0 0 1 4,-4 H199.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>4Q25 매출: 80.8억원</title></path>
+<text x="191.5" y="47.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">80.8</text>
+<text x="191.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">4Q25</text>
+<path d="M242.5,190.0 V67.5 a4,4 0 0 1 4,-4 H262.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>1Q26 매출: 74.4억원</title></path>
+<text x="254.5" y="58.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">74.4</text>
+<text x="254.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">1Q26</text>
+<path d="M305.5,190.0 V53.1 a4,4 0 0 1 4,-4 H325.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>2Q26 매출: 82.9억원</title></path>
+<text x="317.5" y="44.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">82.9</text>
+<text x="317.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2Q26</text>
+<path d="M368.5,190.0 V42.0 a4,4 0 0 1 4,-4 H388.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#2A6FA8"><title>3Q26 매출: 89.4억원</title></path>
+<text x="380.5" y="33.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">89.4</text>
+<text x="380.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">3Q26</text>
+</svg></div><figcaption>3분기 +1.2% YoY. 자료: DART 분기 재무(별도)</figcaption></figure>
+    <figure class="imgfig"><div class="ft">분기 영업이익 (억원)</div><div class="sv"><svg viewBox="0 0 420 220" role="img" aria-label="영업이익" font-family="inherit" class="half">
+<line x1="34" x2="412" y1="190.0" y2="190.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="194.0" text-anchor="end" font-size="11" fill="#5b6b7b">0</text>
+<line x1="34" x2="412" y1="147.5" y2="147.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="151.5" text-anchor="end" font-size="11" fill="#5b6b7b">2.5</text>
+<line x1="34" x2="412" y1="105.0" y2="105.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="109.0" text-anchor="end" font-size="11" fill="#5b6b7b">5</text>
+<line x1="34" x2="412" y1="62.5" y2="62.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="66.5" text-anchor="end" font-size="11" fill="#5b6b7b">7.5</text>
+<line x1="34" x2="412" y1="20.0" y2="20.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="28" y="24.0" text-anchor="end" font-size="11" fill="#5b6b7b">10</text>
+<path d="M53.5,190.0 V144.7 a4,4 0 0 1 4,-4 H73.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>2Q25 영업이익: 2.9억원</title></path>
+<text x="65.5" y="135.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">2.9</text>
+<text x="65.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2Q25</text>
+<path d="M116.5,190.0 V63.1 a4,4 0 0 1 4,-4 H136.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>3Q25 영업이익: 7.7억원</title></path>
+<text x="128.5" y="54.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">7.7</text>
+<text x="128.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">3Q25</text>
+<path d="M179.5,190.0 V160.0 a4,4 0 0 1 4,-4 H199.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>4Q25 영업이익: 2.0억원</title></path>
+<text x="191.5" y="151.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">2.0</text>
+<text x="191.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">4Q25</text>
+<path d="M242.5,190.0 V170.2 a4,4 0 0 1 4,-4 H262.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>1Q26 영업이익: 1.4억원</title></path>
+<text x="254.5" y="161.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">1.4</text>
+<text x="254.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">1Q26</text>
+<path d="M305.5,190.0 V120.9 a4,4 0 0 1 4,-4 H325.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>2Q26 영업이익: 4.3억원</title></path>
+<text x="317.5" y="111.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">4.3</text>
+<text x="317.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2Q26</text>
+<path d="M368.5,190.0 V49.5 a4,4 0 0 1 4,-4 H388.5 a4,4 0 0 1 4,4 V190.0 Z" fill="#E5601F"><title>3Q26 영업이익: 8.5억원</title></path>
+<text x="380.5" y="40.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">8.5</text>
+<text x="380.5" y="210" text-anchor="middle" font-size="11.5" fill="#5b6b7b">3Q26</text>
+</svg></div><figcaption>3분기 영업이익률 9.5%. 작년 4분기는 2.0억원으로 내려앉았다</figcaption></figure>
+  </div>
+
+  <div class="tw"><table>
+    <tr><th>억원</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">3Q25 누적</th><th class="num">3Q26 누적</th><th class="num">증감</th></tr>
+    <tr><td>매출</td><td class="num">272.9</td><td class="num">258.9</td><td class="num">315.3</td><td class="num">234.6</td><td class="num">246.6</td><td class="num">+5.1%</td></tr>
+    <tr><td>매출총이익률</td><td class="num">50.2%</td><td class="num">45.2%</td><td class="num">46.4%</td><td class="num">46.0%</td><td class="num">47.0%</td><td class="num">+1.0%p</td></tr>
+    <tr><td>연구개발비</td><td class="num">–</td><td class="num">60.5</td><td class="num">64.8</td><td class="num">48.2</td><td class="num">49.8</td><td class="num">+3.3%</td></tr>
+    <tr class="self"><td>영업이익</td><td class="num">1.6</td><td class="num">−12.3</td><td class="num">12.4</td><td class="num">10.4</td><td class="num">14.3</td><td class="num">+37.7%</td></tr>
+    <tr><td>영업이익률</td><td class="num">0.6%</td><td class="num">−4.8%</td><td class="num">3.9%</td><td class="num">4.4%</td><td class="num">5.8%</td><td class="num">+1.4%p</td></tr>
+    <tr><td>순이익</td><td class="num">−5.5</td><td class="num">−12.6</td><td class="num">40.4</td><td class="num">16.6</td><td class="num">18.5</td><td class="num">+11.5%</td></tr>
+  </table></div>
+  <p class="small">2024년 역성장은 의정 갈등으로 대학병원 검사가 줄어든 영향(회사 설명).</p>
+
+  <h3>부문별로 보면 성장은 산과와 희귀질환에서 나왔다</h3>
+  <figure class="imgfig">
+    <div class="legend"><span><i style="background:var(--s1)"></i>2025년 3분기 누적</span><span><i style="background:var(--s2)"></i>2026년 3분기 누적</span></div>
+    <div class="sv"><svg viewBox="0 0 420 236" role="img" aria-label="부문별 3분기 누적 매출" font-family="inherit">
+<line x1="38" x2="412" y1="206.0" y2="206.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="210.0" text-anchor="end" font-size="11" fill="#5b6b7b">0</text>
+<line x1="38" x2="412" y1="160.5" y2="160.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="164.5" text-anchor="end" font-size="11" fill="#5b6b7b">25</text>
+<line x1="38" x2="412" y1="115.0" y2="115.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="119.0" text-anchor="end" font-size="11" fill="#5b6b7b">50</text>
+<line x1="38" x2="412" y1="69.5" y2="69.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="73.5" text-anchor="end" font-size="11" fill="#5b6b7b">75</text>
+<line x1="38" x2="412" y1="24.0" y2="24.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="28.0" text-anchor="end" font-size="11" fill="#5b6b7b">100</text>
+<path d="M59.8,206.0 V48.5 a4,4 0 0 1 4,-4 H79.8 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>암 정밀진단 · 2025년 3분기 누적: 88.7억원</title></path>
+<path d="M85.8,206.0 V43.7 a4,4 0 0 1 4,-4 H105.8 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>암 정밀진단 · 2026년 3분기 누적: 91.3억원</title></path>
+<text x="84.8" y="32.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1b2733">+3.0%</text>
+<text x="84.8" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">암 정밀진단</text>
+<path d="M153.2,206.0 V96.3 a4,4 0 0 1 4,-4 H173.2 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>산과 · 2025년 3분기 누적: 62.5억원</title></path>
+<path d="M179.2,206.0 V84.5 a4,4 0 0 1 4,-4 H199.2 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>산과 · 2026년 3분기 누적: 69.0억원</title></path>
+<text x="178.2" y="73.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1b2733">+10.5%</text>
+<text x="178.2" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">산과</text>
+<path d="M246.8,206.0 V136.7 a4,4 0 0 1 4,-4 H266.8 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>유전희귀 · 2025년 3분기 누적: 40.2억원</title></path>
+<path d="M272.8,206.0 V125.0 a4,4 0 0 1 4,-4 H292.8 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>유전희귀 · 2026년 3분기 누적: 46.7억원</title></path>
+<text x="271.8" y="114.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1b2733">+16.0%</text>
+<text x="271.8" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">유전희귀</text>
+<path d="M340.2,206.0 V132.2 a4,4 0 0 1 4,-4 H360.2 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>검진 · 2025년 3분기 누적: 42.7억원</title></path>
+<path d="M366.2,206.0 V138.5 a4,4 0 0 1 4,-4 H386.2 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>검진 · 2026년 3분기 누적: 39.3억원</title></path>
+<text x="365.2" y="121.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1b2733">−8.1%</text>
+<text x="365.2" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">검진</text>
+</svg></div>
+    <figcaption>막대 위 숫자는 전년 대비 증감률. 3분기만 떼어 보면 검진 −16.2%, 암 −1.1%, 산과 +11.9%, 유전희귀 +11.3% (누적 차감 계산, KT)</figcaption>
+  </figure>
+
+  <h3>이익의 질: 영업이익만큼 이자를 번다</h3>
+  <div class="tw"><table>
+    <tr><th>3Q26 누적 세전이익 분해</th><th class="num">억원</th><th>메모</th></tr>
+    <tr><td>영업이익</td><td class="num">14.3</td><td>연구개발비 49.8억 차감 후. 차감 전으로는 64.0억(매출의 26.0%)</td></tr>
+    <tr><td>이자수익</td><td class="num">+12.4</td><td>공모자금 등 정기예금 360억원 운용</td></tr>
+    <tr><td>외화환산손실</td><td class="num">−4.3</td><td>달러 표시 자산(GC Labtech 전환어음 등). 3분기 순이익 급감(−82%)의 원인</td></tr>
+    <tr><td>리스 이자 · 기타</td><td class="num">−1.6</td><td></td></tr>
+    <tr class="self"><td>세전이익</td><td class="num">20.7</td><td>순이익 18.5억</td></tr>
+  </table></div>
+  <ul>
+    <li><b>2025년 순이익 40.4억원은 일회성이 섞여 있다.</b> 미국 관계사 제니스헬스가 4분기에 GC Labtech에 합병되면서 관계기업처분이익 5.5억원이 생겼고, 같은 해 금융자산처분이익 18.3억원(보유 증권이 지분으로 바뀌는 과정에서 생긴 것으로 추정)도 잡혔다. 합계 23.8억원은 반복되지 않는 이익이다.</li>
+    <li><b>연구개발비를 빼기 전의 검사 사업은 꽤 남는다.</b> 연 65억원 안팎의 연구개발비가 아이캔서치 암종 확대·팬사이트·미세잔존암에 쓰이는 '옵션 프리미엄'이다.</li>
+    <li><b>재무는 튼튼하다.</b> 현금 327.7억원 + 단기금융상품 90억원 = 417.7억원, 차입금 0, 부채비율 10.2%. 공모로 조달한 430억원 중 82억원만 썼다.</li>
+  </ul>
+
+  <h3>상장 때 약속한 숫자와의 거리</h3>
+  <figure class="imgfig">
+    <div class="legend"><span><i style="background:var(--s1)"></i>증권신고서 예측(2025년 4월)</span><span><i style="background:var(--s2)"></i>실적 · 현재 추정</span></div>
+    <div class="sv"><svg viewBox="0 0 420 236" role="img" aria-label="상장 예측 대비 영업이익" font-family="inherit">
+<line x1="38" x2="412" y1="206.0" y2="206.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="210.0" text-anchor="end" font-size="11" fill="#5b6b7b">0</text>
+<line x1="38" x2="412" y1="160.5" y2="160.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="164.5" text-anchor="end" font-size="11" fill="#5b6b7b">50</text>
+<line x1="38" x2="412" y1="115.0" y2="115.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="119.0" text-anchor="end" font-size="11" fill="#5b6b7b">100</text>
+<line x1="38" x2="412" y1="69.5" y2="69.5" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="73.5" text-anchor="end" font-size="11" fill="#5b6b7b">150</text>
+<line x1="38" x2="412" y1="24.0" y2="24.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="28.0" text-anchor="end" font-size="11" fill="#5b6b7b">200</text>
+<path d="M75.3,206.0 V163.0 a4,4 0 0 1 4,-4 H95.3 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>2025년 · 증권신고서 예측: 51.7억원</title></path>
+<text x="87.3" y="154.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">51.7</text>
+<path d="M101.3,206.0 V198.7 a4,4 0 0 1 4,-4 H121.3 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>2025년 · 실적·현재 추정: 12.4억원</title></path>
+<text x="113.3" y="189.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">12.4</text>
+<text x="100.3" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2025년</text>
+<path d="M200.0,206.0 V111.6 a4,4 0 0 1 4,-4 H220.0 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>2026년 · 증권신고서 예측: 108.1억원</title></path>
+<text x="212.0" y="102.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">108.1</text>
+<path d="M226.0,206.0 V184.5 a4,4 0 0 1 4,-4 H246.0 a4,4 0 0 1 4,4 V206.0 Z" fill="#E5601F"><title>2026년 · 실적·현재 추정: 28.0억원</title></path>
+<text x="238.0" y="175.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">28.0</text>
+<text x="225.0" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2026년</text>
+<path d="M324.7,206.0 V44.0 a4,4 0 0 1 4,-4 H344.7 a4,4 0 0 1 4,4 V206.0 Z" fill="#2A6FA8"><title>2027년 · 증권신고서 예측: 182.4억원</title></path>
+<text x="336.7" y="35.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1b2733">182.4</text>
+<text x="349.7" y="226" text-anchor="middle" font-size="11.5" fill="#5b6b7b">2027년</text>
+</svg></div>
+    <figcaption>영업이익(억원). 2026년 주황 막대는 키움증권 추정치 28억원(3분기 누적 실적 14.3억원). 2027년은 현재 추정치 없음. 자료: 분기보고서 '상장기업의 재무사항 비교표'</figcaption>
+  </figure>
+  <ul>
+    <li>2025년: 매출 예측 356억 → 실적 315억(달성률 88.5%), 영업이익 예측 51.7억 → 실적 12.4억(달성률 23.9%). 회사가 밝힌 사유는 <b>로열티 수익 인식 지연</b>, 일부 검사 수주 미달, 시약 원가 상승.</li>
+    <li>2026년: 매출 예측 446억, 영업이익 예측 108억. 3분기 누적 진행률은 매출 55.3%, 영업이익 13.2%.</li>
+    <li>2027년 예측은 매출 564억, 영업이익 182억. 지금 궤도와는 거리가 멀다.</li>
+  </ul>
+
+  <h3>증권사 추정치와 4분기 허들</h3>
+  <div class="tw"><table>
+    <tr><th>출처 (발간일)</th><th class="num">2026E 매출</th><th class="num">2026E 영업이익</th><th>달성에 필요한 4분기</th></tr>
+    <tr><td>한양증권 (3/24)※</td><td class="num">390억</td><td class="num">30억 이상</td><td>매출 143억 (+77%)</td></tr>
+    <tr><td>한국IR협의회 (5/27)</td><td class="num">373억</td><td class="num">32억</td><td>매출 126억 (+56%)</td></tr>
+    <tr><td>KB증권 (11/17)※</td><td class="num">385억</td><td class="num">30억</td><td>매출 138억 (+71%)</td></tr>
+    <tr class="self"><td>키움증권 (11/20)※</td><td class="num">347억</td><td class="num">28억</td><td>매출 100억 (+24%), 영업이익 13.8억</td></tr>
+  </table></div>
+  <div class="box warn"><span class="h">4분기가 리트머스 시험지</span>
+    가장 보수적인 키움 추정을 맞추려 해도 4분기 매출 100억원(전년 대비 +24%), 영업이익률 13.7%가 필요하다. 작년 4분기는 매출 80.8억원으로 3분기(88.4억원)보다 오히려 낮았고 영업이익은 2.0억원이었다. 한국투자증권은 3분기 매출을 104억원으로 봤는데 실제는 89억원이었다.
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="sec">
+  <h2><span class="num">5.</span>아이캔서치: 건수와 매출 사이 <span class="badge">Q2</span></h2>
+  <div class="grid3">
+    <div class="card"><div class="t">검사 건수 ※</div><div class="big">900 → 5,100 → 7,400</div><div class="x">2024 → 2025 → 2026년 3분기 누적. 3분기만 4,200건(+147%)</div></div>
+    <div class="card"><div class="t">거래처(검사 기관) ※</div><div class="big">35 → 86 → 약 120곳</div><div class="x">2024 → 2025 → 2026년 하반기. 연말 160곳 이상 목표</div></div>
+    <div class="card"><div class="t">검진 부문 매출</div><div class="big">42.7억 → 39.3억</div><div class="x">3분기 누적 −8.1%. 3분기만 18.5억 → 15.5억(−16.2%)</div></div>
+  </div>
+  <ul>
+    <li>국내 상급종합병원 전부와 일반 종합병원의 약 40%에 들어갔고, 삼성(2025년), LG·한국수력원자력·기아·대한항공(2026년 초)과 임직원 검진 계약을 맺었다※.</li>
+    <li>그런데 아이캔서치가 속한 <b>검진 부문 매출은 줄었다.</b> 상반기에 이미 −2.0%였고 3분기에 −16.2%로 더 벌어졌다.</li>
+    <li>회사와 증권사의 설명: '리스크 스크린'과 '지놈헬스' 재출시가 7월에서 9월로 밀려 검사 중단 기간이 생겼고, 약 10억원이 4분기로 넘어갔다(키움※). 신한투자증권도 3분기 부진을 제품 리뉴얼 영향으로 봤다※.</li>
+  </ul>
+
+  <h3>KT 계산: 설명되지 않는 부분이 남는다</h3>
+  <ul>
+    <li>2024 → 2025년 검진 매출은 15.7억원 늘었고 아이캔서치 건수는 4,200건 늘었다. 기존 검진 상품 매출이 그대로였다고 가정하면 <b>회사가 받는 단가는 건당 약 37만원</b>이다. 병원 소비자가는 100만원 안팎(한 의원의 비급여 고지 기준)이다.</li>
+    <li>이 단가를 3분기 누적 7,400건에 곱하면 약 28억원. 검진 매출 39.3억원의 70%다. 그렇다면 나머지 기존 검진 상품은 9개월간 12억원 정도밖에 못 벌었다는 뜻이 된다.</li>
+    <li>가능한 설명은 둘뿐이다. <b>(가)</b> 기존 검진 상품 매출이 재출시 지연 이전부터 크게 줄었다. <b>(나)</b> 기업 단체 계약이 늘면서 아이캔서치 단가가 37만원보다 훨씬 낮아졌다. 어느 쪽이든 "건수 2.5배 = 매출 2.5배"는 성립하지 않는다.</li>
+    <li>이 추정 단가로는 아이캔서치가 연 1만 5,000건까지 커져도 매출은 55억원 안팎이다. 국내 다중암 검사만으로 회사의 체급이 바뀌기는 어렵다.</li>
+  </ul>
+  <div class="box blue"><span class="h">확인 지표</span>
+    "이연"이 맞다면 4분기 검진 매출은 작년 4분기 15.6억원에 이연분 10억원과 아이캔서치 성수기 물량이 더해져 25억원을 넘겨야 한다. 건강검진 부가검사는 그 시점에 받지 않으면 사라지는 수요이므로, 넘기지 못하면 이연이 아니라 소멸이다.
+  </div>
+
+  <h3>같은 문제가 산과에도 보인다</h3>
+  <ul>
+    <li>G-NIPT 3분기 건수는 1만 1,300건(+46.8%)으로 보도됐지만※ 산과 부문 3분기 매출은 +11.9%였다.</li>
+    <li>산과 매출을 G-NIPT 건수로 나눈 값(단가의 상한)은 2024년 36만원 → 2025년 34만원 → 2026년 3분기 누적 27만원으로 내려간다. 가격 경쟁, 저가형 비중 확대, 건수 집계 기준 차이 가운데 무엇인지는 회사 확인이 필요하다.</li>
+  </ul>
+
+  <h3>일본</h3>
+  <ul>
+    <li>아이캔서치는 2026년 1분기부터 일본 매출이 나기 시작했고 거래처는 약 33곳※. 그룹 계열사 GC림포텍의 재생의료 클리닉 네트워크를 쓴다.</li>
+    <li>언론은 일본 매출이 분기 5억 → 7억원으로 늘었다고 전했지만※, 분기보고서의 3분기 국외 매출은 전부 합쳐 1.75억원이다. 단위 또는 매출 인식 경로를 확인하기 전까지 일본은 '시작 단계'로만 본다.</li>
+    <li>일본에는 애보트(옛 이그젝트 사이언스)의 캔서가드가 이미 출시됐다. 일본 시장의 경쟁자는 글로벌 1군이다.</li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section class="sec">
+  <h2><span class="num">6.</span>미국 팬사이트: 옵션의 실체 <span class="badge">Q3</span></h2>
+  <blockquote class="q">“FDA 혁신의료기기 지정을 차질 없이 추진해 미국 시장 진출을 본격화”
+    <span class="who">기창석 대표이사, 3분기 실적 발표 (2026.11.16)</span></blockquote>
+
+  <h3>왜 췌장암 하나만 들고 가나</h3>
+  <ul>
+    <li>대장암은 내시경, 유방암은 촬영이라는 표준 검진이 있지만 췌장암은 없다. 발견이 늦어 5년 생존율이 10%대 초반에 머문다.</li>
+    <li>여러 암을 한 번에 보는 검사는 갤러리처럼 수만~십수만 명 규모의 임상이 필요하다. 암 한 가지로 좁히면 암종 단위로 허가와 보험을 노릴 수 있고 경쟁도 덜하다.</li>
+    <li>대신 시장이 좁다. 미국 예방서비스특별위원회(USPSTF)는 증상 없는 일반 성인의 췌장암 선별을 권고하지 않는다. 대상은 가족력·유전 변이·50세 이후 새로 생긴 당뇨 같은 <b>고위험군</b>으로 한정된다.</li>
+  </ul>
+
+  <h3>누가 팔고, 지씨지놈은 무엇을 받나</h3>
+  <div class="flow">
+    <div class="n"><b>지씨지놈 (한국)</b>기술 · 특허 · 알고리즘 개발</div><div class="a">→</div>
+    <div class="n hl"><b>GC Labtech (미국 텍사스)</b>미국·북미 독점 라이선스(2023년 4월). 개발 · 허가 · 상업화 주체. CLIA · CAP 인증 검사실</div><div class="a">→</div>
+    <div class="n"><b>미국 의료기관</b>유통 파트너 미확정 (아래 참조)</div>
+  </div>
+  <div class="tw"><table>
+    <tr><th>지씨지놈이 받는 것</th><th>내용</th><th>상태</th></tr>
+    <tr><td>계약금</td><td>50만 달러(6.7억원)</td><td>2023년 5월 수취</td></tr>
+    <tr><td>마일스톤</td><td>첫 상업화 50만 달러, 그 외 비공개</td><td>미수취</td></tr>
+    <tr><td>로열티</td><td>매출 구간별 차등. 요율 비공개</td><td>매출 발생 시</td></tr>
+    <tr><td>지분 24.1%</td><td>장부가 96.95억원. 2025년 4분기 제니스헬스 합병으로 취득</td><td>3분기 누적 지분법 손익 인식 없음(장부가 불변)</td></tr>
+    <tr><td>전환어음</td><td>61.1억원</td><td>원가 평가</td></tr>
+  </table></div>
+  <div class="box warn"><span class="h">핵심: 미국 매출 1억 달러는 지씨지놈 매출 1억 달러가 아니다</span>
+    회사가 제시한 미국 췌장암 사업 목표는 2028년 약 3,000만 달러, 2030년 1억 달러 이상이다※. 이 매출은 GC Labtech의 것이다. 지씨지놈에는 로열티와 지분 24.1%만큼만 돌아온다. 2025년 매출이 상장 때 예측에 못 미친 사유로 회사가 가장 먼저 든 것도 로열티 수익 인식 지연이었다.
+  </div>
+  <ul>
+    <li><b>GC Labtech의 현재 모습.</b> 본업은 혈장 공여자 선별검사, 임직원 17명. 3분기 누적 매출 226억원, 순이익 27.8억원으로 흑자지만 자산 77억원에 부채 283억원, 순자산 −205억원인 자본잠식 법인이다.</li>
+    <li>지씨지놈의 GC Labtech 관련 자산은 지분 96.95억 + 전환어음 61.1억 + 매출채권 14.5억 = <b>172.6억원, 자기자본의 21.5%</b>. 합병 관련 인수가격 배분이 끝나지 않아 장부가는 잠정치다.</li>
+  </ul>
+
+  <h3>데이터: 민감도는 앞서고 특이도는 뒤진다</h3>
+  <div class="tw"><table>
+    <tr><th>검사</th><th>검증 집단</th><th class="num">민감도</th><th class="num">초기(1~2기)</th><th class="num">특이도</th><th>상태</th></tr>
+    <tr class="self"><td>팬사이트 (지씨지놈)※</td><td>후향 연구, 약 2,800검체. 대조군 구성 미공개</td><td class="num">93.7%</td><td class="num">87.5%</td><td class="num">95.4%</td><td>FDA 사전 협의 단계</td></tr>
+    <tr><td>아반텍트 (클리어노트)</td><td>고위험군 1,445명 (암 259명)</td><td class="num">82.6%</td><td class="num">76.8%</td><td class="num">97.5%</td><td>LDT로 판매 중. FDA 미승인</td></tr>
+    <tr><td>팬크리아슈어 (이뮤노비아)</td><td>초기 췌장암 202명 vs 고위험 대조 864명</td><td class="num">–</td><td class="num">78.5%</td><td class="num">93.5%</td><td>2025년 LDT 출시</td></tr>
+  </table></div>
+  <p class="small">LDT: 개별 검사실이 자체 개발해 그 검사실에서만 시행하는 검사. FDA 허가 없이 CLIA 인증 검사실에서 판매할 수 있다.</p>
+
+  <figure class="imgfig">
+    <div class="ft">양성이 나왔을 때 진짜 암일 확률(양성예측도)</div>
+    <div class="legend"><span><i style="background:var(--s2)"></i>팬사이트 (민감도 93.7%, 특이도 95.4%)</span><span><i style="background:var(--s1)"></i>아반텍트 (민감도 82.6%, 특이도 97.5%)</span></div>
+    <div class="sv"><svg viewBox="0 0 420 262" role="img" aria-label="유병률에 따른 양성예측도" font-family="inherit">
+<line x1="38" x2="370" y1="222.0" y2="222.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="226.0" text-anchor="end" font-size="11" fill="#5b6b7b">0%</text>
+<line x1="38" x2="370" y1="187.7" y2="187.7" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="191.7" text-anchor="end" font-size="11" fill="#5b6b7b">10%</text>
+<line x1="38" x2="370" y1="153.3" y2="153.3" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="157.3" text-anchor="end" font-size="11" fill="#5b6b7b">20%</text>
+<line x1="38" x2="370" y1="119.0" y2="119.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="123.0" text-anchor="end" font-size="11" fill="#5b6b7b">30%</text>
+<line x1="38" x2="370" y1="84.7" y2="84.7" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="88.7" text-anchor="end" font-size="11" fill="#5b6b7b">40%</text>
+<line x1="38" x2="370" y1="50.3" y2="50.3" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="54.3" text-anchor="end" font-size="11" fill="#5b6b7b">50%</text>
+<line x1="38" x2="370" y1="16.0" y2="16.0" stroke="#e6ebf0" stroke-width="1"/>
+<text x="32" y="20.0" text-anchor="end" font-size="11" fill="#5b6b7b">60%</text>
+<text x="73.6" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">0.5%</text>
+<text x="132.9" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">1%</text>
+<text x="192.1" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">1.5%</text>
+<text x="251.4" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">2%</text>
+<text x="310.7" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">2.5%</text>
+<text x="370.0" y="238" text-anchor="middle" font-size="11" fill="#5b6b7b">3%</text>
+<text x="204.0" y="256" text-anchor="middle" font-size="11.5" fill="#5b6b7b">검사받는 집단의 췌장암 유병률</text>
+<line x1="132.9" x2="132.9" y1="16" y2="222" stroke="#c9d2db" stroke-width="1"/>
+<polyline points="38.0,200.7 43.9,195.7 49.9,191.0 55.8,186.3 61.7,181.8 67.6,177.4 73.6,173.1 79.5,169.0 85.4,164.9 91.4,161.0 97.3,157.1 103.2,153.4 109.1,149.8 115.1,146.2 121.0,142.8 126.9,139.4 132.9,136.1 138.8,132.9 144.7,129.7 150.6,126.7 156.6,123.7 162.5,120.8 168.4,117.9 174.4,115.1 180.3,112.4 186.2,109.7 192.1,107.1 198.1,104.5 204.0,102.0 209.9,99.6 215.9,97.2 221.8,94.8 227.7,92.5 233.6,90.2 239.6,88.0 245.5,85.9 251.4,83.7 257.4,81.6 263.3,79.6 269.2,77.6 275.1,75.6 281.1,73.7 287.0,71.8 292.9,69.9 298.9,68.1 304.8,66.3 310.7,64.5 316.6,62.8 322.6,61.1 328.5,59.4 334.4,57.8 340.4,56.2 346.3,54.6 352.2,53.0 358.1,51.5 364.1,50.0 370.0,48.5" fill="none" stroke="#2A6FA8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>아반텍트 양성예측도</title></polyline>
+<circle cx="132.9" cy="136.1" r="4.5" fill="#2A6FA8" stroke="#fff" stroke-width="2"><title>아반텍트 · 유병률 1%: 양성예측도 25.0%</title></circle>
+<circle cx="370.0" cy="48.5" r="4.5" fill="#2A6FA8" stroke="#fff" stroke-width="2"><title>아반텍트 · 유병률 3%: 양성예측도 50.5%</title></circle>
+<text x="139.9" y="127.1" font-size="12" font-weight="700" fill="#1b2733">25.0%</text>
+<text x="378.0" y="52.5" font-size="12" font-weight="700" fill="#1b2733">50.5%</text>
+<polyline points="38.0,208.5 43.9,205.3 49.9,202.2 55.8,199.1 61.7,196.0 67.6,193.1 73.6,190.1 79.5,187.2 85.4,184.4 91.4,181.6 97.3,178.9 103.2,176.2 109.1,173.6 115.1,171.0 121.0,168.4 126.9,165.9 132.9,163.4 138.8,161.0 144.7,158.6 150.6,156.2 156.6,153.9 162.5,151.6 168.4,149.4 174.4,147.2 180.3,145.0 186.2,142.8 192.1,140.7 198.1,138.6 204.0,136.6 209.9,134.6 215.9,132.6 221.8,130.6 227.7,128.7 233.6,126.8 239.6,124.9 245.5,123.0 251.4,121.2 257.4,119.4 263.3,117.6 269.2,115.8 275.1,114.1 281.1,112.4 287.0,110.7 292.9,109.1 298.9,107.4 304.8,105.8 310.7,104.2 316.6,102.6 322.6,101.1 328.5,99.5 334.4,98.0 340.4,96.5 346.3,95.0 352.2,93.6 358.1,92.1 364.1,90.7 370.0,89.3" fill="none" stroke="#E5601F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>팬사이트 양성예측도</title></polyline>
+<circle cx="132.9" cy="163.4" r="4.5" fill="#E5601F" stroke="#fff" stroke-width="2"><title>팬사이트 · 유병률 1%: 양성예측도 17.1%</title></circle>
+<circle cx="370.0" cy="89.3" r="4.5" fill="#E5601F" stroke="#fff" stroke-width="2"><title>팬사이트 · 유병률 3%: 양성예측도 38.6%</title></circle>
+<text x="139.9" y="180.4" font-size="12" font-weight="700" fill="#1b2733">17.1%</text>
+<text x="378.0" y="93.3" font-size="12" font-weight="700" fill="#1b2733">38.6%</text>
+</svg></div>
+    <figcaption>가로축은 검사받는 집단의 췌장암 유병률. KT 계산(베이즈 정리). 50세 이후 새로 당뇨가 생긴 사람의 3년 내 췌장암 발생은 약 1% 수준으로 알려져 있다</figcaption>
+  </figure>
+  <ul>
+    <li>유병률 1% 집단 1만 명을 검사하면 팬사이트는 암 94명을 찾고 <b>455명에게 잘못된 양성</b>을 준다. 아반텍트는 83명을 찾고 248명이다.</li>
+    <li>췌장 정밀검사는 내시경 초음파나 MRI라 비싸고 부담스럽다. 보험자와 의사가 먼저 보는 숫자는 민감도가 아니라 특이도다. 특이도 2.1%p 차이가 위양성 약 1.8배로 벌어진다.</li>
+    <li>후향 연구는 이미 진단된 환자의 검체를 쓰므로 성능이 좋게 나오기 쉽다. 삼성증권도 갤러리의 후향·전향 민감도 격차를 주의 사례로 들었다※. 고위험 대조군(당뇨·췌장염 환자)에서 특이도가 유지되는지가 다음 데이터의 관전 포인트다.</li>
+  </ul>
+
+  <h3>일정: 출처마다 다르다</h3>
+  <div class="tw"><table>
+    <tr><th>출처</th><th>일자</th><th>제시된 일정</th></tr>
+    <tr class="self"><td>분기보고서 (공시)</td><td>11/16</td><td>FDA 인허가 수탁기관 계약(2025.10), FDA 규제 컨설팅 계약(2026.11). "혁신의료기기 지정 신청 준비 중"</td></tr>
+    <tr><td>한국투자증권※</td><td>10/30</td><td>11월 FDA 사전 검토 의뢰 → 연내 허가 신청 → 2027년 승인·상업화</td></tr>
+    <tr><td>삼성증권※</td><td>11/3</td><td>연구 4분기 완료 → 2027년 1분기 혁신의료기기 지정 신청 → 2028년 보험코드 등재와 LDT 상업화</td></tr>
+    <tr><td>KB증권※</td><td>11/17</td><td>2027년 상반기 미국 파트너를 통한 상업화 추진</td></tr>
+    <tr><td>키움증권※</td><td>11/20</td><td>10월 말 사전 검토 의뢰 제출 → 연내 본허가·혁신의료기기 신청 → 2027년 중반 허가 → 하반기 보험 → 2028년 상반기 매출</td></tr>
+  </table></div>
+  <ul>
+    <li><b>사전 검토 의뢰</b>는 허가 신청이 아니다. FDA에 "어떤 자료가 필요한지" 묻는 절차다. <b>혁신의료기기 지정(BDD)</b>도 심사 우선권과 소통 창구를 주는 제도이지 허가가 아니다. 갤러리는 2018년에 지정받고 2026년 1월에야 허가를 신청했다.</li>
+    <li>선례를 보면 선별검사 허가에는 대규모 전향 임상이 붙었다. 가던트헬스의 대장암 검사 쉴드는 2만 명 이상을 등록한 연구로 2023년 3월 신청해 2024년 7월 승인받았다. 갤러리는 2026년 9월 자문위에서 유효성 표결이 6대 4였고 최종 결정은 아직이다.</li>
+    <li>따라서 "2027년 중반 FDA 허가"는 선례에 비춰 공격적이다. 현실적인 첫 매출 경로는 경쟁사들처럼 <b>허가 없이 LDT로 먼저 출시</b>하는 것이고, 이 경우 관건은 허가가 아니라 보험 적용과 영업망이다.</li>
+  </ul>
+
+  <h3>유통 파트너: 가던트헬스는 확정인가</h3>
+  <div class="tw"><table>
+    <tr><th>출처</th><th>표현</th></tr>
+    <tr><td>한양증권 (3월)※</td><td>가던트헬스와 유통계약 체결</td></tr>
+    <tr><td>아이브이리서치 (9월)※</td><td>업무협약(MOU) 체결 후 사업화 방식과 유통 협력 가능성 논의 중</td></tr>
+    <tr><td>한국투자증권 (10월)※</td><td>유통사는 가던트헬스로 정해짐</td></tr>
+    <tr><td>삼성증권 (11월)※</td><td>강력한 미국 유통 파트너 확보가 과제</td></tr>
+    <tr class="self"><td>분기보고서 (11월)</td><td>경영상 주요계약에 가던트 유통계약 기재 없음. 가던트 관련은 2019년 가던트360 임상검사 위탁계약(삼성서울병원)뿐</td></tr>
+  </table></div>
+  <p>공시로 확인되기 전까지 유통은 <b>미확정</b>으로 본다.</p>
+
+  <h3>KT 추정: 목표가 다 맞아도 지씨지놈 몫은</h3>
+  <div class="tw"><table>
+    <tr><th>GC Labtech 췌장암 매출</th><th class="num">로열티 5% 가정</th><th class="num">로열티 10% 가정</th></tr>
+    <tr><td>3,000만 달러 (회사 목표 2028년)</td><td class="num">연 41억원</td><td class="num">연 62억원</td></tr>
+    <tr><td>1억 달러 (회사 목표 2030년)</td><td class="num">연 137억원</td><td class="num">연 207억원</td></tr>
+  </table></div>
+  <p class="small">가정: 로열티 + 지분 24.1% × GC Labtech 순이익률 20%, 환율 1,400원. 로열티율은 비공개여서 5~10%는 임의 가정이다. 마일스톤과 세금은 제외.</p>
+</section>
+
+<!-- 7 -->
+<section class="sec">
+  <h2><span class="num">7.</span>경쟁 구도</h2>
+  <div class="tw"><table>
+    <tr><th>영역</th><th>지씨지놈</th><th>국내 경쟁</th><th>해외 경쟁</th></tr>
+    <tr><td>산전검사</td><td>G-NIPT. 대학병원 중심 국내 1위(회사·증권사 자료, 점유율 수치 미공시)</td><td>다수의 유전체 검사 기업. 신고제여서 진입이 쉽다</td><td>국내 영향 제한적</td></tr>
+    <tr><td>다중암 조기선별</td><td>아이캔서치 10종. 특이도 95.5%, 민감도 79.7%</td><td>아이엠비디엑스 캔서파인드(12종), 진씨커 온코딥스캔(최대 11종)</td><td>GRAIL 갤러리(50종 이상, FDA 허가 심사 중), 애보트 캔서가드(50종 이상, 미국·일본 출시)</td></tr>
+    <tr><td>췌장암 단일</td><td>팬사이트. 개발 중</td><td>출시 제품 없음</td><td>클리어노트 아반텍트, 이뮤노비아 팬크리아슈어. 둘 다 LDT로 판매 중</td></tr>
+    <tr><td>미세잔존암</td><td>G-MRD. 개발 초기</td><td>아이엠비디엑스 캔서디텍트, 진씨커 온코딥트레이스</td><td>나테라 시그나테라, 가던트 리빌</td></tr>
+  </table></div>
+  <ul>
+    <li><b>갤러리가 허가를 받으면 양면으로 작용한다.</b> 혈액 한 번으로 암을 찾는다는 개념이 제도권에 들어오는 것은 호재다. 동시에 특이도 99%대 검사가 기준점이 되면서 95%대 검사의 위양성이 비교 대상이 된다. GRAIL은 최종 결정을 2027년 초로 예상한다.</li>
+    <li><b>췌장암에서는 후발이다.</b> 아반텍트는 이미 처방되고 있고 미국 공보험(메디케어) 급여 신청을 준비 중이다. 팬사이트가 내세울 것은 높은 민감도다.</li>
+    <li><b>미세잔존암은 가장 늦게 시작했다.</b> 미국 진단 기업들의 성장을 이끄는 영역인데 지씨지놈은 2026년 6월에야 플랫폼 평가에 들어갔다.</li>
+  </ul>
+</section>
+
+<!-- 8 -->
+<section class="sec">
+  <h2><span class="num">8.</span>지배구조 · 주주 · 자본배분</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">주주 구성 (2026.09.30)</h3>
+      <div class="tw"><table style="min-width:0">
+        <tr><th>주주</th><th class="num">지분율</th></tr>
+        <tr><td>녹십자 (최대주주)</td><td class="num">19.60%</td></tr>
+        <tr><td>녹십자홀딩스</td><td class="num">9.54%</td></tr>
+        <tr><td>허씨 일가 5인</td><td class="num">10.72%</td></tr>
+        <tr><td>경영진 · 계열사 임원 · 기타 계열사</td><td class="num">2.59%</td></tr>
+        <tr class="self"><td>최대주주 및 특수관계인 합계</td><td class="num">42.45%</td></tr>
+        <tr><td>소액주주 (13,574명)</td><td class="num">55.92%</td></tr>
+        <tr><td>그 외</td><td class="num">1.63%</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <h3 style="margin-top:0">수급 체크</h3>
+      <ul>
+        <li><b>오버행은 대부분 끝났다.</b> 재무적 투자자 지노베이션1호는 상장 전 18% → 2025년 12월 7.85% → 2026년 2월 4.04%로 줄였다. 9월 말 기준 특수관계인과 소액주주를 뺀 나머지는 1.63%뿐이다.</li>
+        <li><b>보호예수 물량 없음</b>(분기보고서).</li>
+        <li><b>주관사 신주인수권 40만 주</b>(행사가 10,500원, 만기 12월 11일). 9월 말까지 미행사. 현 주가에서는 행사 유인이 있고, 행사되면 1.69% 희석과 42억원 유입.</li>
+        <li>발행주식 2,365만 주, 자기주식 없음.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>자본배분 이력</h3>
+  <ul>
+    <li><b>자본준비금 200억원을 이익잉여금으로 전입</b>(2026년 3월 주총, 찬성률 99.1%). 회사가 밝힌 목적은 주주가치 제고 재원 확보. 결손금이 해소돼 이익잉여금 207억원이 생겼다. 배당 이력은 아직 없다.</li>
+    <li><b>외부 지분 투자는 성적이 좋지 않다.</b> 사이퍼롬과 제노플랜 지분은 완전자본잠식으로 장부가 0원. 제니스헬스도 결손 법인이었다가 흑자 법인 GC Labtech에 합병되며 지분으로 바뀌었다.</li>
+    <li><b>인수합병 가능성.</b> 한양증권은 2~3월 리포트에서 공모자금을 활용한 미국 진단기업 인수 검토와 4월 내 발표 가능성을 전했지만※ 12월 초까지 공시는 없다.</li>
+    <li><b>그룹 거래.</b> 매출의 83.8%가 녹십자의료재단. 매입은 홀딩스에 경영지원 대행과 임차료 6.4억원 등 3분기 누적 12.9억원.</li>
+  </ul>
+  <h3>경영진</h3>
+  <ul>
+    <li><b>기창석 대표</b>(1969년생). 서울대 의대, 前 삼성서울병원 진단검사의학과 교수. 재직 8년, 2026년 3월 재선임(임기 2029년 3월). 2025년 11월부터 GC Labtech 이사 겸직.</li>
+    <li><b>조은해 연구소장</b>(CSO). 창립 멤버(재직 13년), 논문 59편·특허 45건.</li>
+    <li><b>정상훈 경영관리실장</b>(CFO). 前 녹십자홀딩스 금융지원센터장.</li>
+    <li>임직원 138명. 대표·연구소장 지분 합계 1.35%.</li>
+  </ul>
+</section>
+
+<!-- 9 -->
+<section class="sec">
+  <h2><span class="num">9.</span>밸류에이션 <span class="badge">Q4</span></h2>
+  <div class="tw"><table>
+    <tr><th>항목</th><th class="num">값</th><th>메모</th></tr>
+    <tr><td>시가총액</td><td class="num">2,573억원</td><td>10,880원 × 2,365만 주</td></tr>
+    <tr><td>순현금</td><td class="num">418억원</td><td>현금 + 단기금융상품. 리스부채 36억원 별도</td></tr>
+    <tr class="self"><td>기업가치(EV)</td><td class="num">2,155억원</td><td></td></tr>
+    <tr><td>EV / 최근 4개 분기 매출</td><td class="num">6.6배</td><td>매출 327억원</td></tr>
+    <tr><td>EV / 2026E 매출</td><td class="num">6.2배</td><td>키움 추정 347억원</td></tr>
+    <tr><td>EV / 2026E 영업이익</td><td class="num">77배</td><td>키움 추정 28억원</td></tr>
+    <tr><td>PER (최근 4개 분기)</td><td class="num">61배</td><td>순이익 42.4억원. 일회성 23.8억원 포함</td></tr>
+    <tr><td>PBR</td><td class="num">3.2배</td><td>자기자본 801억원</td></tr>
+  </table></div>
+
+  <figure class="imgfig">
+    <div class="ft">시가총액 2,573억원 뜯어 보기</div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>순현금 418억 (16%)</span><span><i style="background:var(--s2)"></i>GC Labtech 지분·전환어음 장부가 158억 (6%)</span><span><i style="background:var(--s3)"></i>나머지: 국내 본업 + 미국 옵션 + 일본 1,997억 (78%)</span></div>
+    <div class="sv"><svg viewBox="0 0 420 36" role="img" aria-label="시가총액 구성" font-family="inherit">
+<rect x="0.0" y="4" width="67.5" height="28" rx="4" fill="#2A6FA8"><title>순현금: 418억원 (16%)</title></rect>
+<text x="9.0" y="23" font-size="12.5" font-weight="700" fill="#fff">418억</text>
+<rect x="69.5" y="4" width="25.6" height="28" rx="4" fill="#E5601F"><title>GC Labtech 장부가: 158억원 (6%)</title></rect>
+<rect x="97.1" y="4" width="322.9" height="28" rx="4" fill="#1F9E8C"><title>국내 본업 + 미국 옵션 + 일본: 1,997억원 (78%)</title></rect>
+<text x="106.1" y="23" font-size="12.5" font-weight="700" fill="#fff">약 1,997억</text>
+</svg></div>
+    <figcaption>KT 계산. GC Labtech 장부가는 잠정치</figcaption>
+  </figure>
+
+  <h3>나머지 약 2,000억원을 어떻게 볼 것인가</h3>
+  <div class="tw"><table>
+    <tr><th>국내 본업에 주는 배수 (2027E 매출 400억원 가정)</th><th class="num">본업 가치</th><th class="num">미국 옵션에 얹힌 금액</th></tr>
+    <tr><td>EV/매출 2배 (성장 한 자릿수 검사실)</td><td class="num">800억원</td><td class="num">약 1,200억원</td></tr>
+    <tr><td>EV/매출 3배</td><td class="num">1,200억원</td><td class="num">약 800억원</td></tr>
+    <tr><td>EV/매출 4배 (두 자릿수 성장 회복)</td><td class="num">1,600억원</td><td class="num">약 400억원</td></tr>
+  </table></div>
+  <ul>
+    <li>본업을 후하게 쳐도 <b>미국 옵션에 400억~1,200억원</b>이 얹혀 있다.</li>
+    <li>6장의 추정대로면 미국 목표가 전부 달성되는 2030년에 지씨지놈 몫은 연 137억~207억원이다. 목표가 그대로 달성된다면 지금 얹힌 금액은 크지 않다. 다만 그 사이에 허가 경로, 유통 파트너, 보험 적용이라는 미확정 변수가 셋 있고 시간도 3~4년 걸린다.</li>
+    <li>반대로 본업이 상장 때 예측(2027년 영업이익 182억원)대로 간다면 EV/영업이익 12배로 미국 없이도 설명된다. 2025년 달성률 24%를 보면 그 숫자에 기댈 수는 없다.</li>
+    <li>주가 경로: 공모가 10,500원(2025년 6월) → 52주 저점 4,100원(2026년 7월 말 종가 4,310원) → 10,880원. 11월 27일에는 별도 공시 없이 하루 +26% 올랐다.</li>
+  </ul>
+</section>
+
+<!-- 10 -->
+<section class="sec">
+  <h2><span class="num">10.</span>투자의견 · Bull / Bear · 리스크</h2>
+  <div class="box blue"><span class="h">판단: 관찰. 추격보다 확인이 먼저</span>
+    본업의 하방(흑자, 순현금 418억원, 오버행 해소)은 확인됐다. 그러나 저점 대비 2.65배 오른 현 주가는 아직 공시로 확인되지 않은 미국 일정과 파트너를 반영하고 있고, 본업 매출 성장률은 +5%로 내려와 있다. 아래 네 가지 가운데 둘 이상이 확인되면 판단을 올린다.
+  </div>
+  <div class="grid2">
+    <div class="box bull"><span class="h">Bull: 판단을 올릴 신호</span>
+      <ul>
+        <li>4분기 매출 100억원 이상, 검진 매출 25억원 이상</li>
+        <li>가동률 51% → 영업이익률 두 자릿수 안착</li>
+        <li>미국 유통 계약이 공시로 확인</li>
+        <li>FDA 혁신의료기기 지정, 고위험 대조군 데이터 공개</li>
+        <li>일본 G-NIPT 인증, 배당 또는 자사주</li>
+      </ul>
+    </div>
+    <div class="box bear"><span class="h">Bear: 판단을 내릴 신호</span>
+      <ul>
+        <li>4분기 검진 매출이 20억원에 못 미침(이연이 아니라 소멸)</li>
+        <li>FDA가 전향 임상을 요구해 일정이 2029년 이후로 밀림</li>
+        <li>유통 파트너가 MOU 단계에 머묾</li>
+        <li>GC Labtech 지분·전환어음 손상</li>
+        <li>테마 수급이 빠지며 급등분 반납</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>리스크 테이블</h3>
+  <div class="tw"><table>
+    <tr><th>리스크</th><th>강도</th><th>내용</th><th>확인 방법</th></tr>
+    <tr><td>미국 인허가 · 일정</td><td class="stars">★★★★★</td><td>첫 매출 시점이 출처에 따라 1년 차이. 선별검사 허가 선례는 모두 대규모 전향 임상을 동반</td><td>혁신의료기기 신청·지정 공시, FDA 회신 내용</td></tr>
+    <tr><td>밸류에이션 · 수급</td><td class="stars">★★★★</td><td>EV/영업이익 77배. 공시 없는 +26% 급등 이력</td><td>4분기 실적, 거래대금 추이</td></tr>
+    <tr><td>건수와 매출의 괴리</td><td class="stars">★★★★</td><td>검진 매출 −8.1%, 산과 단가 상한 하락</td><td>4분기 부문 매출, 회사의 단가 설명</td></tr>
+    <tr><td>미국 가치의 귀속 구조</td><td class="stars">★★★★</td><td>매출은 GC Labtech, 지씨지놈은 로열티 + 24.1%. 요율 비공개</td><td>로열티 구간 공개 여부, 추가 지분 취득</td></tr>
+    <tr><td>GC Labtech 익스포저</td><td class="stars">★★★</td><td>자본잠식 법인에 172.6억원(자기자본의 21.5%). 장부가 잠정</td><td>사업보고서의 인수가격 배분 결과, 손상 검토</td></tr>
+    <tr><td>채널 집중</td><td class="stars">★★★</td><td>매출 83.8%가 녹십자의료재단. 단가가 그룹 내부 가격</td><td>재단 매출 비중, 특수관계자 거래 주석</td></tr>
+    <tr><td>경쟁 · 위양성</td><td class="stars">★★★</td><td>갤러리 허가 임박, 캔서가드 일본 출시. 특이도 95%대의 위양성 부담</td><td>갤러리 최종 결정(2027년 초), 기업 검진 재계약률</td></tr>
+    <tr><td>가이던스 신뢰도</td><td class="stars">★★★</td><td>상장 예측 대비 2025년 영업이익 달성률 23.9%</td><td>2026년 사업보고서의 괴리율</td></tr>
+    <tr><td>원가 · 환율</td><td class="stars">★★</td><td>시약은 일루미나 의존. 달러 자산 환산손익이 순이익을 흔듦</td><td>매출총이익률, 금융손익</td></tr>
+  </table></div>
+
+  <h3>일정표</h3>
+  <div class="tw"><table>
+    <tr><th>시점</th><th>이벤트</th></tr>
+    <tr><td>2026.12.11</td><td>주관사 신주인수권(40만 주) 행사 만기</td></tr>
+    <tr><td>2026년 말~2027년 1분기</td><td>FDA 혁신의료기기 지정 신청 (키움: 연내, 삼성: 1분기)※</td></tr>
+    <tr><td>2027년 초</td><td>갤러리 FDA 최종 결정 예상 (GRAIL)</td></tr>
+    <tr><td>2027년 2월 전후</td><td>4분기 잠정 실적, 온코플랜21 출시 예정</td></tr>
+    <tr><td>2027년 1분기</td><td>일본 G-NIPT 인증 기대※</td></tr>
+    <tr><td>2027년 3월</td><td>사업보고서: 상장 예측 대비 2026년 괴리율, GC Labtech 장부가 확정 여부</td></tr>
+    <tr><td>2027년 중반~2028년 상반기</td><td>팬사이트 미국 허가 또는 LDT 출시, 첫 매출 (출처별 상이)※</td></tr>
+  </table></div>
+</section>
+
+<!-- 11 -->
+<section class="sec">
+  <h2><span class="num">11.</span>결론</h2>
+  <div class="verdict">
+    <div class="vh">좋은 검사실, 아직 증명되지 않은 미국. 가격은 미국 쪽으로 기울어 있다</div>
+    <div class="qa"><b>Q1. 국내 본업은 얼마나 벌고 얼마나 크는가</b><br>연구개발비 전 기준으로는 매출의 26%를 남기는 건실한 사업이다. 그러나 보고 영업이익률은 5.8%, 성장률은 +5%이고 상장 때 약속한 숫자의 4분의 1 수준이다. 가동률 51%의 영업 레버리지는 매출이 실제로 늘 때만 작동한다.</div>
+    <div class="qa"><b>Q2. 아이캔서치 건수 급증은 왜 매출에 안 보이나</b><br>기존 검진 상품의 공백과 단가 하락 가운데 적어도 하나가 진행 중이다. 회사 설명대로 이연이라면 4분기 검진 매출이 25억원을 넘는다. 그 한 줄이 가장 값싼 검증 수단이다.</div>
+    <div class="qa"><b>Q3. 팬사이트는 언제, 얼마가 지씨지놈 몫인가</b><br>민감도는 경쟁 제품보다 높고 특이도는 낮다. 첫 매출은 2027년 상반기부터 2028년 상반기까지 출처마다 다르고, 유통 파트너는 공시로 확인되지 않았다. 목표가 모두 달성돼도 지씨지놈 몫은 2030년 연 140억~210억원 수준으로 추정된다.</div>
+    <div class="qa"><b>Q4. 지금 시총은 무엇을 사고 있는가</b><br>순현금과 본업을 빼면 미국 옵션에 400억~1,200억원을 치르고 있다. 틀린 가격이라고 단정할 수는 없지만, 확인된 사실보다 기대가 앞서 있다. 4분기 실적과 미국 관련 공시를 본 뒤에 움직여도 늦지 않다.</div>
+  </div>
+</section>
+
+<footer>
+  <b>지씨지놈(340450) 기업 기본분석 · 작성 KT · 2026.12.03</b>
+  <h4>소싱과 확정 / 추정 구분</h4>
+  <ul>
+    <li><span class="tag c">확정</span>DART 공시: 분기보고서(2026.09), 반기보고서(2026.06), 분기보고서(2026.03), 사업보고서(2025.12), 분기보고서(2025.09), 반기보고서(2025.06), 정기주주총회결과(2026.03.24), 지노베이션1호 대량보유상황보고서(2026.02.03). 재무는 모두 별도 기준(종속회사 없음).</li>
+    <li><span class="tag c">확정</span>1차 발표·학술: GRAIL 보도자료(FDA 자문위, 2026.09.23), 클리어노트헬스 발표(2026.02~04), 팬크리아슈어 검증 논문, 회사 3분기 실적 보도자료(2026.11.16).</li>
+    <li><span class="tag s">2차 ※</span>증권사 리포트는 원문이 아니라 언론 인용을 통해 확인: 키움(11/20), KB(11/17), 삼성(11/3), 한국투자(10/30), 신한(11/27), 아이브이리서치(9/22), 상상인(6/18), 한양(2/3, 3/24), 브라이어스 인사이트(5/18). 한국IR협의회(5/27)는 검색 요약 기준. 본문에서 ※로 표시.</li>
+    <li><span class="tag e">추정</span>KT 계산: 분기별 부문 매출(누적 수치 차감), 아이캔서치 추정 단가, 산과 단가 상한, 양성예측도, 시가총액 분해, 미국 귀속 이익 시나리오, 증권사 추정 달성에 필요한 4분기 수치.</li>
+    <li>주가는 12월 2일 종가 10,880원(주가 정보 사이트 기준). 12월 3일 종가는 반영하지 않았다.</li>
+    <li>가던트 쉴드의 허가 경과, USPSTF 권고, 갤러리 특이도(약 99.5%), 신규 당뇨 환자의 췌장암 발생률은 널리 알려진 공개 자료 기준이며 이번 작업에서 원문을 다시 확인하지는 않았다.</li>
+  </ul>
+  <h4>걸러낸 수치와 충돌</h4>
+  <ul>
+    <li><b>아이캔서치 건수.</b> 상반기 약 4,100건(한국투자·삼성)과 3분기 4,200건·누적 7,400건(키움·KB)은 더하면 맞지 않는다. 누적 7,400건 기준이면 상반기는 3,200건이다. 집계 기준(국내만 / 일본 포함)이 다른 것으로 보인다.</li>
+    <li><b>G-NIPT 건수.</b> 상반기 1.4만 건, 연간 목표 3만 건(삼성)과 3분기 1.13만 건(키움)이 어긋난다. 본문의 산과 단가 상한은 이 불일치의 영향을 받는다.</li>
+    <li><b>일본 매출.</b> 분기 5억 → 7억원(키움 인용 보도)은 분기보고서 국외 매출(3분기 1.75억원)과 맞지 않아 채택하지 않았다.</li>
+    <li><b>3분기 영업이익 증감률.</b> 회사 보도자료는 전년 대비 +12.5%, 전분기 대비 +125%(억 단위 반올림 기준). 분기보고서 원 단위로는 +10.3%, +97%.</li>
+    <li><b>현금.</b> 회사가 말하는 418억원은 현금및현금성자산 327.7억원 + 단기금융상품 90억원.</li>
+    <li><b>2025년 분기 부문 매출.</b> 2025년 분기보고서 수치를 썼다. 2024년 수치가 사업보고서에서 소폭 재분류된 전례가 있어 부문별 증감률에 작은 오차가 있을 수 있다.</li>
+    <li><b>팬사이트 성능.</b> 10월 공개 수치를 KB는 중간 결과, 한국투자는 확정 결과로 표현했다. 학회 발표나 논문은 아직 확인하지 못했다.</li>
+    <li><b>유통 계약.</b> 가던트헬스 관련 표현이 출처마다 달라 미확정으로 처리했다(6장).</li>
+  </ul>
+  <h4>유의사항</h4>
+  <p>이 자료는 공시와 공개 자료를 정리한 리서치 노트이며 특정 종목의 매수·매도를 권유하지 않는다. 추정과 시나리오는 작성 시점의 가정에 따른 것으로 실제와 다를 수 있다. 투자 판단과 책임은 투자자 본인에게 있다.</p>
+</footer>
+
+</div>
+</body>
+</html>
