@@ -147,7 +147,7 @@ function initial(name){const c=String(name||"").trim().charAt(0),n=c.charCodeAt(
   const u=c.toUpperCase();return EN.includes(u)?u:"#";}
 const coll=new Intl.Collator("ko",{sensitivity:"base",numeric:true});
 function list(sec,mk){
-  const all=sec=="all", byName=sec=="meetings";
+  const all=sec=="all", byName=sec=="meetings"||(sec=="analysis"&&mk=="us");
   const base=all?R.items:R.items.filter(x=>x.section==sec&&x.market==mk);
   const kinds=[...new Set(base.map(x=>x.kind))];
   setTop(all?"전체 자료":`${SEC[sec]} · ${MK[mk]}`,`${base.length}건`);
