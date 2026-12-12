@@ -12,7 +12,7 @@
   },
   "sources_note": "Transocean 8-K FSR 64개 + 수주 보도자료, Noble 8-K/FSR 23개, Seadrill FSR/6-K 57개",
   "data_through": "2026-10-26",
-  "last_update_run": "2026-12-05",
+  "last_update_run": "2026-12-12",
   "update_log": [
     {
       "date": "2026-10-20",
@@ -49,6 +49,10 @@
     {
       "date": "2026-12-05",
       "summary": "새 계약 공시 없음"
+    },
+    {
+      "date": "2026-12-12",
+      "summary": "신규 0건 · RIG 12.1 8-K(Valaris 인수 종결, 계약 공시 아님) 처리 · 보류: Valaris 레거시 FSR 2건(2026.08.05·11.02) 전체 — 추적 대상(RIG/NE/SDRL)에 Valaris 리그 행이 없고 규칙에 편입 기준이 없어 미반영, 합병 후 통합 FSR(2027.2) 이후 편입 여부 결정 필요"
     }
   ]
 }

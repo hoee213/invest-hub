@@ -1,6 +1,14 @@
 {
- "broken_sources": [],
- "last_run": "2026-12-05",
+ "broken_sources": [
+  "RIG SEC",
+  "NE SEC",
+  "SDRL SEC",
+  "RIG FSR",
+  "NE FSR",
+  "SDRL PR",
+  "SDRL FSR"
+ ],
+ "last_run": "2026-12-12",
  "seen": {
   "nefsr:2272": "2026-10-20",
   "nefsr:2293": "2026-10-20",
